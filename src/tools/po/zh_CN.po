@@ -1,0 +1,1547 @@
+# dcpomatic translation file, Chinese Simplified (Rov8 branch)
+# Copyright (C) 2015-2021 DCP-o-matic zh_CN contributors
+# This file is distributed under the same license as the DCP-o-matic package.
+#
+# Translators:
+# Rov (若文) <lojy2009@qq.com>, 2015-2016
+# Hanyuan (刘汉源), 2016-2019
+# kahn <bnm14744@gmail.com>, 2021
+# Dian Li <xslidian@gmail.com>, 2022
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: DCPOMATIC\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-28 16:11+0200\n"
+"PO-Revision-Date: 2026-05-17 10:46+0800\n"
+"Last-Translator: Dian Li <xslidian@gmail.com>\n"
+"Language-Team: Chinese Simplified (Hanyuan branch)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.9\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+
+#: src/tools/dcpomatic_kdm.cc:491
+#, c-format
+msgid "%d KDM written to %s"
+msgstr "%d 导出KDM 到 %s"
+
+#: src/tools/dcpomatic_kdm.cc:491
+#, c-format
+msgid "%d KDMs written to %s"
+msgstr "%d 导出KDMs 到 %s"
+
+#: src/tools/dcpomatic_combiner.cc:177
+#, c-format
+msgid "%s already exists as a file, so you cannot use it for a DCP."
+msgstr "%s是一个文件且已经存在，因此您不可以将它用于DCP。"
+
+#: src/tools/dcpomatic_disk.cc:518 src/tools/dcpomatic_kdm.cc:944
+#: src/tools/dcpomatic_player.cc:1435
+#, c-format
+msgid "%s could not start"
+msgstr "%s 无法启动"
+
+#: src/tools/dcpomatic_playlist.cc:717
+#, c-format
+msgid "%s could not start %s"
+msgstr "%s 无法启动%s"
+
+#: src/tools/dcpomatic_combiner.cc:272
+#, c-format
+msgid "%s could not start (%s)"
+msgstr "%s 无法启动 (%s)"
+
+#: src/tools/dcpomatic.cc:1817 src/tools/dcpomatic_editor.cc:573
+#, c-format
+msgid "%s could not start."
+msgstr "%s 无法启动。"
+
+#: src/tools/dcpomatic_batch.cc:88
+msgid "&Add Film...\tCtrl-A"
+msgstr "添加工程(&A)...\tCtrl+A"
+
+#: src/tools/dcpomatic_player.cc:686
+msgid "&Add OV..."
+msgstr "添加OV(&A)…"
+
+#: src/tools/dcpomatic_player.cc:694
+msgid "&Close"
+msgstr "关闭(&C)"
+
+#: src/tools/dcpomatic.cc:1405
+msgid "&Close\tCtrl-W"
+msgstr "关闭(&C)\tCtrl+W"
+
+#: src/tools/dcpomatic_batch.cc:110 src/tools/dcpomatic.cc:1491
+#: src/tools/dcpomatic_kdm.cc:347 src/tools/dcpomatic_player.cc:754
+#: src/tools/dcpomatic_playlist.cc:625
+msgid "&Edit"
+msgstr "编辑(&E)"
+
+#: src/tools/dcpomatic_batch.cc:90 src/tools/dcpomatic.cc:1412
+#: src/tools/dcpomatic_editor.cc:433 src/tools/dcpomatic_player.cc:698
+#: src/tools/dcpomatic_playlist.cc:609 src/tools/dcpomatic_verifier.cc:248
+msgid "&Exit"
+msgstr "退出(&E)"
+
+#: src/tools/dcpomatic_batch.cc:108 src/tools/dcpomatic.cc:1490
+#: src/tools/dcpomatic_editor.cc:445 src/tools/dcpomatic_kdm.cc:346
+#: src/tools/dcpomatic_player.cc:751 src/tools/dcpomatic_playlist.cc:623
+#: src/tools/dcpomatic_verifier.cc:253
+msgid "&File"
+msgstr "文件(&F)"
+
+#: src/tools/dcpomatic_batch.cc:113 src/tools/dcpomatic.cc:1495
+#: src/tools/dcpomatic_editor.cc:446 src/tools/dcpomatic_kdm.cc:349
+#: src/tools/dcpomatic_player.cc:758 src/tools/dcpomatic_playlist.cc:612
+#: src/tools/dcpomatic_playlist.cc:626 src/tools/dcpomatic_verifier.cc:257
+msgid "&Help"
+msgstr "帮助(&H)"
+
+#: src/tools/dcpomatic.cc:1492
+msgid "&Jobs"
+msgstr "任务(&J)"
+
+#: src/tools/dcpomatic.cc:1436
+msgid "&Make DCP\tCtrl-M"
+msgstr "创建 DCP(&M)\tCtrl+M"
+
+#: src/tools/dcpomatic.cc:1392 src/tools/dcpomatic_editor.cc:428
+#: src/tools/dcpomatic_player.cc:685
+msgid "&Open...\tCtrl-O"
+msgstr "打开(&O)...\tCtrl+O"
+
+#: src/tools/dcpomatic_batch.cc:96 src/tools/dcpomatic.cc:1427
+#: src/tools/dcpomatic_kdm.cc:336 src/tools/dcpomatic_player.cc:704
+#: src/tools/dcpomatic_playlist.cc:607
+msgid "&Preferences...\tCtrl-,"
+msgstr "设置(&P)...\tCtr+，"
+
+#: src/tools/dcpomatic_batch.cc:99 src/tools/dcpomatic.cc:1431
+#: src/tools/dcpomatic_kdm.cc:328 src/tools/dcpomatic_player.cc:707
+#: src/tools/dcpomatic_playlist.cc:618
+msgid "&Preferences...\tCtrl-P"
+msgstr "设置(&P)...\tCtrl+P"
+
+#: src/tools/dcpomatic_batch.cc:92 src/tools/dcpomatic.cc:1414
+#: src/tools/dcpomatic_editor.cc:435 src/tools/dcpomatic_kdm.cc:326
+#: src/tools/dcpomatic_player.cc:700 src/tools/dcpomatic_playlist.cc:615
+#: src/tools/dcpomatic_verifier.cc:252
+msgid "&Quit"
+msgstr "退出(&Q)"
+
+#: src/tools/dcpomatic.cc:1395 src/tools/dcpomatic_editor.cc:430
+msgid "&Save\tCtrl-S"
+msgstr "保存(&S)\tCtrl+S"
+
+#: src/tools/dcpomatic_player.cc:689
+msgid "&Save frame to file...\tCtrl-S"
+msgstr "保存场景（帧）到文件...\tCtrl-S"
+
+#: src/tools/dcpomatic.cc:1450
+msgid "&Send DCP to TMS"
+msgstr "发送 DCP 到 TMS(&S)"
+
+#: src/tools/dcpomatic_batch.cc:112 src/tools/dcpomatic.cc:1494
+#: src/tools/dcpomatic_player.cc:757
+msgid "&Tools"
+msgstr "工具(&T)"
+
+#: src/tools/dcpomatic.cc:1493 src/tools/dcpomatic_player.cc:756
+msgid "&View"
+msgstr "查看(&V)"
+
+#: src/tools/dcpomatic_verifier.cc:107
+msgid "(encrypted, have KDM)"
+msgstr "（已加密，有KDM）"
+
+#: src/tools/dcpomatic_verifier.cc:109
+msgid "(encrypted, no KDM)"
+msgstr "（已加密，无KDM）"
+
+#: src/tools/dcpomatic_playlist.cc:324
+msgid "<b>Playlist:</b>"
+msgstr "<b>播放列表：</b>"
+
+#: src/tools/dcpomatic_playlist.cc:132
+msgid "<b>Playlists</b>"
+msgstr "<b>播放列表</b>"
+
+#: src/tools/dcpomatic_batch.cc:106 src/tools/dcpomatic.cc:1483
+#: src/tools/dcpomatic_editor.cc:442 src/tools/dcpomatic_kdm.cc:339
+#: src/tools/dcpomatic_player.cc:745 src/tools/dcpomatic_playlist.cc:621
+#: src/tools/dcpomatic_verifier.cc:255
+msgid "About"
+msgstr "关于"
+
+#: src/tools/dcpomatic.cc:1481 src/tools/dcpomatic_editor.cc:440
+#: src/tools/dcpomatic_kdm.cc:337 src/tools/dcpomatic_player.cc:743
+#: src/tools/dcpomatic_playlist.cc:610 src/tools/dcpomatic_verifier.cc:249
+#, c-format
+msgid "About %s"
+msgstr "关于 %s"
+
+#: src/tools/dcpomatic_playlist.cc:349
+msgid "Add"
+msgstr "添加"
+
+#: src/tools/dcpomatic_player.cc:687
+msgid "Add &KDM..."
+msgstr "添加 &KDM..."
+
+#: src/tools/dcpomatic_verifier.cc:175
+msgid "Add KDM..."
+msgstr "添加 KDM..."
+
+#: src/tools/dcpomatic_playlist.cc:80
+msgid "Add content"
+msgstr "添加内容"
+
+#: src/tools/dcpomatic_batch.cc:177
+msgid "Add film"
+msgstr "添加影片"
+
+#: src/tools/dcpomatic_batch.cc:177
+msgid "Add film for conversion"
+msgstr "添加影片以转换"
+
+#: src/tools/dcpomatic_kdm.cc:216
+msgid "Add folder..."
+msgstr "添加工程文件夹..."
+
+#: src/tools/dcpomatic_kdm.cc:214
+msgid "Add..."
+msgstr "添加..."
+
+#: src/tools/dcpomatic_combiner.cc:313 src/tools/dcpomatic_editor.cc:612
+#: src/tools/dcpomatic_player.cc:1508 src/tools/dcpomatic_playlist.cc:740
+#, c-format
+msgid ""
+"An exception occurred: %s\n"
+"\n"
+"%s"
+msgstr ""
+"出现未知错误: %s。\n"
+"\n"
+"%s"
+
+#: src/tools/dcpomatic.cc:1870 src/tools/dcpomatic_combiner.cc:303
+#: src/tools/dcpomatic_disk.cc:565 src/tools/dcpomatic_editor.cc:602
+#: src/tools/dcpomatic_kdm.cc:959 src/tools/dcpomatic_player.cc:1498
+#: src/tools/dcpomatic_playlist.cc:730 src/tools/dcpomatic_verifier.cc:482
+#, c-format
+msgid ""
+"An exception occurred: %s (%s)\n"
+"\n"
+"%s"
+msgstr ""
+"出现未知错误: %s (%s)。\n"
+"\n"
+"%s"
+
+#: src/tools/dcpomatic.cc:1880 src/tools/dcpomatic_verifier.cc:492
+#, c-format
+msgid ""
+"An exception occurred: %s (%s) (%s)\n"
+"\n"
+"%s"
+msgstr ""
+"发生异常: %s (%s) (%s)\n"
+"\n"
+"%s"
+
+#: src/tools/dcpomatic.cc:1891 src/tools/dcpomatic_disk.cc:575
+#: src/tools/dcpomatic_kdm.cc:969 src/tools/dcpomatic_verifier.cc:503
+#, c-format
+msgid ""
+"An exception occurred: %s.\n"
+"\n"
+"%s"
+msgstr ""
+"出现未知错误: %s。\n"
+"\n"
+"%s"
+
+#: src/tools/dcpomatic_server.cc:362
+#, c-format
+msgid "An unknown error has occurred with the %s."
+msgstr "服务出现未知错误 %s。"
+
+#: src/tools/dcpomatic.cc:1033 src/tools/dcpomatic_kdm.cc:515
+msgid "An unknown exception occurred."
+msgstr "出现未知错误。"
+
+#: src/tools/dcpomatic.cc:1897 src/tools/dcpomatic_combiner.cc:319
+#: src/tools/dcpomatic_disk.cc:581 src/tools/dcpomatic_editor.cc:618
+#: src/tools/dcpomatic_kdm.cc:975 src/tools/dcpomatic_kdm.cc:984
+#: src/tools/dcpomatic_player.cc:1514 src/tools/dcpomatic_playlist.cc:746
+#: src/tools/dcpomatic_playlist.cc:755 src/tools/dcpomatic_verifier.cc:509
+#, c-format
+msgid "An unknown exception occurred. %s"
+msgstr "出现未知错误。%s"
+
+#: src/tools/dcpomatic_combiner.cc:122 src/tools/dcpomatic_editor.cc:85
+#: src/tools/dcpomatic_editor.cc:204 src/tools/dcpomatic_editor.cc:293
+msgid "Annotation text"
+msgstr "注释文本"
+
+#: src/tools/dcpomatic.cc:784
+msgid ""
+"Are you sure you want to restore preferences to their defaults?  This cannot "
+"be undone."
+msgstr "确定恢复默认偏好设置？ 该操作不能撤销。"
+
+#: src/tools/dcpomatic_player.cc:735
+msgid "Audio graph..."
+msgstr "音频图..."
+
+#: src/tools/dcpomatic.cc:885
+#, c-format
+msgid "Bad setting for %s."
+msgstr "%s的配置错误。"
+
+#: src/tools/dcpomatic_editor.cc:392 src/tools/dcpomatic_player.cc:716
+#: src/tools/dcpomatic_playlist.cc:339
+msgid "CPL"
+msgstr "CPL"
+
+#: src/tools/dcpomatic.cc:1029 src/tools/dcpomatic_kdm.cc:511
+msgid "CPL's content is not encrypted."
+msgstr "该CPL未加密。"
+
+#: src/tools/dcpomatic_editor.cc:410
+#, c-format
+msgid "CPL: %s"
+msgstr "CPL: %s"
+
+#: src/tools/dcpomatic_verifier.cc:194
+msgid "Cancel"
+msgstr "取消"
+
+#: src/tools/dcpomatic.cc:1471 src/tools/dcpomatic_player.cc:737
+msgid "Check for updates"
+msgstr "检查更新"
+
+#: src/tools/dcpomatic_verifier.cc:363
+msgid "Checking KDM"
+msgstr "检查KDM"
+
+#: src/tools/dcpomatic_combiner.cc:68 src/tools/dcpomatic_disk.cc:84
+msgid "Choose a DCP folder"
+msgstr "选择一个DCP文件夹"
+
+#: src/tools/dcpomatic.cc:2001 src/tools/dcpomatic.cc:2020
+#, c-format
+msgid "Close %s"
+msgstr "关闭(&C) %s"
+
+#: src/tools/dcpomatic.cc:168
+msgid "Close without saving film"
+msgstr "关闭但不保存"
+
+#: src/tools/dcpomatic.cc:1463 src/tools/dcpomatic_player.cc:722
+msgid "Closed captions..."
+msgstr "隐藏式字幕..."
+
+#: src/tools/dcpomatic_combiner.cc:130
+msgid "Combine"
+msgstr "组合"
+
+#: src/tools/dcpomatic_combiner.cc:184
+msgid "Combining DCPs"
+msgstr "正在组合DCP"
+
+#: src/tools/dcpomatic_editor.cc:219
+msgid "Content title text"
+msgstr "内容标题文本"
+
+#: src/tools/dcpomatic_disk.cc:166
+msgid "Copy DCPs"
+msgstr "复制DCP"
+
+#: src/tools/dcpomatic.cc:1419
+msgid "Copy settings\tCtrl-C"
+msgstr "拷贝设置\tCtrl-C"
+
+#: src/tools/dcpomatic.cc:588 src/tools/dcpomatic.cc:597
+msgid "Could not create folder to store film."
+msgstr "无法创建目录来存储影片。"
+
+#: src/tools/dcpomatic_kdm.cc:652 src/tools/dcpomatic_verifier.cc:355
+msgid ""
+"Could not decrypt the DKDM.  Perhaps it was not created with the correct "
+"certificate."
+msgstr "无法解密DKDM。 也许它不是用选定证书所加密的。"
+
+#: src/tools/dcpomatic.cc:665 src/tools/dcpomatic.cc:685
+msgid "Could not duplicate project."
+msgstr "无法找到播放器。"
+
+#: src/tools/dcpomatic.cc:962
+msgid "Could not find batch converter."
+msgstr "找不到批量转换服务器。"
+
+#: src/tools/dcpomatic.cc:977
+msgid "Could not find player."
+msgstr "无法找到播放器。"
+
+#: src/tools/dcpomatic_batch.cc:478
+#, c-format
+msgid ""
+"Could not listen for new batch jobs.  Perhaps another instance of the %s is "
+"running."
+msgstr "未能侦测到新的批量任务。 可能另一个%s批量转换正在运行。"
+
+#: src/tools/dcpomatic_editor.cc:404
+msgid "Could not load DCP"
+msgstr "无法载入DCP"
+
+#: src/tools/dcpomatic_player.cc:1412
+#, c-format
+msgid "Could not load DCP %s"
+msgstr "无法载入DCP %s"
+
+#: src/tools/dcpomatic_player.cc:887
+#, c-format
+msgid "Could not load DCP %s."
+msgstr "无法载入DCP %s。"
+
+#: src/tools/dcpomatic_player.cc:675
+#, c-format
+msgid ""
+"Could not load DCP.\n"
+"\n"
+"%s."
+msgstr ""
+"无法载入 DCP。\n"
+"\n"
+"%s。"
+
+#: src/tools/dcpomatic_player.cc:644 src/tools/dcpomatic_verifier.cc:358
+msgid "Could not load KDM."
+msgstr "无法载入KDM。"
+
+#: src/tools/dcpomatic_player.cc:458 src/tools/dcpomatic_player.cc:467
+#: src/tools/dcpomatic_player.cc:469
+#, c-format
+msgid "Could not load a DCP from %s"
+msgstr "无法从 %s 载入DCP"
+
+#: src/tools/dcpomatic_batch.cc:495
+#, c++-format
+msgid "Could not load film {}"
+msgstr "无法加载工程 {}"
+
+#: src/tools/dcpomatic.cc:1781
+#, c++-format
+msgid "Could not load film {} ({})"
+msgstr "无法加载工程 {} ({})"
+
+#: src/tools/dcpomatic_player.cc:1420
+#, c-format
+msgid "Could not load stress test file %s"
+msgstr "无法加载工程 %s"
+
+#: src/tools/dcpomatic.cc:887
+msgid "Could not make DCP."
+msgstr "DCP创建失败。"
+
+#: src/tools/dcpomatic_batch.cc:259 src/tools/dcpomatic.cc:510
+#: src/tools/dcpomatic.cc:515
+#, c-format
+msgid "Could not open film at %s"
+msgstr "无法在 %s 打开工程"
+
+#: src/tools/dcpomatic.cc:503
+#, c-format
+msgid "Could not open this folder as a %s project."
+msgstr "无法将此文件夹作为 %s 项目打开。"
+
+#: src/tools/dcpomatic_kdm.cc:657
+msgid ""
+"Could not read file as a KDM.  It is much too large.  Make sure you are "
+"loading a DKDM (XML) file."
+msgstr "不能读取KDM。文件过大。请确保打开了正确的DKDM（XML）文件。"
+
+#: src/tools/dcpomatic_kdm.cc:645 src/tools/dcpomatic_verifier.cc:348
+msgid ""
+"Could not read file as a KDM.  Perhaps it is badly formatted, or not a KDM "
+"at all."
+msgstr "不能读取KDM。文件可能使用了不兼容的格式，或者并非KDM。"
+
+#: src/tools/dcpomatic.cc:806
+msgid "Could not remove existing preferences file"
+msgstr "无法删除现有配置文件"
+
+#: src/tools/dcpomatic.cc:631 src/tools/dcpomatic.cc:1358
+msgid "Could not save project."
+msgstr "DCP创建失败。"
+
+#: src/tools/dcpomatic.cc:646
+msgid "Could not save template."
+msgstr "无法找到播放器。"
+
+#: src/tools/dcpomatic.cc:1119
+msgid "Could not show DCP."
+msgstr "无法显示DCP。"
+
+#: src/tools/dcpomatic.cc:960
+msgid ""
+"Could not start the batch converter.  You may need to download it from "
+"dcpomatic.com."
+msgstr "无法启动批处理转换器，你可能需要从dcpomatic.com下载。"
+
+#: src/tools/dcpomatic.cc:975
+msgid ""
+"Could not start the player.  You may need to download it from dcpomatic.com."
+msgstr "无法启动播放器，你可能需要从dcpomatic.com下载。"
+
+#: src/tools/dcpomatic_batch.cc:365 src/tools/dcpomatic.cc:1507
+#: src/tools/dcpomatic_player.cc:1133 src/tools/dcpomatic_playlist.cc:639
+#, c-format
+msgid ""
+"Could not write to config file at %s.  Your changes have not been saved."
+msgstr "不能保存设置到文件%s。你的修改没有被保存。"
+
+#: src/tools/dcpomatic_player.cc:1141
+msgid "Could not write to config file.  Your changes have not been saved."
+msgstr "不能保存设置到文件。你的修改没有被保存。"
+
+#: src/tools/dcpomatic_kdm.cc:239
+msgid "Create KDMs"
+msgstr "创建KDM"
+
+#: src/tools/dcpomatic_editor.cc:214 src/tools/dcpomatic_editor.cc:303
+msgid "Creator"
+msgstr "创建者"
+
+#: src/tools/dcpomatic_playlist.cc:342
+msgid "Crop"
+msgstr "裁切"
+
+#: src/tools/dcpomatic_disk.cc:139 src/tools/dcpomatic_verifier.cc:167
+msgid "DCP"
+msgstr "DCP"
+
+#: src/tools/dcpomatic_server.cc:256
+msgid "DCP-o-matic Encode Server"
+msgstr "DCP-o-matic编码服务器"
+
+#: src/tools/dcpomatic_disk.cc:135 src/tools/dcpomatic_verifier.cc:149
+msgid "DCPs"
+msgstr "DCPs"
+
+#: src/tools/dcpomatic_combiner.cc:194
+msgid "DCPs combined successfully."
+msgstr "DCP文件已成功合并。"
+
+#: src/tools/dcpomatic_kdm.cc:175
+msgid "DKDM"
+msgstr "DKDM"
+
+#: src/tools/dcpomatic_kdm.cc:632
+#, c-format
+msgid "DKDM %s is already in the DKDM list and will not be added again."
+msgstr "DKDM %s 已在 DKDM 列表中，不会再次添加。"
+
+#: src/tools/dcpomatic_player.cc:729
+msgid "Decode at full resolution"
+msgstr "全分辨率解码"
+
+#: src/tools/dcpomatic_player.cc:730
+msgid "Decode at half resolution"
+msgstr "半分辨率解码"
+
+#: src/tools/dcpomatic_player.cc:731
+msgid "Decode at quarter resolution"
+msgstr "四分之一分辨率解码"
+
+#: src/tools/dcpomatic_playlist.cc:145
+msgid "Delete"
+msgstr "删除"
+
+#: src/tools/dcpomatic_disk.cc:344
+#, c-format
+msgid ""
+"Did you install the %s Disk Writer.pkg from the .dmg?  Please check and try "
+"again."
+msgstr "您是否安装了.dmg文件里的%s Disk Writer.pkg？ 请检查并重试。"
+
+#: src/tools/dcpomatic_disk.cc:190
+msgid "Disk Writer"
+msgstr "磁盘写入器"
+
+#: src/tools/dcpomatic.cc:1968 src/tools/dcpomatic.cc:1985
+#: src/tools/dcpomatic.cc:2039
+msgid "Do nothing"
+msgstr "什么都不做"
+
+#: src/tools/dcpomatic_disk.cc:336
+msgid ""
+"Do you see a 'User Account Control' dialogue asking about "
+"dcpomatic2_disk_writer.exe?  If so, click 'Yes', then try again."
+msgstr ""
+"您是否看到了“用户账户控制”对话框正在询问dcpomatic2_disk_writer.exe？ 如果您看"
+"到了，请点击“是”，然后再次尝试。"
+
+#: src/tools/dcpomatic.cc:870
+#, c-format
+msgid "Do you want to overwrite the existing DCP %s?"
+msgstr "您确定要覆盖已经存在的DCP %s 吗？"
+
+#: src/tools/dcpomatic.cc:168
+msgid "Don't close"
+msgstr "取消"
+
+#: src/tools/dcpomatic.cc:196
+msgid "Don't duplicate"
+msgstr "取消复制"
+
+#: src/tools/dcpomatic_playlist.cc:348
+msgid "Down"
+msgstr "下"
+
+#: src/tools/dcpomatic_disk.cc:153
+msgid "Drive"
+msgstr "目标驱动器"
+
+#: src/tools/dcpomatic_player.cc:719
+msgid "Dual screen\tShift+F11"
+msgstr "双屏\tShift+F11"
+
+#: src/tools/dcpomatic.cc:653 src/tools/dcpomatic.cc:672
+msgid "Duplicate Film"
+msgstr "复制工程"
+
+#: src/tools/dcpomatic.cc:1399
+msgid "Duplicate and open..."
+msgstr "复制工程并打开..."
+
+#: src/tools/dcpomatic.cc:196
+msgid "Duplicate without saving film"
+msgstr "复制项目但不保存"
+
+#: src/tools/dcpomatic.cc:1398
+msgid "Duplicate..."
+msgstr "复制…"
+
+#: src/tools/dcpomatic.cc:657 src/tools/dcpomatic.cc:676
+#, fuzzy
+msgid "Duplicating film"
+msgstr "复制工程"
+
+#: src/tools/dcpomatic_editor.cc:95
+msgid "Duration"
+msgstr "持续时间"
+
+#: src/tools/dcpomatic_editor.cc:155
+msgid "Edit reel"
+msgstr "编辑卷"
+
+#: src/tools/dcpomatic_playlist.cc:351
+msgid "Edit..."
+msgstr "编辑..."
+
+#: src/tools/dcpomatic_batch.cc:103 src/tools/dcpomatic.cc:1469
+msgid "Encoding servers..."
+msgstr "查看编码服务器..."
+
+#: src/tools/dcpomatic_playlist.cc:341
+msgid "Encrypted"
+msgstr "加密的"
+
+#: src/tools/dcpomatic_editor.cc:90
+msgid "Entry point"
+msgstr "入口点"
+
+#: src/tools/dcpomatic_verifier.cc:373
+msgid "Examining DCPs"
+msgstr "正在检查DCPs"
+
+#: src/tools/dcpomatic.cc:1476
+msgid "Export preferences..."
+msgstr "导出首选项设置..."
+
+#: src/tools/dcpomatic.cc:1448
+msgid "Export subtitles...\tShift-Ctrl-E"
+msgstr "导出字幕...\tShift-Ctrl-E"
+
+#: src/tools/dcpomatic.cc:1447
+msgid "Export video file...\tCtrl-E"
+msgstr "导出视频文件...\tCtrl-E"
+
+#: src/tools/dcpomatic_kdm.cc:220
+msgid "Export..."
+msgstr "导出..."
+
+#: src/tools/dcpomatic_player.cc:726
+msgid "Eye"
+msgstr "眼"
+
+#: src/tools/dcpomatic.cc:1048 src/tools/dcpomatic_kdm.cc:362
+#, c-format
+msgid "File %s already exists.  Do you want to overwrite it?"
+msgstr "已存在文件 %s ，你是否想要覆盖？"
+
+#. TRANSLATORS: this is the heading for a dialog box, which tells the user that the current
+#. project (Film) has been changed since it was last saved.
+#: src/tools/dcpomatic.cc:163 src/tools/dcpomatic.cc:191
+msgid "Film changed"
+msgstr "工程已被编辑"
+
+#: src/tools/dcpomatic_disk.cc:190
+msgid "Finding disks"
+msgstr "查找磁盘"
+
+#: src/tools/dcpomatic_kdm.cc:357
+#, c-format
+msgid "Folder %s already exists.  Do you want to overwrite it?"
+msgstr "已存在文件夹 %s 。你是否想要覆盖？"
+
+#: src/tools/dcpomatic_server.cc:169
+msgid "Frames per second"
+msgstr "帧率"
+
+#: src/tools/dcpomatic_player.cc:718
+msgid "Full screen\tF11"
+msgstr "全屏\tF11"
+
+#: src/tools/dcpomatic.cc:1468
+msgid "Hints..."
+msgstr "提示..."
+
+#: src/tools/dcpomatic.cc:1477
+msgid "Import preferences..."
+msgstr "导入首选项设置..."
+
+#: src/tools/dcpomatic_combiner.cc:105
+msgid "Input DCP"
+msgstr "导入DCP"
+
+#: src/tools/dcpomatic_editor.cc:100
+msgid "Intrinsic duration"
+msgstr "内在持续时间"
+
+#: src/tools/dcpomatic_editor.cc:209 src/tools/dcpomatic_editor.cc:298
+msgid "Issuer"
+msgstr "发行方"
+
+#: src/tools/dcpomatic.cc:505
+#, c-format
+msgid ""
+"It looks like you are trying to open a DCP.  File -> Open is for loading %s "
+"projects, not DCPs.  To import a DCP, create a new project with File -> New "
+"and then click the \"Add DCP...\" button."
+msgstr ""
+"您似乎在尝试打开一个DCP包。文件->打开是用于加载 %s 项目的，而不是DCP包。 要导"
+"入DCP包，请使用文件->新建以新建一个新项目，然后单击“添加DCP …”按钮。"
+
+#. TRANSLATORS: translate the word "Timing" here; do not include the "KDM|" prefix
+#: src/tools/dcpomatic_kdm.cc:169
+msgid "KDM|Timing"
+msgstr "KDM|有效期"
+
+#: src/tools/dcpomatic_player.cc:724
+msgid "Left"
+msgstr "左"
+
+#: src/tools/dcpomatic_playlist.cc:140
+msgid "Length"
+msgstr "长度"
+
+#: src/tools/dcpomatic_player.cc:451 src/tools/dcpomatic_player.cc:829
+msgid "Loading content"
+msgstr "正在载入内容"
+
+#: src/tools/dcpomatic.cc:1443
+msgid "Make &DKDMs...\tCtrl-D"
+msgstr "制作 &DKDM...\tCtrl-D"
+
+#: src/tools/dcpomatic.cc:1441
+msgid "Make &KDMs...\tCtrl-K"
+msgstr "制作 &KDM \tCtrl+K"
+
+#: src/tools/dcpomatic.cc:1438
+msgid "Make DCP in &batch converter\tCtrl-B"
+msgstr "批量制作DCP\tCtrl+B"
+
+#: src/tools/dcpomatic.cc:1444
+#, c-format
+msgid "Make DKDM for %s..."
+msgstr "制作%s的DKDM..."
+
+#: src/tools/dcpomatic.cc:1470
+msgid "Manage templates..."
+msgstr "管理模板…"
+
+#: src/tools/dcpomatic_editor.cc:227 src/tools/dcpomatic_playlist.cc:139
+#: src/tools/dcpomatic_playlist.cc:338
+msgid "Name"
+msgstr "名称"
+
+#: src/tools/dcpomatic_playlist.cc:143
+msgid "New"
+msgstr "新建"
+
+#: src/tools/dcpomatic.cc:569
+msgid "New Film"
+msgstr "新建影片"
+
+#: src/tools/dcpomatic_playlist.cc:257
+msgid "New Playlist"
+msgstr "新建播放列表"
+
+#: src/tools/dcpomatic.cc:1390
+msgid "New...\tCtrl-N"
+msgstr "新建工程...\tCtrl+N"
+
+#: src/tools/dcpomatic_disk.cc:93
+msgid ""
+"No ASSETMAP or ASSETMAP.xml found in this folder.  Please choose a DCP "
+"folder."
+msgstr "在此文件夹中找不到ASSETMAP或ASSETMAP.xml。请选择DCP文件夹。"
+
+#: src/tools/dcpomatic_playlist.cc:253
+msgid ""
+"No playlist folder is specified in preferences.  Please set one and then try "
+"again."
+msgstr "首选项中未指定播放列表文件夹，请设置一个，然后重试。"
+
+#: src/tools/dcpomatic.cc:1460
+msgid "Open DCP in &player"
+msgstr "在播放器中打开DCP"
+
+#: src/tools/dcpomatic_editor.cc:347
+msgid "Open a DCP using File -> Open"
+msgstr "请使用 文件->打开 来打开一个DCP"
+
+#: src/tools/dcpomatic_kdm.cc:227
+msgid "Output"
+msgstr "输出"
+
+#: src/tools/dcpomatic_combiner.cc:126
+msgid "Output DCP folder"
+msgstr "导出DCP到文件夹"
+
+#: src/tools/dcpomatic_editor.cc:413
+#, c-format
+msgid "PKL: %s"
+msgstr "PKL: %s"
+
+#: src/tools/dcpomatic.cc:1421
+msgid "Paste settings...\tCtrl-V"
+msgstr "粘贴设置...\tCtrl+V"
+
+#: src/tools/dcpomatic_batch.cc:178
+msgid "Pause or resume conversion"
+msgstr "暂停/继续转换"
+
+#: src/tools/dcpomatic_batch.cc:178
+msgid "Pause/resume"
+msgstr "暂停/继续"
+
+#: src/tools/dcpomatic_editor.cc:173
+msgid "Picture"
+msgstr "图片"
+
+#: src/tools/dcpomatic.cc:593
+#, c-format
+msgid ""
+"Please check that you do not have Windows controlled folder access enabled "
+"for %s."
+msgstr "请检查您是否没有为%s启用Windows控制的文件夹访问权限。"
+
+#: src/tools/dcpomatic_playlist.cc:429
+msgid "Question|N"
+msgstr "问题|N"
+
+#: src/tools/dcpomatic_playlist.cc:429
+msgid "Question|Y"
+msgstr "问题|Y"
+
+#: src/tools/dcpomatic_server.cc:238
+msgid "Quit"
+msgstr "退出(&Q)"
+
+#: src/tools/dcpomatic.cc:2011
+msgid "Recreate KDM decryption chain"
+msgstr "重新创建KDM解密链"
+
+#: src/tools/dcpomatic.cc:1962 src/tools/dcpomatic.cc:1979
+#: src/tools/dcpomatic.cc:1993 src/tools/dcpomatic.cc:2030
+msgid "Recreate signing certificates"
+msgstr "重新创建签名证书"
+
+#: src/tools/dcpomatic_editor.cc:224
+msgid "Reels"
+msgstr "卷"
+
+#: src/tools/dcpomatic_disk.cc:157
+msgid "Refresh"
+msgstr "刷新"
+
+#: src/tools/dcpomatic.cc:1804
+msgid "Release notes"
+msgstr "发行说明"
+
+#: src/tools/dcpomatic_kdm.cc:218 src/tools/dcpomatic_playlist.cc:350
+msgid "Remove"
+msgstr "移除"
+
+#: src/tools/dcpomatic.cc:1487 src/tools/dcpomatic_kdm.cc:342
+#: src/tools/dcpomatic_player.cc:748
+msgid "Report a problem..."
+msgstr "报告问题..."
+
+#: src/tools/dcpomatic.cc:785 src/tools/dcpomatic.cc:1474
+msgid "Restore default preferences"
+msgstr "恢复默认设置"
+
+#: src/tools/dcpomatic_player.cc:725
+msgid "Right"
+msgstr "右"
+
+#: src/tools/dcpomatic.cc:1455
+msgid "S&how DCP in Explorer"
+msgstr "&在资源管理器中显示 DCP"
+
+#: src/tools/dcpomatic.cc:1457
+msgid "S&how DCP in Files"
+msgstr "&查看DCP文件"
+
+#: src/tools/dcpomatic.cc:1453
+msgid "S&how DCP in Finder"
+msgstr "&在Finder中查看DCP"
+
+#: src/tools/dcpomatic_playlist.cc:328
+msgid "Save"
+msgstr "保存"
+
+#: src/tools/dcpomatic.cc:1397
+msgid "Save as &template..."
+msgstr "保存为模板…"
+
+#: src/tools/dcpomatic.cc:160
+#, c-format
+msgid "Save changes to film \"%s\" before closing?"
+msgstr "关闭前是否保存 \"%s\" ?"
+
+#: src/tools/dcpomatic.cc:188
+#, c-format
+msgid "Save changes to film \"%s\" before duplicating?"
+msgstr "复制前是否保存 \"%s\" ?"
+
+#: src/tools/dcpomatic.cc:168
+msgid "Save film and close"
+msgstr "保存并关闭"
+
+#: src/tools/dcpomatic.cc:196
+msgid "Save film and duplicate"
+msgstr "保存并复制"
+
+#: src/tools/dcpomatic_player.cc:845
+msgid "Save frame to file"
+msgstr "保存场景（帧）到文件"
+
+#: src/tools/dcpomatic_kdm.cc:162
+msgid "Screens"
+msgstr "影厅放映服务器（屏幕）"
+
+#: src/tools/dcpomatic_editor.cc:451 src/tools/dcpomatic_player.cc:769
+msgid "Select DCP to open"
+msgstr "选择打开DCP"
+
+#: src/tools/dcpomatic_player.cc:797
+msgid "Select DCP to open as OV"
+msgstr "选择DCP作为OV打开"
+
+#: src/tools/dcpomatic_verifier.cc:153 src/tools/dcpomatic_verifier.cc:155
+msgid "Select DCP(s)"
+msgstr "选择DCP(s)"
+
+#: src/tools/dcpomatic_kdm.cc:821
+msgid "Select DKDM File"
+msgstr "选择 DKDM 文件"
+
+#: src/tools/dcpomatic_kdm.cc:607
+msgid "Select DKDM file"
+msgstr "选择 DKDM 文件"
+
+#: src/tools/dcpomatic_player.cc:836 src/tools/dcpomatic_verifier.cc:336
+msgid "Select KDM"
+msgstr "选择KDM"
+
+#: src/tools/dcpomatic.cc:1424
+msgid "Select all\tShift-Ctrl-A"
+msgstr "选择所有\tShift-Ctrl-A"
+
+#: src/tools/dcpomatic_batch.cc:334 src/tools/dcpomatic.cc:606
+msgid "Select film to open"
+msgstr "选择打开工程文件"
+
+#: src/tools/dcpomatic_kdm.cc:485
+msgid "Send KDM emails"
+msgstr "通过电子邮件发送KDM"
+
+#: src/tools/dcpomatic_player.cc:728
+msgid "Set decode resolution to match display"
+msgstr "将解码分辨率设置为适应屏幕"
+
+#: src/tools/dcpomatic_editor.cc:176
+msgid "Sound"
+msgstr "声音"
+
+#: src/tools/dcpomatic.cc:797 src/tools/dcpomatic.cc:817
+msgid "Specify ZIP file"
+msgstr "指定ZIP文件"
+
+#: src/tools/dcpomatic_server.cc:237
+msgid "Status..."
+msgstr "状态…"
+
+#: src/tools/dcpomatic_editor.cc:179
+msgid "Subtitle"
+msgstr "副标题"
+
+#: src/tools/dcpomatic.cc:1472 src/tools/dcpomatic_player.cc:739
+msgid "System information..."
+msgstr "系统信息…"
+
+#: src/tools/dcpomatic.cc:1575 src/tools/dcpomatic_player.cc:1115
+#, c-format
+msgid "The %s download server could not be contacted."
+msgstr "连接%s下载服务器失败。"
+
+#: src/tools/dcpomatic.cc:843
+#, c-format
+msgid ""
+"The DCP for this film will take up about %.1f GB, and the disk that you are "
+"using only has %.1f GB available.  Do you want to continue anyway?"
+msgstr ""
+"该DCP在创建中将占用约 %.1f GB, 您正在使用的磁盘只有 %.1f GB可用。您是否仍然继"
+"续?"
+
+#: src/tools/dcpomatic_batch.cc:248
+#, c-format
+msgid ""
+"The DCPs for this film and the films already in the queue will take up about "
+"%.1f GB.  The disks that you are using only have %.1f GB available.  Do you "
+"want to add this film to the queue anyway?"
+msgstr ""
+"该DCP在创建中将占用约 %.1f GB, 您正在使用的磁盘只有 %.1f GB可用。您是否仍然要"
+"把影片添加到队列中?"
+
+#: src/tools/dcpomatic_player.cc:373
+msgid "The KDM does not allow playback of this content at this time."
+msgstr "这个KDM不允许在现在这个时间播放这个内容。"
+
+#: src/tools/dcpomatic_kdm.cc:504
+#, c-format
+msgid ""
+"The KDM end period is after (or close to) the end of the signing "
+"certificates' validity period.  Either use an earlier end time for this KDM "
+"or re-create your signing certificates in the %s preferences window."
+msgstr ""
+"KDM结束期在签名证书有效期结束之后（或接近）。请为此KDM使用较早的结束时间，或"
+"在%s首选项窗口中重新创建签名证书。"
+
+#: src/tools/dcpomatic_kdm.cc:499
+msgid ""
+"The KDM start period is before (or close to) the start of the signing "
+"certificate's validity period.  Use a later start time for this KDM."
+msgstr ""
+"KDM开始时间在签名证书的有效期开始之前（或接近）。请为此KDM设置较晚的启动时"
+"间。"
+
+#: src/tools/dcpomatic.cc:1012
+msgid "The certificate chain for signing is invalid"
+msgstr "用于签名的证书链无效"
+
+#: src/tools/dcpomatic.cc:2013
+#, c-format
+msgid ""
+"The certificate chain that %s uses for decrypting KDMs is inconsistent and\n"
+"cannot be used.  %s cannot start unless you re-create it.  Do you want to re-"
+"create\n"
+"the certificate chain for decrypting KDMs?  You may want to say \"No\" here "
+"and back up your\n"
+"configuration before continuing."
+msgstr ""
+"%s用于解密KDM的证书链不一致，无法被使用。\n"
+"除非您重新创建它，否则%s将无法运行。\n"
+"您是否希望重新创建解密KDM所用的证书链？ 您可能需要先选择“否”并在继续之前\n"
+"先备份您的配置。"
+
+#: src/tools/dcpomatic.cc:1964
+#, c-format
+msgid ""
+"The certificate chain that %s uses for signing DCPs and KDMs contains a "
+"small error\n"
+"which will prevent DCPs from being validated correctly on some systems.  Do "
+"you want to re-create\n"
+"the certificate chain for signing DCPs and KDMs?"
+msgstr ""
+"%s用于签署DCP和KDMs的证书链错误\n"
+"这将使得一些系统无法准确验证DCP。\n"
+"您需要重新创建签署DCPs和KDMs的证书链吗？"
+
+#: src/tools/dcpomatic.cc:2032
+#, c-format
+msgid ""
+"The certificate chain that %s uses for signing DCPs and KDMs contains a "
+"small error\n"
+"which will prevent DCPs from being validated correctly on some systems.  "
+"This error was caused\n"
+"by a bug in %s which has now been fixed. Do you want to re-create the "
+"certificate chain\n"
+"for signing DCPs and KDMs?"
+msgstr ""
+"%s用于签署DCP和KDMs的证书链包含一个小错误\n"
+"这将使得一些系统无法准确验证DCP。\n"
+"这个错误由%s引起，现在已经被修复了\n"
+"您想要重新创建签署DCPs和KDMs的证书链吗？"
+
+#: src/tools/dcpomatic.cc:1981
+#, c-format
+msgid ""
+"The certificate chain that %s uses for signing DCPs and KDMs has a validity "
+"period\n"
+"that is too long.  This will cause problems playing back DCPs on some "
+"systems.\n"
+"Do you want to re-create the certificate chain for signing DCPs and KDMs?"
+msgstr ""
+"%s用于签署DCP和KDMs的证书链具有时长过长的有效期，\n"
+"这将导致在某些系统上回放DCP时出现问题。\n"
+"您需要重新创建签署DCPs和KDMs的证书链吗？"
+
+#: src/tools/dcpomatic.cc:1995
+#, c-format
+msgid ""
+"The certificate chain that %s uses for signing DCPs and KDMs is inconsistent "
+"and\n"
+"cannot be used.  %s cannot start unless you re-create it.  Do you want to re-"
+"create\n"
+"the certificate chain for signing DCPs and KDMs?"
+msgstr ""
+"%s用于签署DCP和KDMs的证书链不一致且不能使用。\n"
+"除非重新创建，否则%s无法运行。\n"
+"您想重新创建签署DCPs和KDMs的证书链吗？"
+
+#: src/tools/dcpomatic_combiner.cc:167
+#, c++-format
+msgid ""
+"The directory {} already exists and is not empty.  Are you sure you want to "
+"use it?"
+msgstr "目录 {} 已经存在且不为空。确定要使用它？"
+
+#: src/tools/dcpomatic_disk.cc:299
+msgid "The disk you selected is no longer available.  Please choose another."
+msgstr "您选择的磁盘已不可用。请选择其他磁盘。"
+
+#: src/tools/dcpomatic_disk.cc:378
+#, c-format
+msgid ""
+"The drive %s could not be unmounted.\n"
+"Close any application that is using it, then try again. (%s)"
+msgstr ""
+"无法卸载驱动器%s。\n"
+"关闭任何正在使用它的应用程序，然后再试一次。(%s)"
+
+#: src/tools/dcpomatic_disk.cc:543 src/tools/dcpomatic_player.cc:1541
+msgid ""
+"The existing configuration failed to load.  Default values will be used "
+"instead.  These may take a short time to create."
+msgstr "现有配置文件损坏，系统将会使用默认的配置文件，请稍候。"
+
+#: src/tools/dcpomatic.cc:1577 src/tools/dcpomatic_player.cc:1117
+#, c-format
+msgid "There are no new versions of %s available."
+msgstr "%s 没有可用的新版本。"
+
+#: src/tools/dcpomatic_batch.cc:278 src/tools/dcpomatic.cc:1217
+#: src/tools/dcpomatic_disk.cc:274
+msgid "There are unfinished jobs; are you sure you want to quit?"
+msgstr "有未完成的操作，确定退出吗？"
+
+#: src/tools/dcpomatic.cc:486
+msgid ""
+"This film was created with an old version of DVD-o-matic and may not load "
+"correctly in this version.  Please check the film's settings carefully."
+msgstr ""
+"老版本DVD-o-matic中创建的工程无法在高于创建版本中被打开，具体请参考设置。"
+
+#: src/tools/dcpomatic_player.cc:460
+#, c-format
+msgid ""
+"This looks like a %s project folder, which cannot be loaded into the "
+"player.  Choose the DCP folder inside the %s project folder if that's what "
+"you want to play."
+msgstr ""
+"这似乎是 %s 项目文件夹，播放器无法加载。如果要播放，请选择 %s 项目文件夹中的"
+"DCP目录。"
+
+#: src/tools/dcpomatic_verifier.cc:185
+msgid ""
+"Tick to check details of the picture asset, such as frame sizes and JPEG2000 "
+"bitstream validity.  These checks are quite time-consuming."
+msgstr ""
+"勾选以检查图像资产的详细信息，如帧大小和JPEG2000比特流的有效性。这些检查相当"
+"耗时。"
+
+#: src/tools/dcpomatic_player.cc:738
+msgid "Timing..."
+msgstr "计时..."
+
+#: src/tools/dcpomatic_disk.cc:119
+msgid "Tools"
+msgstr "工具"
+
+#: src/tools/dcpomatic.cc:591
+#, c-format
+msgid "Try removing the %s characters from your folder name."
+msgstr "尝试将文件夹名中的 %s 字符移除。"
+
+#: src/tools/dcpomatic_playlist.cc:340
+msgid "Type"
+msgstr "类型"
+
+#: src/tools/dcpomatic_batch.cc:279 src/tools/dcpomatic.cc:1218
+#: src/tools/dcpomatic_disk.cc:275
+msgid "Unfinished jobs"
+msgstr "未完成的进程"
+
+#: src/tools/dcpomatic_disk.cc:118
+msgid "Uninstall..."
+msgstr "卸载…"
+
+#: src/tools/dcpomatic_player.cc:865
+#, c-format
+msgid "Unrecognised file extension %s (use .jpg, .jpeg or .png)"
+msgstr "无法识别文件格式 %s（请使用 .jpg、.jpeg 或 .png）"
+
+#: src/tools/dcpomatic_playlist.cc:347
+msgid "Up"
+msgstr "向上"
+
+#: src/tools/dcpomatic.cc:1485
+msgid "User manual..."
+msgstr "用户手册..."
+
+#: src/tools/dcpomatic_verifier.cc:196
+msgid "Verify"
+msgstr "验证"
+
+#: src/tools/dcpomatic_player.cc:1046
+msgid "Verify DCP"
+msgstr "验证 DCP"
+
+#: src/tools/dcpomatic_player.cc:734
+msgid "Verify DCP..."
+msgstr "验证 DCP..."
+
+#: src/tools/dcpomatic_verifier.cc:182
+msgid "Verify picture asset details"
+msgstr "验证图像资产详细信息"
+
+#: src/tools/dcpomatic.cc:1467
+msgid "Version File (VF)..."
+msgstr "版本文件 (VF)…"
+
+#: src/tools/dcpomatic.cc:1464
+msgid "Video waveform..."
+msgstr "视频波形…"
+
+#: src/tools/dcpomatic_verifier.cc:189
+msgid "Write logs to DCP folders"
+msgstr "记录日志到DCP文件夹中"
+
+#: src/tools/dcpomatic_kdm.cc:795
+msgid ""
+"You are about to remove a DKDM.  This will make it impossible to decrypt the "
+"DCP that the DKDM was made for, and it cannot be undone.  Are you sure?"
+msgstr ""
+"您将删除当前DKDM，这会导致以后无法解密对应的DCP，并且无法找回DKDM。您确定要删"
+"除吗？"
+
+#: src/tools/dcpomatic.cc:997
+#, c-format
+msgid ""
+"You are making a DKDM which is encrypted by a private key held in\n"
+"\n"
+"<tt>%s</tt>\n"
+"\n"
+"It is <span weight=\"bold\" size=\"larger\">VITALLY IMPORTANT</span> that "
+"you <span weight=\"bold\" size=\"larger\">BACK UP THIS FILE</span> since if "
+"it is lost your DKDMs (and the DCPs they protect) will become useless."
+msgstr ""
+"您已经制作了一个通过私人密钥（private key）加密的DKDM，私人秘钥private key保"
+"存在\n"
+"\n"
+"<tt>%s</tt>\n"
+"\n"
+"这个文件 <span weight=\"bold\" size=\"larger\">非常重要</span> 请务必 <span "
+"weight=\"bold\" size=\"larger\">备份这个文件</span> 如果丢失，您的DKDM（包括"
+"生成的DCP包）将无法使用。"
+
+#: src/tools/dcpomatic.cc:860
+msgid ""
+"You are making an encrypted DCP.  It will not be possible to make KDMs for "
+"this DCP unless you have copies of the <tt>metadata.xml</tt> file within the "
+"film and the metadata files within the DCP.\n"
+"\n"
+"You should ensure that these files are <span weight=\"bold\" "
+"size=\"larger\">BACKED UP</span> if you want to make KDMs for this film."
+msgstr ""
+"您正在制作加密的DCP。除非您备份了下列文件<tt>metadata.xml</tt>的副本，并且在"
+"DCP中有元数据文件的副本。否则无法为此DCP制作KDM。 \n"
+"\n"
+"请在生成KDMs之前再次确认已经 <span weight=\"bold\" size=\"larger\">备份了</"
+"span> 这些文件。"
+
+#: src/tools/dcpomatic.cc:1763
+#, c-format
+msgid ""
+"You are running the 32-bit version of %s on a 64-bit version of Windows.  "
+"This will limit the memory available to %s and may cause errors.  You are "
+"strongly advised to install the 64-bit version of %s."
+msgstr ""
+"您正在Windows的64位系统中使用32位 %s 的版本。这会限制 %s 可用的内存，并且可能"
+"导致报错。强烈建议您安装64位 %s 的版本。"
+
+#: src/tools/dcpomatic_disk.cc:394
+msgid ""
+"You did not correctly confirm that you read the warning that was just "
+"shown.  Please try again."
+msgstr "您没有正确确认您已阅读了刚刚显示的警告。请再试一次。"
+
+#: src/tools/dcpomatic_batch.cc:343 src/tools/dcpomatic.cc:615
+#: src/tools/dcpomatic_editor.cc:457 src/tools/dcpomatic_player.cc:775
+#: src/tools/dcpomatic_player.cc:806
+msgid ""
+"You did not select a folder.  Make sure that you select a folder before "
+"clicking Open."
+msgstr "您没有选择文件夹。请确保您单击打开之前，选择一个文件夹。"
+
+#: src/tools/dcpomatic.cc:1081
+msgid "Your project contains no open subtitles, so there is nothing to export."
+msgstr ""
+
+#: src/tools/dcpomatic.cc:1086
+msgid ""
+"Your project contains open subtitles, but none are being used.  Tick the "
+"\"Use as\" checkbox for the subtitles that you want to use."
+msgstr ""
+
+#~ msgid "Choose a folder"
+#~ msgstr "选择一个文件夹"
+
+#~ msgid ""
+#~ "The player is dropping a lot of frames, so playback may not be accurate.\n"
+#~ "\n"
+#~ "<b>This does not necessarily mean that the DCP you are playing is "
+#~ "defective!</b>\n"
+#~ "\n"
+#~ "You may be able to improve player performance by:\n"
+#~ "• choosing 'decode at half resolution' or 'decode at quarter resolution' "
+#~ "from the View menu\n"
+#~ "• using a more powerful computer.\n"
+#~ msgstr ""
+#~ "播放器丢帧很严重，因此播放可能不准确。\n"
+#~ "<b> 这并不一定就是当前DCP有问题!</b>\n"
+#~ "您可以通过以下方式减少丢帧率:\n"
+#~ "• 从视图菜单中选择 “半分辨率解码” 或 “四分之一分辨率解码”\n"
+#~ "• 使用配置更高的计算机。\n"
+
+#, fuzzy, c-format
+#~ msgid ""
+#~ "You did not correctly confirm that you read the warning that was just "
+#~ "shown.  %s will close now.  Please try again."
+#~ msgstr ""
+#~ "您没有正确确认您已阅读了刚刚显示的警告。%s磁盘烧录器现在将关闭。请再试一"
+#~ "次。"
+
+#~ msgid "About DCP-o-matic"
+#~ msgstr "关于 DCP-o-matic"
+
+#~ msgid "Close DCP-o-matic"
+#~ msgstr "关闭 DCP-o-matic"
+
+#, fuzzy, c-format
+#~ msgid ""
+#~ "Could not write to DKDM recipients file at %s.  Your changes have not "
+#~ "been saved."
+#~ msgstr "不能保存影院数据%s。设置没有被保存。"
+
+#, c-format
+#~ msgid ""
+#~ "Could not write to cinemas file at %s.  Your changes have not been saved."
+#~ msgstr "不能保存影院数据%s。设置没有被保存。"
+
+#~ msgid "DCP-o-matic"
+#~ msgstr "DCP-o-matic"
+
+#~ msgid "DCP-o-matic Batch Converter"
+#~ msgstr "DCP-o-matic 批量转换"
+
+#~ msgid "DCP-o-matic Combiner"
+#~ msgstr "DCP-o-matic 组合器"
+
+#~ msgid "DCP-o-matic Editor"
+#~ msgstr "DCP-o-matic 编辑器"
+
+#~ msgid "DCP-o-matic Editor could not start."
+#~ msgstr "DCP-o-matic 编辑器无法启动。"
+
+#~ msgid "DCP-o-matic KDM Creator"
+#~ msgstr "DCP-o-matic KDM 创建器"
+
+#~ msgid "DCP-o-matic Player"
+#~ msgstr "DCP-o-matic 播放器"
+
+#~ msgid "DCP-o-matic Player could not start."
+#~ msgstr "DCP-o-matic 播放器无法启动。"
+
+#~ msgid "DCP-o-matic Playlist Editor"
+#~ msgstr "DCP-o-matic 播放列表编辑器"
+
+#, c-format
+#~ msgid ""
+#~ "The DCP and intermediate files for this film will take up about %.1f GB, "
+#~ "and the disk that you are using only has %.1f GB available.  You would "
+#~ "need half as much space if the filesystem supported hard links, but it "
+#~ "does not.  Do you want to continue anyway?"
+#~ msgstr ""
+#~ "创建该DCP包时大约需要 %.1f GB的缓存空间，而您当前的可用磁盘空间只有 %.1f "
+#~ "GB。如果文件系统支持硬链接则只需一半的空间即可，但它并不支持。您是否仍然继"
+#~ "续?"
+
+#~ msgid "Could not send translations"
+#~ msgstr "无法发送翻译"
+
+#~ msgid "Send translations..."
+#~ msgstr "发送翻译..."
+
+#~ msgid ""
+#~ "You must enter a valid email address when sending translations, otherwise "
+#~ "the DCP-o-matic maintainers cannot credit you or contact you with "
+#~ "questions."
+#~ msgstr ""
+#~ "发送翻译时，您必须输入有效的电子邮件地址，否则 DCP-o-matic 的维护人员无法"
+#~ "为您署名或向您咨询某些问题。"
+
+#~ msgid ""
+#~ "For some of these KDMs the recipient certificate's validity period will "
+#~ "not cover the whole of the KDM validity period.  This might cause "
+#~ "problems with the KDMs."
+#~ msgstr ""
+#~ "接收方证书的有效期将不包括其中一些KDM的有效期。这可能会导致KDM出现问题。"
+
+#~ msgid ""
+#~ "Some KDMs would have validity periods which are completely outside the "
+#~ "recipient certificate periods.  Such KDMs are very unlikely to work, so "
+#~ "will not be created."
+#~ msgstr ""
+#~ "有些KDM的有效期完全超出了接收方证书的有效期。这样的KDM不太可能起作用，因此"
+#~ "不会创建。"
+
+#, fuzzy
+#~ msgid "DCP-o-matic DCP Combiner"
+#~ msgstr "DCP-o-matic KDM 创建器"
+
+#, fuzzy
+#~ msgid "DCP-o-matic Combine"
+#~ msgstr "DCP-o-matic"
+
+#~ msgid "Pause"
+#~ msgstr "暂停"
+
+#~ msgid "Resume"
+#~ msgstr "继续"
+
+#~ msgid "Could not run konqueror"
+#~ msgstr "无法运行konqueror"
+
+#~ msgid "Could not show DCP"
+#~ msgstr "无法显示DCP"
+
+#~ msgid "The lock file is not present."
+#~ msgstr "锁定文件不存在."
+
+#~ msgid "The required display devices are not connected correctly."
+#~ msgstr "必要的显示设备没有被正确连接."
+
+#~ msgid "Verifying DCP"
+#~ msgstr "验证DCP中"
+
+#~ msgid "&Content"
+#~ msgstr "&内容"
+
+#~ msgid "Scale to fit &height"
+#~ msgstr "缩放到合适高度"
+
+#~ msgid "Scale to fit &width"
+#~ msgstr "缩放到合适宽度"
+
+#~ msgid "Disable timeline"
+#~ msgstr "禁用时间线"
+
+#~ msgid "E-cinema"
+#~ msgstr "E-cinema"
+
+#~ msgid "Format"
+#~ msgstr "格式"
+
+#~ msgid "Load playlist"
+#~ msgstr "载入播放列表"
+
+#~ msgid "Select playlist file"
+#~ msgstr "选择播放列表"
+
+#~ msgid "Skippable"
+#~ msgstr "可跳过的"
+
+#~ msgid "Some content in this playlist was not found."
+#~ msgstr "无法找到此播放列表中的一些内容."
+
+#~ msgid "Stop after play"
+#~ msgstr "在播放结束后停止"
+
+#~ msgid "&Properties..."
+#~ msgstr "&Propiedades..."
+
+#~ msgid ""
+#~ "An exception occurred (%s).  Please report this problem to the DCP-o-"
+#~ "matic author (carl@dcpomatic.com)."
+#~ msgstr ""
+#~ "Ha ocurrido una excepción (%s). Por favor informe del problema al creador "
+#~ "de DCP-o-matic (carl@dcpomatic.com)"
+
+#~ msgid ""
+#~ "An unknown exception occurred.  Please report this problem to the DCP-o-"
+#~ "matic author (carl@dcpomatic.com)."
+#~ msgstr ""
+#~ "Ha ocurrido una excepción desconocida. Por favor informe del problema al "
+#~ "creador de DCP-o-matic (carl@dcpomatic.com)"
+
+#~ msgid ""
+#~ "(C) 2012-2013 Carl Hetherington, Terrence Meiczinger, Paul Davis, Ole "
+#~ "Laursen"
+#~ msgstr ""
+#~ "(C) 2012-2013 Carl Hetherington, Terrence Meiczinger, Paul Davis, Ole "
+#~ "Laursen"
+
+#~ msgid "Free, open-source DCP generation from almost anything."
+#~ msgstr ""
+#~ "Generación libre y de código abierto de DCP a partir de casi cualquier "
+#~ "fuente."
+
+#~ msgid "&Analyse audio"
+#~ msgstr "&Analizar audio"
+
+#, fuzzy
+#~ msgid "The directory {} already exists."
+#~ msgstr "La carpeta %s ya existe."

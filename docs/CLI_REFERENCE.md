@@ -135,4 +135,4 @@ $messages
 - 退出码为 0 时仍应核对目标文件或目录，读取报告中的警告。验证器无法判断字幕翻译、字体外观或选轨是否符合用户意图。
 - 本机抽查结果为创建测试工程返回 0 并写出 `metadata.xml`，`dump` 可读取已有工程，缺少音视频 MXF 的样本验证返回 1。此处未测试完整编码和全部参数组合。
 
-参数依据为发布包三个程序的 `--help`。字幕约束可查阅 [创建器源码](../dcpomatic-libass-prototype/src/lib/create_cli.cc) 和 [编码器源码](../dcpomatic-libass-prototype/src/lib/encode_cli.cc)。源码工作区与 Windows 发布包的构建时间不同，遇到差异时以目标程序实测为准。
+参数依据为发布包三个程序的 `--help`。字幕约束可查阅 [创建器源码](../src/lib/create_cli.cc) 和 [编码器源码](../src/lib/encode_cli.cc)。源码工作区与 Windows 发布包的构建时间不同，遇到差异时以目标程序实测为准。

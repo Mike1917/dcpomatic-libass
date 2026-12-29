@@ -1,0 +1,2662 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-22 00:21+0200\n"
+"PO-Revision-Date: 2018-01-15 16:19-0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.0.5\n"
+
+#: src/lib/video_content.cc:515
+#, c-format
+msgid ""
+"\n"
+"Content frame rate %.4f\n"
+msgstr ""
+"\n"
+"Taxa de quadros do conteúdo %.4f\n"
+
+#: src/lib/video_content.cc:479
+#, c++-format
+msgid ""
+"\n"
+"Cropped to {}x{}"
+msgstr ""
+"\n"
+"Redimensionado para {}x{}"
+
+#: src/lib/video_content.cc:469
+#, c-format
+msgid ""
+"\n"
+"Display aspect ratio %.2f:1"
+msgstr ""
+"\n"
+"Proporções de exibição %.2f:1"
+
+#: src/lib/video_content.cc:503
+#, c++-format
+msgid ""
+"\n"
+"Padded with black to fit container {} ({}x{})"
+msgstr ""
+"\n"
+"Preenchido com barras pretas {} ({}x{})"
+
+#: src/lib/video_content.cc:493
+#, c++-format
+msgid ""
+"\n"
+"Scaled to {}x{}"
+msgstr ""
+"\n"
+"Redimensionado para {}x{}"
+
+#: src/lib/video_content.cc:497 src/lib/video_content.cc:508
+#, c-format
+msgid " (%.2f:1)"
+msgstr " (%.2f:1)"
+
+#. TRANSLATORS: the {} in this string will be filled in with a day of the week
+#. to say what day a job will finish.
+#: src/lib/job.cc:641
+#, c++-format
+msgid " on {}"
+msgstr " em {}"
+
+#: src/lib/config.cc:1262
+#, fuzzy
+msgid ""
+"$CPL_NAME\n"
+"\n"
+"CPL Filename: $CPL_FILENAME\n"
+"Type: $TYPE\n"
+"Format: $CONTAINER\n"
+"Audio: $AUDIO\n"
+"Audio Language: $AUDIO_LANGUAGE\n"
+"Subtitle Language: $SUBTITLE_LANGUAGE\n"
+"Length: $LENGTH\n"
+"Size: $SIZE\n"
+msgstr ""
+"$CPL_NAME\n"
+"\n"
+"Tipo: $TYPE\n"
+"Formato: $CONTAINER\n"
+"Áudio: $AUDIO\n"
+"Idioma do Áudio: $AUDIO_LANGUAGE\n"
+"Idioma da legenda: $SUBTITLE_LANGUAGE\n"
+"Duração: $LENGTH\n"
+"Tamanho: $SIZE\n"
+
+#: src/lib/config.cc:1240
+msgid "$JOB_NAME: $JOB_STATUS"
+msgstr ""
+
+#: src/lib/video_content.cc:464
+#, c-format
+msgid ", pixel aspect ratio %.2f:1"
+msgstr ", aspect ratio do pixel %.2f:1"
+
+#: src/lib/ratio.cc:44
+msgid "1.19"
+msgstr "1.19"
+
+#: src/lib/ratio.cc:45
+msgid "1.25"
+msgstr ""
+
+#: src/lib/ratio.cc:46
+msgid "1.33 (4:3)"
+msgstr "1.33 (4:3)"
+
+#: src/lib/ratio.cc:47
+msgid "1.38 (Academy)"
+msgstr "Academy (1.37:1)"
+
+#: src/lib/ratio.cc:48
+msgid "1.43 (IMAX)"
+msgstr "1.43 (IMAX)"
+
+#: src/lib/ratio.cc:49
+msgid "1.50"
+msgstr ""
+
+#: src/lib/ratio.cc:50
+msgid "1.66"
+msgstr "1.66"
+
+#: src/lib/ratio.cc:51
+msgid "1.78 (16:9 or HD)"
+msgstr "1.78 (16:9 ou HD)"
+
+#: src/lib/ratio.cc:52
+msgid "1.85 (Flat)"
+msgstr "1.85 (Flat)"
+
+#: src/lib/ratio.cc:57
+msgid "1.90 (Full frame)"
+msgstr "1.90 (Tela cheia)"
+
+#: src/lib/util.cc:614
+msgid "10"
+msgstr ""
+
+#: src/lib/util.cc:620
+#, fuzzy
+msgid "16"
+msgstr "1.66"
+
+#: src/lib/ratio.cc:53
+msgid "2.00"
+msgstr ""
+
+#: src/lib/ratio.cc:54
+msgid "2.21"
+msgstr ""
+
+#: src/lib/ratio.cc:55
+msgid "2.35 (35mm Scope)"
+msgstr "2.35 (35mm Scope)"
+
+#: src/lib/ratio.cc:56
+msgid "2.39 (Scope)"
+msgstr "2.39 (Scope)"
+
+#: src/lib/filter.cc:103
+msgid "3D denoiser"
+msgstr "Redutor de ruído 3D"
+
+#: src/lib/hints.cc:222
+msgid ""
+"4K 3D is only supported by a very limited number of projectors.  Unless you "
+"know that you will play this DCP back on a capable projector, it is "
+"advisable to set the DCP to be 2K in the \"DCP→Video\" tab."
+msgstr ""
+
+#: src/lib/util.cc:613
+msgid "9"
+msgstr ""
+
+#. TRANSLATORS: fps here is an abbreviation for frames per second
+#: src/lib/transcode_job.cc:184
+#, c++-format
+msgid "; {} fps"
+msgstr "; {} fps"
+
+#: src/lib/job.cc:646
+#, c++-format
+msgid "; {} remaining; finishing at {}{}"
+msgstr "; {} faltando; terminando em {}{}"
+
+#: src/lib/analytics.cc:58
+#, c++-format
+msgid ""
+"<h2>You have made {} DCPs with {}!</h2><img width=\"150\" height=\"193\" "
+"src=\"memory:me.jpg\" align=\"center\"><font size=\"+1\"><p>Hello. I'm Carl "
+"and I'm the developer of {}. I work on it in my spare time (with the help of "
+"a volunteer team of testers and translators) and I release it as free "
+"software.<p>If you find {} useful, please consider a donation to the "
+"project. Financial support will help me to spend more time developing {} and "
+"making it better!<p><ul><li><a href=\"https://dcpomatic.com/donate_amount?"
+"amount=40\">Go to Paypal to donate €40</a><li><a href=\"https://"
+"dcpomatic.com/donate_amount?amount=20\">Go to Paypal to donate €20</a><li><a "
+"href=\"https://dcpomatic.com/donate_amount?amount=10\">Go to Paypal to "
+"donate €10</a></ul><p>Thank you!</font>"
+msgstr ""
+
+#: src/lib/job.cc:294
+msgid ""
+"A bitmap (PNG) subtitle or font could not be written as its asset became "
+"full.  Split the project up into more reels, or set the subtitles to be "
+"'burnt in', and try again."
+msgstr ""
+
+#: src/lib/hints.cc:179
+#, fuzzy
+msgid ""
+"A few projectors have problems playing back very high bit-rate DCPs.  It is "
+"a good idea to drop the video bit rate down to about 200Mbit/s; this is "
+"unlikely to have any visible effect on the image."
+msgstr ""
+"Alguns projetores apresentam problemas no playback de DCPs com bit-rates "
+"muito altos. É boa prática manter o bit-rate JPEG2000 abaixo de 200Mbit/s; "
+"esse bit-rate produz conteúdo que é visualmente quase indistinguível de "
+"conteúdos encodados no limite de 250Mbits/s."
+
+#: src/lib/text_content.cc:230
+#, c++-format
+msgid ""
+"A subtitle or closed caption file in this project is marked with the "
+"language '{}', which {} does not recognise.  The file's language has been "
+"cleared."
+msgstr ""
+
+#: src/lib/ffmpeg_content.cc:637
+msgid "ARIB STD-B67 ('Hybrid log-gamma')"
+msgstr "ARIB STD-B67 ('Hybrid log-gamma')"
+
+#: src/lib/dcp_content_type.cc:63
+msgid "Advertisement"
+msgstr "Comercial"
+
+#: src/lib/hints.cc:156
+msgid ""
+"All of your content is in Scope (2.39:1) but your DCP's container is Flat "
+"(1.85:1).  This will letter-box your content inside a Flat (1.85:1) frame.  "
+"You may prefer to set your DCP's container to Scope (2.39:1) in the \"DCP\" "
+"tab."
+msgstr ""
+"Seu conteúdo tem aspecto Scope (2.39:1) ou mais largo, mas o conteúdo do seu "
+"DCP está definido como Flat (1.85:1). Seu DCP terá barras pretas nas partes "
+"superior e inferior do frame Flat. Talvez seja mais indicado criar um DCP "
+"Scope, escolhendo Scope (2.39:1) no tab \"DCP\"."
+
+#: src/lib/hints.cc:160
+#, fuzzy
+msgid ""
+"All of your content narrower than 1.90:1 but your DCP's container is Scope "
+"(2.39:1).  This will pillar-box your content.  You may prefer to set your "
+"DCP's container to have the same ratio as your content."
+msgstr ""
+"Seu conteúdo tem aspecto 1.85:1 ou mais estreito, mas o conteúdo do seu DCP "
+"está definido como Scope (2.39:1). Seu DCP terá barras pretas nas laterais "
+"do frame Scope. Talvez seja mais indicado criar um DCP Flat, escolhendo Flat "
+"(1.85:1) no tab \"DCP\"."
+
+#: src/lib/job.cc:115
+#, c++-format
+msgid "An error occurred whilst handling the file {}."
+msgstr "Ocorreu um erro de processamento com o arquivo {}."
+
+#: src/lib/analyse_audio_job.cc:73
+#, fuzzy
+msgid "Analysing audio"
+msgstr "Analisar áudio"
+
+#: src/lib/analyse_subtitles_job.cc:62
+#, fuzzy
+msgid "Analysing subtitles"
+msgstr "Buscando legendas"
+
+#: src/lib/hints.cc:379
+msgid ""
+"At least one marker comes after the end of the project and will be ignored."
+msgstr ""
+
+#: src/lib/hints.cc:530
+msgid "At least one of your closed caption files is larger than "
+msgstr ""
+
+#: src/lib/hints.cc:524
+msgid "At least one of your closed caption files' XML part is larger than "
+msgstr ""
+
+#: src/lib/hints.cc:536
+msgid "At least one of your subtitle files is larger than "
+msgstr ""
+
+#: src/lib/hints.cc:494
+msgid ""
+"At least one of your subtitle lines has more than 52 characters.  It is "
+"recommended to make each line 52 characters at most in length."
+msgstr ""
+
+#: src/lib/hints.cc:496
+msgid ""
+"At least one of your subtitle lines has more than 79 characters.  You should "
+"make each line 79 characters at most in length."
+msgstr ""
+
+#: src/lib/hints.cc:689
+msgid ""
+"At least one of your subtitles has more than 3 lines.  It is advisable to "
+"use no more than 3 lines."
+msgstr ""
+
+#: src/lib/hints.cc:656
+msgid ""
+"At least one of your subtitles lasts less than 15 frames.  It is advisable "
+"to make each subtitle at least 15 frames long."
+msgstr ""
+
+#: src/lib/hints.cc:661
+msgid ""
+"At least one of your subtitles starts less than 2 frames after the previous "
+"one.  It is advisable to make the gap between subtitles at least 2 frames."
+msgstr ""
+
+#: src/lib/hints.cc:732
+msgid ""
+"At least one piece of subtitle content has no specified language.  It is "
+"advisable to set the language for each piece of subtitle content in the "
+"\"Content→Timed text\" or \"Content→Open subtitles\" tab."
+msgstr ""
+
+#: src/lib/hints.cc:451
+msgid ""
+"At least one reel contains too may image (PNG) subtitles, and making a DCP "
+"will fail.  You need to split the DCP into more reels."
+msgstr ""
+
+#: src/lib/audio_content.cc:264
+#, c++-format
+msgid "Audio will be resampled from {}Hz to {}Hz"
+msgstr "O áudio será convertido de {}Hz para {}Hz"
+
+#: src/lib/audio_content.cc:266
+#, c++-format
+msgid "Audio will be resampled to {}Hz"
+msgstr "O áudio será convertido para {}Hz"
+
+#: src/lib/audio_content.cc:255
+msgid "Audio will not be resampled"
+msgstr "O áudio não terá sua taxa de amostragem alterada"
+
+#: src/lib/ffmpeg_content.cc:631
+msgid "BT1361 extended colour gamut"
+msgstr "Gama de cores extendida BT1361"
+
+#: src/lib/ffmpeg_content.cc:599
+msgid "BT2020"
+msgstr "BT2020"
+
+#: src/lib/ffmpeg_content.cc:654
+msgid "BT2020 constant luminance"
+msgstr "BT2020 com luminância constante"
+
+#: src/lib/ffmpeg_content.cc:633
+msgid "BT2020 for a 10-bit system"
+msgstr "BT2020 para sistema de 10-bits"
+
+#: src/lib/ffmpeg_content.cc:634
+msgid "BT2020 for a 12-bit system"
+msgstr "BT2020 para sistema de 12-bits"
+
+#: src/lib/ffmpeg_content.cc:653
+msgid "BT2020 non-constant luminance"
+msgstr "BT2020 com luminância não-constante"
+
+#: src/lib/ffmpeg_content.cc:659 src/lib/ffmpeg_content.cc:664
+msgid "BT2100"
+msgstr ""
+
+#: src/lib/ffmpeg_content.cc:595
+msgid "BT470BG"
+msgstr "BT470BG"
+
+#: src/lib/ffmpeg_content.cc:649
+msgid "BT470BG (BT601-6)"
+msgstr "BT470BG (BT601-6)"
+
+#: src/lib/ffmpeg_content.cc:594
+msgid "BT470M"
+msgstr "BT470M"
+
+#: src/lib/ffmpeg_content.cc:591 src/lib/ffmpeg_content.cc:620
+#: src/lib/ffmpeg_content.cc:645
+msgid "BT709"
+msgstr "BT709"
+
+#: src/lib/ffmpeg_content.cc:677
+msgid "Bits per pixel"
+msgstr "Bits por pixel"
+
+#: src/lib/filter.cc:99
+#, fuzzy
+msgid "Bob Weaver Deinterlacing Filter"
+msgstr "Yet Another Deinterlacing Filter (YADIF)"
+
+#: src/lib/util.cc:615
+msgid "BsL"
+msgstr "BsL"
+
+#: src/lib/util.cc:616
+msgid "BsR"
+msgstr "BsR"
+
+#: src/lib/util.cc:607
+msgid "C"
+msgstr "C"
+
+#: src/lib/exceptions.cc:196
+#, c++-format
+msgid "CPL {} not found"
+msgstr ""
+
+#: src/lib/job.cc:670
+msgid "Cancelled"
+msgstr "Cancelado"
+
+#: src/lib/make_dcp.cc:48
+#, fuzzy
+msgid "Cannot contain slashes"
+msgstr "não pode conter barras"
+
+#: src/lib/exceptions.cc:78
+#, c++-format
+msgid "Cannot handle pixel format {} during {}"
+msgstr "Impossível processar formato de pixel {} durante {}"
+
+#: src/lib/film.cc:1941
+msgid "Cannot make a KDM as this project is not encrypted."
+msgstr ""
+
+#: src/lib/util.cc:576
+msgid "Centre"
+msgstr "Central"
+
+#: src/lib/audio_content.cc:306
+msgid "Channels"
+msgstr "Canais"
+
+#: src/lib/job.cc:283
+msgid ""
+"Check the server settings in the TMS tab of preferences, or un-tick \"Upload "
+"DCP to TMS after creation\" if you do not want to upload your DCP."
+msgstr ""
+
+#: src/lib/transcode_job.cc:106
+msgid "Check their new settings, then try again."
+msgstr ""
+
+#: src/lib/check_content_job.cc:56
+#, fuzzy
+msgid "Checking content"
+msgstr "Examinar conteúdo"
+
+#: src/lib/reel_writer.cc:252
+msgid "Checking existing image data"
+msgstr "Verificando dados existentes de imagem"
+
+#: src/lib/ffmpeg_content.cc:657
+#, fuzzy
+msgid "Chroma-derived constant luminance"
+msgstr "BT2020 com luminância constante"
+
+#: src/lib/ffmpeg_content.cc:656
+#, fuzzy
+msgid "Chroma-derived non-constant luminance"
+msgstr "BT2020 com luminância não-constante"
+
+#: src/lib/dcp_content_type.cc:64
+msgid "Clip"
+msgstr ""
+
+#: src/lib/text_type.cc:85
+#, fuzzy
+msgid "Closed captions"
+msgstr "Redução de ruído"
+
+#: src/lib/text_type.cc:83
+#, fuzzy
+msgid "Closed subtitles"
+msgstr "Legendas em texto"
+
+#: src/lib/ffmpeg_content.cc:616
+msgid "Colour primaries"
+msgstr "Primárias de cor"
+
+#. TRANSLATORS: this means that the range of pixel values used in this
+#. file is unknown (not specified in the file).
+#. TRANSLATORS: this means that the range of pixel values used in this
+#. file is full, so that all possible pixel values are valid.
+#. TRANSLATORS: this means that the range of pixel values used in this
+#. file is unknown (not specified in the file).
+#. TRANSLATORS: this means that the range of pixel values used in this
+#. file is limited, so that not all possible values are valid.
+#. TRANSLATORS: this means that the range of pixel values used in this
+#. file is full, so that all possible pixel values are valid.
+#: src/lib/ffmpeg_content.cc:548 src/lib/ffmpeg_content.cc:555
+#: src/lib/ffmpeg_content.cc:562 src/lib/ffmpeg_content.cc:572
+#: src/lib/ffmpeg_content.cc:577 src/lib/ffmpeg_content.cc:582
+msgid "Colour range"
+msgstr "Gama de cores"
+
+#: src/lib/ffmpeg_content.cc:641
+msgid "Colour transfer characteristic"
+msgstr "Característica de transferência de cores"
+
+#: src/lib/ffmpeg_content.cc:674
+msgid "Colourspace"
+msgstr "Espaço de cor"
+
+#: src/lib/combine_dcp_job.cc:48
+msgid "Combine DCPs"
+msgstr ""
+
+#: src/lib/writer.cc:515
+msgid "Computing digests"
+msgstr "Computando processamento"
+
+#: src/lib/analytics.cc:56
+msgid "Congratulations!"
+msgstr ""
+
+#: src/lib/frame_rate_change.cc:88
+msgid "Content and DCP have the same rate.\n"
+msgstr "O conteúdo e o DCP tem a mesma taxa de quadros\n"
+
+#: src/lib/audio_content.cc:310
+#, fuzzy
+msgid "Content bit depth"
+msgstr "tipo de conteúdo"
+
+#: src/lib/audio_content.cc:307
+#, fuzzy
+msgid "Content sample rate"
+msgstr "Taxa de amostragem de áudio do conteúdo"
+
+#: src/lib/ffmpeg_content.cc:149
+msgid "Content to be joined must all have or not have audio"
+msgstr ""
+"Todos os conteúdos a serem concatenados devem conter ou não conter áudio"
+
+#: src/lib/ffmpeg_content.cc:152
+#, fuzzy
+msgid "Content to be joined must all have or not have subtitles or captions"
+msgstr ""
+"Todos os conteúdos a serem concatenados devem conter ou não conter legendas"
+
+#: src/lib/ffmpeg_content.cc:146
+msgid "Content to be joined must all have or not have video"
+msgstr ""
+"Todos os conteúdos a serem concatenados devem conter ou não conter vídeo"
+
+#: src/lib/text_content.cc:302
+#, fuzzy
+msgid ""
+"Content to be joined must both be main subtitle languages or both additional."
+msgstr ""
+"O conteúdo a ser concatenado deve ter o mesmo espaçamento de linha de "
+"legenda."
+
+#: src/lib/video_content.cc:203
+#, fuzzy
+msgid "Content to be joined must have all its video used or not used."
+msgstr "O conteúdo a ser concatenado deve ter a mesma taxa de quadros"
+
+#: src/lib/text_content.cc:257
+msgid "Content to be joined must have the same 'burn subtitles' setting."
+msgstr ""
+"O conteúdo a ser concatenado deve ter a mesma configuração de 'queimar "
+"legendas na imagem'."
+
+#: src/lib/text_content.cc:253
+msgid "Content to be joined must have the same 'use subtitles' setting."
+msgstr ""
+"O conteúdo a ser concatenado deve ter a mesma configuração em 'usar "
+"legendas'."
+
+#: src/lib/audio_content.cc:105
+msgid "Content to be joined must have the same audio delay."
+msgstr "O conteúdo a ser concatenado deve ter o mesmo atraso de áudio."
+
+#: src/lib/audio_content.cc:101
+msgid "Content to be joined must have the same audio gain."
+msgstr "O conteúdo a ser concatenado deve ter o mesmo ganho de áudio."
+
+#: src/lib/video_content.cc:235
+#, fuzzy
+msgid "Content to be joined must have the same burnt subtitle language."
+msgstr ""
+"O conteúdo a ser concatenado deve ter a mesma configuração de 'queimar "
+"legendas na imagem'."
+
+#: src/lib/video_content.cc:227
+msgid "Content to be joined must have the same colour conversion."
+msgstr "O conteúdo a ser concatenado deve ter a mesma conversão de cor."
+
+#: src/lib/video_content.cc:215
+msgid "Content to be joined must have the same crop."
+msgstr "O conteúdo a ser concatenado deve ter o mesmo recorte de imagem."
+
+#: src/lib/video_content.cc:219
+#, fuzzy
+msgid "Content to be joined must have the same custom ratio setting."
+msgstr ""
+"O conteúdo a ser concatenado deve ter o mesmo redimensionamento de imagem."
+
+#: src/lib/video_content.cc:223
+#, fuzzy
+msgid "Content to be joined must have the same custom size setting."
+msgstr ""
+"O conteúdo a ser concatenado deve ter o mesmo redimensionamento de imagem."
+
+#: src/lib/video_content.cc:231
+msgid "Content to be joined must have the same fades."
+msgstr ""
+"O conteúdo a ser concatenado deve ter as mesmas 'fade in' e 'fade out'."
+
+#: src/lib/text_content.cc:285
+msgid "Content to be joined must have the same outline width."
+msgstr "O conteúdo a ser concatenado deve ter a mesma largura de borda."
+
+#: src/lib/video_content.cc:207
+msgid "Content to be joined must have the same picture size."
+msgstr "O conteúdo a ser concatenado deve ter o mesmo tamanho de imagem."
+
+#: src/lib/text_content.cc:261
+msgid "Content to be joined must have the same subtitle X offset."
+msgstr ""
+"O conteúdo a ser concatenado deve ter o mesmo reposicionamento de legenda no "
+"eixo X."
+
+#: src/lib/text_content.cc:269
+msgid "Content to be joined must have the same subtitle X scale."
+msgstr ""
+"O conteúdo a ser concatenado deve ter o mesmo redimensionamento de legenda "
+"no eixo X."
+
+#: src/lib/text_content.cc:265
+msgid "Content to be joined must have the same subtitle Y offset."
+msgstr ""
+"O conteúdo a ser concatenado deve ter o mesmo reposicionamento de legenda no "
+"eixo Y."
+
+#: src/lib/text_content.cc:273
+msgid "Content to be joined must have the same subtitle Y scale."
+msgstr ""
+"O conteúdo a ser concatenado deve ter o mesmo redimensionamento de legenda "
+"no eixo Y."
+
+#: src/lib/text_content.cc:281
+msgid "Content to be joined must have the same subtitle fades."
+msgstr "O conteúdo a ser concatenado deve ter os mesmos fades de legendas."
+
+#: src/lib/text_content.cc:277
+msgid "Content to be joined must have the same subtitle line spacing."
+msgstr ""
+"O conteúdo a ser concatenado deve ter o mesmo espaçamento de linha de "
+"legenda."
+
+#: src/lib/content.cc:116 src/lib/content.cc:120
+msgid "Content to be joined must have the same video frame rate"
+msgstr "O conteúdo a ser concatenado deve ter a mesma taxa de quadros"
+
+#: src/lib/video_content.cc:211
+msgid "Content to be joined must have the same video frame type."
+msgstr "O conteúdo a ser concatenado deve ter o mesmo tipo de quadro."
+
+#: src/lib/text_content.cc:294
+#, fuzzy
+msgid "Content to be joined must use the same DCP track."
+msgstr "O conteúdo a ser concatenado deve usar as mesmas fontes."
+
+#: src/lib/text_content.cc:290 src/lib/text_content.cc:310
+msgid "Content to be joined must use the same fonts."
+msgstr "O conteúdo a ser concatenado deve usar as mesmas fontes."
+
+#: src/lib/ffmpeg_content.cc:173
+msgid "Content to be joined must use the same subtitle stream."
+msgstr "O conteúdo a ser concatenado deve usar a mesma faixa de legendas."
+
+#: src/lib/text_content.cc:298
+#, fuzzy
+msgid "Content to be joined must use the same text language."
+msgstr "O conteúdo a ser concatenado deve usar as mesmas fontes."
+
+#: src/lib/video_content.cc:455
+#, c++-format
+msgid "Content video is {}x{}"
+msgstr "O conteúdo tem {}x{}"
+
+#: src/lib/upload_job.cc:65
+msgid "Copy DCP to TMS"
+msgstr "Copiar DCP para TMS"
+
+#: src/lib/copy_to_drive_job.cc:119
+#, fuzzy
+msgid "Copying DCP"
+msgstr "copiando {}"
+
+#: src/lib/copy_to_drive_job.cc:61
+#, fuzzy, c++-format
+msgid "Copying DCPs to {}"
+msgstr "Copiar DCP para TMS"
+
+#: src/lib/reel_writer.cc:188
+#, fuzzy
+msgid "Copying existing asset"
+msgstr "Verificando dados existentes de imagem"
+
+#: src/lib/copy_to_drive_job.cc:58
+#, fuzzy, c++-format
+msgid ""
+"Copying {}\n"
+"to {}"
+msgstr "copiando {}"
+
+#: src/lib/scp_uploader.cc:56
+#, c++-format
+msgid "Could not connect to server {} ({})"
+msgstr "Impossível conectar com o servidor {} ({})"
+
+#: src/lib/scp_uploader.cc:105
+#, c++-format
+msgid "Could not create remote directory {} ({})"
+msgstr "Impossível criar diretório remoto {} ({})"
+
+#: src/lib/image_examiner.cc:64
+#, c++-format
+msgid "Could not decode JPEG2000 file {} ({})"
+msgstr "Impossível decodificar arquivo JPEG2000 {} ({})"
+
+#: src/lib/ffmpeg_image_proxy.cc:163
+#, fuzzy, c++-format
+msgid "Could not decode image ({})"
+msgstr "Impossível decodificar arquivo de imagem ({})"
+
+#: src/lib/unzipper.cc:77
+#, fuzzy, c++-format
+msgid "Could not find file {} in ZIP file"
+msgstr "Impossível abrir arquivo ZIP baixado"
+
+#: src/lib/encode_server_finder.cc:197
+#, fuzzy, c++-format
+msgid ""
+"Could not listen for remote encode servers.  Perhaps another instance of {} "
+"is running."
+msgstr ""
+"Impossível buscar servidores de codificação remotos.  Talvez haja outra "
+"instância de DCP-o-matic aberta."
+
+#: src/lib/internet.cc:166 src/lib/internet.cc:171
+msgid "Could not open downloaded ZIP file"
+msgstr "Impossível abrir arquivo ZIP baixado"
+
+#: src/lib/internet.cc:178
+#, fuzzy, c++-format
+msgid "Could not open downloaded ZIP file ({}:{}: {})"
+msgstr "Impossível abrir arquivo ZIP baixado"
+
+#: src/lib/config.cc:1164
+#, fuzzy
+msgid "Could not open file for writing"
+msgstr "não foi possível abrir o arquivo {} para gravação ({})"
+
+#: src/lib/ffmpeg_file_encoder.cc:282
+#, fuzzy, c++-format
+msgid "Could not open output file {} ({})"
+msgstr "não foi possível modificar o arquivo {} ({})"
+
+#: src/lib/job.cc:179 src/lib/job.cc:194
+#, c++-format
+msgid "Could not open {}"
+msgstr "Impossível abrir {}"
+
+#: src/lib/curl_uploader.cc:101 src/lib/scp_uploader.cc:121
+#, c++-format
+msgid "Could not open {} to send"
+msgstr "Impossível abrir {} para enviar"
+
+#: src/lib/dcp_subtitle.cc:59
+#, c++-format
+msgid "Could not read subtitles ({} / {})"
+msgstr "Impossível ler as legendas ({} / {})"
+
+#: src/lib/curl_uploader.cc:58
+msgid "Could not start transfer"
+msgstr "Impossível iniciar transferência"
+
+#: src/lib/curl_uploader.cc:109 src/lib/scp_uploader.cc:137
+#, c++-format
+msgid "Could not write to remote file ({})"
+msgstr "Impossível modificar arquivo remoto ({})"
+
+#: src/lib/util.cc:586
+msgid "D-BOX primary"
+msgstr "D-BOX primário"
+
+#: src/lib/util.cc:587
+msgid "D-BOX secondary"
+msgstr "D-BOX secundário"
+
+#: src/lib/audio_processor.cc:144 src/lib/util.cc:617
+msgid "DBP"
+msgstr "DBP"
+
+#: src/lib/audio_processor.cc:145 src/lib/util.cc:618
+msgid "DBS"
+msgstr "DBS"
+
+#: src/lib/ratio.cc:52
+msgid "DCI Flat"
+msgstr "DCI Flat"
+
+#: src/lib/ratio.cc:56
+msgid "DCI Scope"
+msgstr "DCI Scope"
+
+#: src/lib/film.cc:2049
+#, fuzzy
+msgid "DCP"
+msgstr "DBP"
+
+#: src/lib/film.cc:2046
+#, c++-format
+msgid "DCP (via {})"
+msgstr ""
+
+#: src/lib/dcp_subtitle_content.cc:142
+msgid "DCP XML subtitles"
+msgstr "Legendas XML do DCP"
+
+#: src/lib/audio_content.cc:336
+msgid "DCP sample rate"
+msgstr "Taxa de quadros do DCP"
+
+#: src/lib/frame_rate_change.cc:93
+#, fuzzy, c++-format
+msgid "DCP will contain 1 out of every {} frames of the content.\n"
+msgstr "O DCP vai utilizar frames intercalados do conteúdo.\n"
+
+#: src/lib/frame_rate_change.cc:103
+#, c-format
+msgid "DCP will run at %.1f%% of the content speed.\n"
+msgstr "O DCP vai ser exibido a %.1f%% da velocidade do conteúdo.\n"
+
+#: src/lib/frame_rate_change.cc:91
+msgid "DCP will use every other frame of the content.\n"
+msgstr "O DCP vai utilizar frames intercalados do conteúdo.\n"
+
+#: src/lib/film.cc:1858
+msgid ""
+"DCP-o-matic had to set your container to 1920x1080 as it's the only one that "
+"can be used with MPEG2 encoding."
+msgstr ""
+
+#: src/lib/film.cc:1862
+msgid ""
+"DCP-o-matic had to set your film to 2D as 3D is not yet supported with MPEG2 "
+"encoding."
+msgstr ""
+
+#: src/lib/film.cc:1866
+msgid ""
+"DCP-o-matic set your container to DCI Flat as it was previously 1920x1080 "
+"and that is not a standard ratio with JPEG2000 encoding."
+msgstr ""
+
+#: src/lib/datasat_ap2x.cc:28
+msgid "Datasat AP20 or AP25"
+msgstr ""
+
+#: src/lib/filter.cc:96 src/lib/filter.cc:97 src/lib/filter.cc:98
+#: src/lib/filter.cc:99 src/lib/filter.cc:100
+msgid "De-interlacing"
+msgstr "Desentrelaçamento de conteúdo"
+
+#: src/lib/config.cc:1225
+#, fuzzy, c++-format
+msgid ""
+"Dear Projectionist\n"
+"\n"
+"Please find attached KDMs for $CPL_NAME.\n"
+"\n"
+"Cinema: $CINEMA_NAME\n"
+"Screen(s): $SCREENS\n"
+"\n"
+"The KDMs are valid from $START_TIME until $END_TIME.\n"
+"\n"
+"Best regards,\n"
+"{}"
+msgstr ""
+"Querido projecionista,\n"
+"\n"
+"Enviamos em anexo os KDMs para $CPL_NAME.\n"
+"\n"
+"Cinema: $CINEMA_NAME\n"
+"Tela(s): $SCREENS\n"
+"\n"
+"Os KDMs são válidos de $START_TIME até $END_TIME.\n"
+"\n"
+"Atenciosamente,\n"
+"DCP-o-matic"
+
+#: src/lib/exceptions.cc:178
+#, c++-format
+msgid "Disk full when writing {}"
+msgstr ""
+
+#: src/lib/job.cc:268
+#, c++-format
+msgid "Disk full while writing {}"
+msgstr ""
+
+#: src/lib/dolby_cp750.cc:31
+#, fuzzy
+msgid "Dolby CP650 or CP750"
+msgstr "Dolby CP650 e CP750"
+
+#: src/lib/internet.cc:124
+#, fuzzy, c++-format
+msgid "Download failed ({} error {})"
+msgstr "Download falhou ({}/{} erro {})"
+
+#. TRANSLATORS: this is an abbreviation for "end credits", shown next to the pair of markers
+#. "FFEC" and "LFEC" ({First, Last} Frame of End Credits)
+#: src/lib/layout_markers.cc:145
+#, fuzzy
+msgid "EC"
+msgstr "C"
+
+#: src/lib/frame_rate_change.cc:95
+msgid "Each content frame will be doubled in the DCP.\n"
+msgstr "Cada quadro do conteúdo será duplicado no DCP\n"
+
+#: src/lib/frame_rate_change.cc:97
+#, c++-format
+msgid "Each content frame will be repeated {} more times in the DCP.\n"
+msgstr "Cada quadro do conteúdo será repetido {} vezes no DCP\n"
+
+#: src/lib/send_kdm_email_job.cc:93
+msgid "Email KDMs"
+msgstr "Enviar KDMs por email"
+
+#: src/lib/send_kdm_email_job.cc:96
+#, fuzzy, c++-format
+msgid "Email KDMs for {}"
+msgstr "Enviar KDMs por email para {}"
+
+#: src/lib/send_notification_email_job.cc:52
+msgid "Email notification"
+msgstr ""
+
+#: src/lib/send_problem_report_job.cc:68
+msgid "Email problem report"
+msgstr "Enviar relatório de erros por email"
+
+#: src/lib/send_problem_report_job.cc:71
+#, c++-format
+msgid "Email problem report for {}"
+msgstr "Enviar relatório de erros por email para {}"
+
+#: src/lib/dcp_film_encoder.cc:114 src/lib/ffmpeg_film_encoder.cc:134
+msgid "Encoding"
+msgstr "Codificação"
+
+#: src/lib/dcp_content_type.cc:67
+msgid "Episode"
+msgstr ""
+
+#: src/lib/exceptions.cc:85
+#, c++-format
+msgid "Error in subtitle file: saw {} while expecting {}"
+msgstr "Erro no arquivo de legenda:: {} encontrado quando se esperava {}"
+
+#: src/lib/job.cc:668
+#, c++-format
+msgid "Error: {}"
+msgstr "Erro: {}"
+
+#: src/lib/dcp_content_type.cc:69
+msgid "Event"
+msgstr ""
+
+#: src/lib/hints.cc:410
+#, fuzzy
+msgid "Examining audio"
+msgstr "Buscando legendas"
+
+#: src/lib/hints.cc:412
+msgid "Examining audio, subtitles and closed captions"
+msgstr ""
+
+#: src/lib/examine_content_job.cc:56
+#, fuzzy
+msgid "Examining content"
+msgstr "Examinar conteúdo"
+
+#: src/lib/examine_ffmpeg_subtitles_job.cc:54
+#, fuzzy
+msgid "Examining subtitles"
+msgstr "Buscando legendas"
+
+#: src/lib/hints.cc:408
+#, fuzzy
+msgid "Examining subtitles and closed captions"
+msgstr "Buscando legendas"
+
+#: src/lib/subtitle_film_encoder.cc:104
+#, fuzzy
+msgid "Extracting"
+msgstr "Classificação"
+
+#: src/lib/ffmpeg_content.cc:648
+msgid "FCC"
+msgstr "FCC"
+
+#: src/lib/fcpxml_content.cc:93
+#, fuzzy
+msgid "FCP XML subtitles"
+msgstr "Legendas XML do DCP"
+
+#: src/lib/scp_uploader.cc:68
+#, c++-format
+msgid "Failed to authenticate with server ({})"
+msgstr "Falha na autenticação com o servidor ({})"
+
+#: src/lib/job.cc:139 src/lib/job.cc:153
+#, fuzzy
+msgid "Failed to encode the DCP."
+msgstr "Falha no envio de email ({})"
+
+#: src/lib/email.cc:245 src/lib/email.cc:247
+#, fuzzy
+msgid "Failed to send email"
+msgstr "Falha no envio de email ({})"
+
+#: src/lib/dcp_content_type.cc:54
+msgid "Feature"
+msgstr "Longa-metragem"
+
+#: src/lib/content.cc:455
+msgid "Filename"
+msgstr "Nome do arquivo"
+
+#: src/lib/content.cc:455
+#, fuzzy
+msgid "Filenames"
+msgstr "Nome do arquivo"
+
+#: src/lib/transcode_job.cc:106 src/lib/transcode_job.cc:112
+msgid "Files have changed since they were added to the project."
+msgstr ""
+
+#: src/lib/ffmpeg_content.cc:598
+msgid "Film"
+msgstr "Filme"
+
+#: src/lib/ffmpeg_examiner.cc:99
+msgid "Finding length"
+msgstr "Buscando duração"
+
+#: src/lib/copy_to_drive_job.cc:112
+#, fuzzy
+msgid "Formatting drive"
+msgstr "Computando processamento"
+
+#: src/lib/content.cc:465
+msgid "Frame rate"
+msgstr "Taxa de quadros"
+
+#: src/lib/job.cc:612
+msgid "Friday"
+msgstr ""
+
+#: src/lib/ffmpeg_content.cc:582
+msgid "Full"
+msgstr "Full"
+
+#: src/lib/ffmpeg_content.cc:562
+#, c++-format
+msgid "Full (0-{})"
+msgstr "Full (0-{})"
+
+#: src/lib/ratio.cc:57
+msgid "Full frame"
+msgstr "Tela cheia"
+
+#: src/lib/audio_content.cc:324
+msgid "Full length in audio samples at DCP rate"
+msgstr "Duração total em amostras de áudio na taxa do DCP"
+
+#: src/lib/audio_content.cc:315
+msgid "Full length in audio samples at content rate"
+msgstr "Duração total em amostras de áudio na taxa do conteúdo"
+
+#: src/lib/audio_content.cc:337
+msgid "Full length in video frames at DCP rate"
+msgstr "Duração total em quadros de conteúdo na taxa do DCP"
+
+#: src/lib/audio_content.cc:333
+msgid "Full length in video frames at content rate"
+msgstr "Duração total em quadros de conteúdo na taxa do conteúdo"
+
+#: src/lib/j2k_encoder.cc:282
+msgid ""
+"GPU acceleration is enabled but the grok decoder is not working.  Please "
+"check your configuration and license, and ensure that you are connected to "
+"the internet."
+msgstr ""
+
+#: src/lib/ffmpeg_content.cc:623
+msgid "Gamma 22 (BT470M)"
+msgstr "Gama 22 (BT470M)"
+
+#: src/lib/ffmpeg_content.cc:624
+msgid "Gamma 28 (BT470BG)"
+msgstr "Gama 28 (BT470BG)"
+
+#: src/lib/filter.cc:101
+msgid "Gradient debander"
+msgstr "Removedor de posterização em gradações"
+
+#: src/lib/audio_processor.cc:142 src/lib/util.cc:611
+msgid "HI"
+msgstr "HI"
+
+#: src/lib/util.cc:580
+msgid "Hearing impaired"
+msgstr "Trilha deficientes auditivos"
+
+#: src/lib/filter.cc:104
+msgid "High quality 3D denoiser"
+msgstr "Redutor de ruído 3D de alta qualidade"
+
+#: src/lib/dcp_content_type.cc:68
+msgid "Highlights"
+msgstr ""
+
+#: src/lib/filter.cc:93
+msgid "Horizontal flip"
+msgstr ""
+
+#: src/lib/audio_content.cc:307 src/lib/audio_content.cc:336
+msgid "Hz"
+msgstr "Hz"
+
+#: src/lib/ffmpeg_content.cc:632
+msgid "IEC61966-2-1 (sRGB or sYCC)"
+msgstr "IEC61966-2-1 (sRGB ou sYCC)"
+
+#: src/lib/ffmpeg_content.cc:630
+msgid "IEC61966-2-4"
+msgstr "IEC61966-2-4"
+
+#. TRANSLATORS: this is an abbreviation for "intermission", shown next to the pair of markers
+#. "FFOI" and "LFOI" ({First, Last} Frame of Intermission)
+#: src/lib/layout_markers.cc:142
+msgid "IN"
+msgstr ""
+
+#: src/lib/hints.cc:198
+msgid "If you do use 25fps you should change your DCP standard to SMPTE."
+msgstr ""
+
+#: src/lib/hints.cc:261
+msgid ""
+"In general it is now advisable to make SMPTE DCPs unless you have a "
+"particular reason to use Interop.  It is advisable to set your DCP to use "
+"the SMPTE standard in the \"DCP\" tab."
+msgstr ""
+
+#: src/lib/hints.cc:649
+msgid ""
+"It is advisable to put your first subtitle at least 4 seconds after the "
+"start of the DCP to make sure it is seen."
+msgstr ""
+
+#: src/lib/job.cc:169 src/lib/job.cc:204 src/lib/job.cc:308 src/lib/job.cc:318
+#, fuzzy, c++-format
+msgid "It is not known what caused this error.  {}"
+msgstr "Erro desconhecido."
+
+#: src/lib/ffmpeg_content.cc:612
+msgid "JEDEC P22"
+msgstr ""
+
+#: src/lib/config.cc:414 src/lib/config.cc:1222
+msgid "KDM delivery: $CPL_NAME"
+msgstr "Entrega de KDM: $CPL_NAME"
+
+#: src/lib/filter.cc:97
+msgid "Kernel deinterlacer"
+msgstr "Desentrelaçador (kernel)"
+
+#. TRANSLATORS: L here is an abbreviation for "left", to indicate the left-eye part of a 3D export
+#: src/lib/ffmpeg_film_encoder.cc:265 src/lib/util.cc:605
+msgid "L"
+msgstr "L"
+
+#: src/lib/mid_side_decoder.cc:106 src/lib/util.cc:574
+msgid "Left"
+msgstr "Esquerdo"
+
+#: src/lib/util.cc:582
+msgid "Left centre"
+msgstr "Esquerdo central"
+
+#: src/lib/util.cc:584
+msgid "Left rear surround"
+msgstr "Surround traseiro esquerdo"
+
+#: src/lib/util.cc:578
+msgid "Left surround"
+msgstr "Surround esquerdo"
+
+#: src/lib/video_content.cc:528
+msgid "Length"
+msgstr "Duração"
+
+#: src/lib/util.cc:608
+msgid "Lfe"
+msgstr "Lfe"
+
+#: src/lib/util.cc:577
+msgid "Lfe (sub)"
+msgstr "Lfe (sub)"
+
+#: src/lib/ffmpeg_content.cc:577
+msgid "Limited"
+msgstr "Limitado"
+
+#: src/lib/ffmpeg_content.cc:555
+#, fuzzy, c++-format
+msgid "Limited / video ({}-{})"
+msgstr "Limitado ({}-{})"
+
+#: src/lib/ffmpeg_content.cc:627
+msgid "Linear"
+msgstr "Linear"
+
+#: src/lib/ffmpeg_content.cc:628
+msgid "Logarithmic (100:1 range)"
+msgstr "Logarítmico (faixa 100:1)"
+
+#: src/lib/ffmpeg_content.cc:629
+msgid "Logarithmic (316:1 range)"
+msgstr "Logarítmico (faixa 316:1)"
+
+#: src/lib/exceptions.cc:162
+msgid "Lost communication between main and writer processes"
+msgstr ""
+
+#: src/lib/util.cc:609
+msgid "Ls"
+msgstr "Ls"
+
+#. TRANSLATORS: this is an abbreviation for "moving credits", shown next to the pair of markers
+#. "FFMC" and "LFMC" ({First, Last} Frame of Moving Credits)
+#: src/lib/layout_markers.cc:148
+#, fuzzy
+msgid "MC"
+msgstr "C"
+
+#: src/lib/mid_side_decoder.cc:39
+msgid "Mid-side decoder"
+msgstr "Decodificador Mid-Side (MS)"
+
+#: src/lib/filter.cc:101 src/lib/filter.cc:102 src/lib/filter.cc:105
+#: src/lib/filter.cc:107
+msgid "Misc"
+msgstr "Misc"
+
+#: src/lib/dcp_examiner.cc:196
+msgid "Mismatched audio channel counts in DCP"
+msgstr "Contagem de canais inconsistente no DCP"
+
+#: src/lib/dcp_examiner.cc:204
+msgid "Mismatched audio sample rates in DCP"
+msgstr "Taxas de amostragem de áudio inconsistentes no DCP"
+
+#: src/lib/dcp_examiner.cc:165
+msgid "Mismatched frame rates in DCP"
+msgstr "Taxas de quadros inconsistentes no DCP"
+
+#: src/lib/dcp_examiner.cc:172
+msgid "Mismatched video sizes in DCP"
+msgstr "Tamanhos de conteúdo inconsistentes no DCP"
+
+#: src/lib/exceptions.cc:71
+#, fuzzy, c++-format
+msgid "Missing required setting {}"
+msgstr "falta configuração obrigatória {}"
+
+#: src/lib/job.cc:604
+msgid "Monday"
+msgstr ""
+
+#: src/lib/cover_sheet.cc:91
+msgid "Mono"
+msgstr "Mono"
+
+#: src/lib/filter.cc:96
+msgid "Motion compensating deinterlacer"
+msgstr "Desentrelaçador com compensação de movimento"
+
+#: src/lib/dcp_content.cc:213
+msgid "No ASSETMAP or ASSETMAP.xml file found: is this a DCP?"
+msgstr ""
+
+#: src/lib/dcp_examiner.cc:113
+msgid "No CPLs found in DCP"
+msgstr ""
+
+#: src/lib/dcp_decoder.cc:114
+msgid "No CPLs found in DCP."
+msgstr ""
+
+#: src/lib/kdm_with_metadata.cc:217
+#, fuzzy
+msgid "No from address configured in the KDM Email tab of preferences"
+msgstr "Nenhum servidor de email configurado nas preferências"
+
+#: src/lib/kdm_with_metadata.cc:213 src/lib/send_notification_email_job.cc:69
+#, fuzzy
+msgid "No outgoing mail server configured in the Email tab of preferences"
+msgstr "Nenhum servidor de email configurado nas preferências"
+
+#: src/lib/image_content.cc:131
+msgid "No valid image files were found in the folder."
+msgstr "Não foram encontradas imagens válidas na pasta."
+
+#: src/lib/filter.cc:103 src/lib/filter.cc:104 src/lib/filter.cc:106
+msgid "Noise reduction"
+msgstr "Redução de ruído"
+
+#: src/lib/cover_sheet.cc:59 src/lib/cover_sheet.cc:66
+#: src/lib/cover_sheet.cc:89
+msgid "None"
+msgstr "Nenhum"
+
+#: src/lib/job.cc:660
+msgid "OK"
+msgstr ""
+
+#: src/lib/job.cc:665
+#, fuzzy, c++-format
+msgid "OK (ran for {} from {} to {})"
+msgstr "OK (executou por {})"
+
+#: src/lib/job.cc:663
+#, c++-format
+msgid "OK (ran for {})"
+msgstr "OK (executou por {})"
+
+#: src/lib/content.cc:105
+msgid "Only the first piece of content to be joined can have a start trim."
+msgstr ""
+"Apenas o primeiro conteúdo a ser concatenado pode ter um corte de início."
+
+#: src/lib/content.cc:109
+msgid "Only the last piece of content to be joined can have an end trim."
+msgstr "Apenas o último conteúdo a ser concatenado pode ter um corte de fim."
+
+#: src/lib/text_type.cc:81
+#, fuzzy
+msgid "Open captions"
+msgstr "Redução de ruído"
+
+#: src/lib/text_type.cc:79
+#, fuzzy
+msgid "Open subtitles"
+msgstr "Legendas em texto"
+
+#: src/lib/transcode_job.cc:113
+#, c++-format
+msgid ""
+"Open the project in {}, check the settings, then save it before trying again."
+msgstr ""
+
+#: src/lib/filter.cc:92 src/lib/filter.cc:93 src/lib/filter.cc:94
+#: src/lib/filter.cc:95
+msgid "Orientation"
+msgstr ""
+
+#: src/lib/job.cc:226
+msgid "Out of memory"
+msgstr "Sem memória"
+
+#: src/lib/filter.cc:106
+msgid "Overcomplete wavelet denoiser"
+msgstr "Redução de ruído tipo overcomplete wavelet"
+
+#: src/lib/colour_conversion.cc:293
+msgid "P3 D60 (~6000K)"
+msgstr ""
+
+#: src/lib/colour_conversion.cc:292
+msgid "P3 D65 (~6500K)"
+msgstr ""
+
+#: src/lib/colour_conversion.cc:291
+msgid "P3 DCI (~6300K)"
+msgstr ""
+
+#: src/lib/util.cc:1103
+#, c++-format
+msgid ""
+"Please report this problem by using Help -> Report a problem or via email to "
+"{}"
+msgstr ""
+
+#: src/lib/dcp_content_type.cc:61
+msgid "Policy"
+msgstr "Comunicado"
+
+#: src/lib/filter.cc:107
+msgid "Premultiply alpha channel"
+msgstr ""
+
+#: src/lib/content.cc:474
+msgid "Prepared for video frame rate"
+msgstr "Preparado para frame rate de vídeo"
+
+#: src/lib/exceptions.cc:106
+#, c++-format
+msgid "Programming error at {}:{} {}"
+msgstr "Erro de programação em {}:{} {}"
+
+#: src/lib/dcp_content_type.cc:65
+msgid "Promo"
+msgstr ""
+
+#: src/lib/dcp_content_type.cc:62
+msgid "Public Service Announcement"
+msgstr "Anúncio de Utilidade Pública"
+
+#. TRANSLATORS: R here is an abbreviation for "right", to indicate the right-eye part of a 3D export
+#: src/lib/ffmpeg_film_encoder.cc:270 src/lib/util.cc:606
+msgid "R"
+msgstr "R"
+
+#. TRANSLATORS: this is an abbreviation for "ratings band", shown next to the pair of markers
+#. "FFOB" and "LFOB" ({First, Last} Frame of Band)
+#: src/lib/layout_markers.cc:136
+#, fuzzy
+msgid "RB"
+msgstr "R"
+
+#: src/lib/ffmpeg_content.cc:644
+msgid "RGB / sRGB (IEC61966-2-1)"
+msgstr "RGB / sRGB (IEC61966-2-1)"
+
+#: src/lib/dcp_content_type.cc:59
+msgid "Rating"
+msgstr "Classificação"
+
+#: src/lib/colour_conversion.cc:294
+msgid "Rec. 1886"
+msgstr "Rec. 1886"
+
+#: src/lib/colour_conversion.cc:295
+msgid "Rec. 2020"
+msgstr "Rec. 2020"
+
+#: src/lib/colour_conversion.cc:289
+msgid "Rec. 601"
+msgstr "Rec. 601"
+
+#: src/lib/colour_conversion.cc:290
+msgid "Rec. 709"
+msgstr "Rec. 709"
+
+#: src/lib/mid_side_decoder.cc:107 src/lib/util.cc:575
+msgid "Right"
+msgstr "Direito"
+
+#: src/lib/util.cc:583
+msgid "Right centre"
+msgstr "Direito central"
+
+#: src/lib/util.cc:585
+msgid "Right rear surround"
+msgstr "Surround traseiro direito"
+
+#: src/lib/util.cc:579
+msgid "Right surround"
+msgstr "Surround direito"
+
+#: src/lib/filter.cc:95
+msgid "Rotate 90 degrees anti-clockwise"
+msgstr ""
+
+#: src/lib/filter.cc:94
+msgid "Rotate 90 degrees clockwise"
+msgstr ""
+
+#: src/lib/util.cc:610
+msgid "Rs"
+msgstr "Rs"
+
+#: src/lib/colour_conversion.cc:296
+msgid "S-Gamut3/S-Log3"
+msgstr "S-Gamut3/S-Log3"
+
+#: src/lib/ffmpeg_content.cc:596 src/lib/ffmpeg_content.cc:625
+msgid "SMPTE 170M (BT601)"
+msgstr "SMPTE 170M (BT601)"
+
+#: src/lib/ffmpeg_content.cc:650
+msgid "SMPTE 170M (BT601-6)"
+msgstr "SMPTE 170M (BT601-6)"
+
+#: src/lib/ffmpeg_content.cc:655
+msgid "SMPTE 2085, Y'D'zD'x"
+msgstr "SMPTE 2085, Y'D'zD'x"
+
+#: src/lib/ffmpeg_content.cc:597 src/lib/ffmpeg_content.cc:626
+#: src/lib/ffmpeg_content.cc:651
+msgid "SMPTE 240M"
+msgstr "SMPTE 240M"
+
+#: src/lib/hints.cc:714
+msgid ""
+"SMPTE DCPs with the type FTR (feature) should have markers for the first "
+"frame of end credits (FFEC) and the first frame of moving credits (FFMC).  "
+"You should add these markers using the 'Markers' button in the \"DCP\" tab."
+msgstr ""
+
+#: src/lib/ffmpeg_content.cc:635
+msgid "SMPTE ST 2084 for 10, 12, 14 and 16 bit systems"
+msgstr "SMPTE ST 2084 para sistemas de 10, 12, 14 e 16 bits"
+
+#: src/lib/ffmpeg_content.cc:660
+#, fuzzy
+msgid "SMPTE ST 2128, IPT-C2"
+msgstr "SMPTE ST 428-1"
+
+#: src/lib/ffmpeg_content.cc:636
+msgid "SMPTE ST 428-1"
+msgstr "SMPTE ST 428-1"
+
+#: src/lib/ffmpeg_content.cc:600
+msgid "SMPTE ST 428-1 (CIE 1931 XYZ)"
+msgstr "SMPTE ST 428-1 (CIE 1931 XYZ)"
+
+#: src/lib/ffmpeg_content.cc:601
+msgid "SMPTE ST 431-2 (2011)"
+msgstr "SMPTE ST 431-2 (2011)"
+
+#: src/lib/ffmpeg_content.cc:602
+msgid "SMPTE ST 432-1 D65 (2010)"
+msgstr "SMPTE ST 432-1 D65 (2010)"
+
+#: src/lib/job.cc:297
+msgid ""
+"SMPTE text assets have a limit of 4096 'resources', which include PNG "
+"subtitles and fonts. The limit is less likely to be hit if you use more "
+"reels."
+msgstr ""
+
+#: src/lib/scp_uploader.cc:46
+#, fuzzy, c++-format
+msgid "SSH error [{}]"
+msgstr "SSH erro ({})"
+
+#: src/lib/scp_uploader.cc:62 src/lib/scp_uploader.cc:75
+#: src/lib/scp_uploader.cc:82
+#, fuzzy, c++-format
+msgid "SSH error [{}] ({})"
+msgstr "SSH erro ({})"
+
+#: src/lib/job.cc:614
+msgid "Saturday"
+msgstr ""
+
+#: src/lib/image_content.cc:117
+msgid "Scanning image files"
+msgstr "Processando arquivos de imagem"
+
+#: src/lib/send_problem_report_job.cc:85
+msgid "Sending email"
+msgstr "Enviando email"
+
+#: src/lib/dcp_content_type.cc:55
+msgid "Short"
+msgstr "Curta-metragem"
+
+#: src/lib/audio_processor.cc:146 src/lib/util.cc:619
+msgid "Sign"
+msgstr ""
+
+#: src/lib/video_content.cc:530
+msgid "Size"
+msgstr "Tamanho"
+
+#: src/lib/audio_content.cc:259
+#, c++-format
+msgid "Some audio will be resampled to {}Hz"
+msgstr "Alguns áudios serão reamostrados para {}Hz"
+
+#: src/lib/transcode_job.cc:118
+msgid "Some files have been changed since they were added to the project."
+msgstr ""
+
+#: src/lib/transcode_job.cc:105
+msgid ""
+"Some files have been changed since they were added to the project.\n"
+"\n"
+"These files will now be re-examined, so you may need to check their settings "
+"before trying again."
+msgstr ""
+
+#: src/lib/check_content_job.cc:86
+msgid ""
+"Some files have been changed since they were added to the project.\n"
+"\n"
+"These files will now be re-examined, so you may need to check their settings."
+msgstr ""
+
+#: src/lib/check_content_job.cc:94
+msgid ""
+"Some files must be re-examined due to a bug fix in DCP-o-matic.  You may "
+"need to check their settings."
+msgstr ""
+
+#: src/lib/hints.cc:630
+#, c++-format
+msgid ""
+"Some of your closed captions span more than {} lines, so they will be "
+"truncated."
+msgstr ""
+
+#: src/lib/hints.cc:752
+msgid ""
+"Some of your content has audio but you have not set the audio language.  It "
+"is advisable to set the audio language in the \"DCP\" tab unless your audio "
+"has no spoken parts."
+msgstr ""
+
+#: src/lib/hints.cc:823
+msgid ""
+"Some of your content is encrypted, and some not.  Though some distributors "
+"(e.g. Netflix) require subtitles not to be encrypted (even if picture and "
+"sound are), others will flag errors with the DCP made from this project.  If "
+"in doubt, set everything (picture, sound and text) to be either encrypted or "
+"not."
+msgstr ""
+
+#: src/lib/make_dcp.cc:69
+#, fuzzy
+msgid "Some of your content is missing"
+msgstr "uma parte do seu conteúdo está faltando"
+
+#: src/lib/make_dcp.cc:73
+#, fuzzy
+msgid "Some of your content needs a KDM"
+msgstr "uma parte do seu conteúdo necessita de KDM"
+
+#: src/lib/make_dcp.cc:76
+#, fuzzy
+msgid "Some of your content needs an OV"
+msgstr "uma parte do seu conteúdo necessita de uma versão original (OV)"
+
+#: src/lib/hints.cc:806
+#, c++-format
+msgid ""
+"Some of your video content contains an alpha channel, and {} cannot be "
+"certain how to process it.  Check that your video looks correct in the "
+"preview, and if not try enabling or disabling the 'premultiply' video filter "
+"in the content Advanced Settings dialogue box."
+msgstr ""
+
+#: src/lib/cover_sheet.cc:93
+msgid "Stereo"
+msgstr "Stereo"
+
+#: src/lib/dcp_content_type.cc:66
+#, fuzzy
+msgid "Stereo card"
+msgstr "Stereo"
+
+#: src/lib/upmixer_a.cc:51
+msgid "Stereo to 5.1 up-mixer A"
+msgstr "Upmix de estéreo para 5.1, tipo A"
+
+#: src/lib/upmixer_b.cc:47
+msgid "Stereo to 5.1 up-mixer B"
+msgstr "Upmix de estéreo para 5.1, tipo B"
+
+#: src/lib/job.cc:602
+msgid "Sunday"
+msgstr ""
+
+#. TRANSLATORS: this is an abbreviation for "title credits", shown next to the pair of markers
+#. "FFTC" and "LFTC" ({First, Last} Frame of Title Credits)
+#: src/lib/layout_markers.cc:139
+#, fuzzy
+msgid "TC"
+msgstr "C"
+
+#: src/lib/dcp_content_type.cc:60
+msgid "Teaser"
+msgstr "Teaser"
+
+#: src/lib/filter.cc:105
+msgid "Telecine filter"
+msgstr "Filtro de Telecine"
+
+#: src/lib/dcp_content_type.cc:57
+msgid "Test"
+msgstr "Teste"
+
+#: src/lib/string_text_file_content.cc:118
+msgid "Text subtitles"
+msgstr "Legendas em texto"
+
+#: src/lib/make_dcp.cc:56
+msgid "The DCP is empty, perhaps because all the content has zero length."
+msgstr ""
+
+#: src/lib/exceptions.cc:92
+msgid "The certificate chain for signing is invalid"
+msgstr "A cadeia de certificado para assinatura é inválida"
+
+#: src/lib/exceptions.cc:99
+#, c++-format
+msgid "The certificate chain for signing is invalid ({})"
+msgstr "A cadeia de certificado para assinatura é inválida ({})"
+
+#: src/lib/hints.cc:769
+#, c++-format
+msgid ""
+"The certificate chain that {} uses for signing DCPs and KDMs contains a "
+"small error which will prevent DCPs from being validated correctly on some "
+"systems.  It is advisable to re-create the signing certificate chain by "
+"clicking the \"Re-make certificates and key...\" button in the Keys page of "
+"Preferences."
+msgstr ""
+
+#: src/lib/hints.cc:777
+#, c++-format
+msgid ""
+"The certificate chain that {} uses for signing DCPs and KDMs has a validity "
+"period that is too long.  This will cause problems playing back DCPs on some "
+"systems. It is advisable to re-create the signing certificate chain by "
+"clicking the \"Re-make certificates and key...\" button in the Keys page of "
+"Preferences."
+msgstr ""
+
+#: src/lib/video_decoder.cc:69
+#, c++-format
+msgid ""
+"The content file {} is set as 3D but does not appear to contain 3D images.  "
+"Please set it to 2D.  You can still make a 3D DCP from this content by "
+"ticking the 3D option in the DCP video tab."
+msgstr ""
+
+#: src/lib/job.cc:121
+msgid ""
+"The drive that the film is stored on is low in disc space.  Free some more "
+"space and try again."
+msgstr ""
+"O drive que contém o filme está com pouco espaço. Libere espaço e tente "
+"novamente."
+
+#: src/lib/playlist.cc:242
+#, c++-format
+msgid "The file {} has been moved {} milliseconds earlier."
+msgstr "O arquivo {} foi adiantado {} milissegundos."
+
+#: src/lib/playlist.cc:237
+#, c++-format
+msgid "The file {} has been moved {} milliseconds later."
+msgstr "O arquivo {} foi atrasado {} milissegundos."
+
+#: src/lib/playlist.cc:262
+#, c++-format
+msgid "The file {} has been trimmed by {} milliseconds less."
+msgstr "O arquivo {} foi cortado por {} milissegundos a menos."
+
+#: src/lib/playlist.cc:257
+#, c++-format
+msgid "The file {} has been trimmed by {} milliseconds more."
+msgstr "O arquivo {} foi cortado por {} milissegundos a mais."
+
+#: src/lib/hints.cc:270
+msgid ""
+"The vast majority of cinemas in Europe, Australasia and North America expect "
+"DCPs encoded with JPEG2000 rather than MPEG2.  Make sure that your cinema "
+"really wants an old-style MPEG2 DCP."
+msgstr ""
+
+#: src/lib/release_notes.cc:87
+msgid ""
+"The vertical offset control for some subtitles now works in the opposite "
+"direction to how it was before.   You should check any subtitles in your "
+"project to make sure that they are placed where you want them."
+msgstr ""
+
+#: src/lib/hints.cc:251
+msgid ""
+"There is a large difference between the frame rate of your DCP and that of "
+"some of your content.  This will cause your audio to play back at a much "
+"lower or higher pitch than it should.  It is advisable to set your DCP frame "
+"rate to one closer to your content, provided that your target projection "
+"systems support your chosen DCP rate."
+msgstr ""
+
+#: src/lib/dcp_content.cc:765
+msgid "There is no video in this DCP"
+msgstr ""
+
+#: src/lib/job.cc:226
+msgid ""
+"There was not enough memory to do this.  If you are running a 32-bit "
+"operating system try reducing the number of encoding threads in the General "
+"tab of Preferences."
+msgstr ""
+"Não há memória suficiente para esta ação. Se você está rodando em um sistema "
+"de 32 bits, tente reduzir o número de threads para codificação no tab Geral "
+"das Preferências, no menu Editar."
+
+#: src/lib/util.cc:953
+#, c++-format
+msgid "This KDM was made for {} but not for its leaf certificate."
+msgstr ""
+
+#: src/lib/util.cc:951
+#, c++-format
+msgid "This KDM was not made for {}'s decryption certificate."
+msgstr ""
+
+#: src/lib/job.cc:141
+#, fuzzy, c++-format
+msgid ""
+"This error has probably occurred because you are running the 32-bit version "
+"of {} and trying to use too many encoding threads.  Please reduce the "
+"'number of threads {} should use' in the General tab of Preferences and try "
+"again."
+msgstr ""
+"Não há memória suficiente para esta ação. Se você está rodando em um sistema "
+"de 32 bits, tente reduzir o número de threads para codificação no tab Geral "
+"das Preferências, no menu Editar."
+
+#: src/lib/job.cc:155
+#, c++-format
+msgid ""
+"This error has probably occurred because you are running the 32-bit version "
+"of {}.  Please re-install {} with the 64-bit installer and try again."
+msgstr ""
+
+#: src/lib/exceptions.cc:113
+msgid ""
+"This file is a KDM.  KDMs should be added to DCP content by right-clicking "
+"the content and choosing \"Add KDM\"."
+msgstr ""
+"Este arquivo é um KDM.  KDMs devem ser adicionados a conteúdos DCPs clicando-"
+"se com o botão direito no conteúdo e escolhendo \"Adicionar KDM\"."
+
+#: src/lib/film.cc:557
+#, fuzzy, c++-format
+msgid ""
+"This film was created with a newer version of {}, and it cannot be loaded "
+"into this version.  Sorry!"
+msgstr ""
+"Este filme foi criado com uma versão mais recente de DCP-o-matic, e não pode "
+"ser carregado nesta versão. Desculpe-nos, e considere instalar uma versão "
+"mais recente!"
+
+#: src/lib/film.cc:538
+#, fuzzy, c++-format
+msgid ""
+"This film was created with an older version of {}, and unfortunately it "
+"cannot be loaded into this version.  You will need to create a new Film, re-"
+"add your content and set it up again.  Sorry!"
+msgstr ""
+"Este filme foi criado com uma versão mais recente de DCP-o-matic, e não pode "
+"ser carregado nesta versão. Será necessário criar um novo Filme, readicionar "
+"seu conteúdo e refazer os ajustes. Desculpe-nos, e considere instalar uma "
+"versão mais recente!"
+
+#: src/lib/job.cc:610
+msgid "Thursday"
+msgstr ""
+
+#: src/lib/text_type.cc:77
+msgid "Timed text"
+msgstr ""
+
+#: src/lib/job.cc:274
+msgid "Too many open files"
+msgstr ""
+
+#: src/lib/dcp_content_type.cc:56
+msgid "Trailer"
+msgstr "Trailer"
+
+#: src/lib/transcode_job.cc:74
+#, fuzzy, c++-format
+msgid "Transcoding {}"
+msgstr "Transcodificar {}"
+
+#: src/lib/dcp_content_type.cc:58
+msgid "Transitional"
+msgstr "Transicional"
+
+#: src/lib/job.cc:606
+msgid "Tuesday"
+msgstr ""
+
+#: src/lib/usl.cc:28
+msgid "USL"
+msgstr ""
+
+#: src/lib/internet.cc:187
+msgid "Unexpected ZIP file contents"
+msgstr "Conteúdo inesperado no arquivo ZIP"
+
+#: src/lib/image_proxy.cc:53
+msgid "Unexpected image type received by server"
+msgstr "Tipo de imagem inesperada recebida pelo servidor"
+
+#: src/lib/cover_sheet.cc:137 src/lib/cross_common.cc:103
+#: src/lib/dcp_text_track.cc:53
+#, fuzzy
+msgid "Unknown"
+msgstr "desconhecido"
+
+#: src/lib/job.cc:317
+msgid "Unknown error"
+msgstr "Erro desconhecido"
+
+#: src/lib/ffmpeg_decoder.cc:438
+#, c++-format
+msgid "Unrecognised audio sample format ({})"
+msgstr "Formato de amostragem de áudio desconhecido ({})"
+
+#: src/lib/filter.cc:102
+msgid "Unsharp mask and Gaussian blur"
+msgstr "Unsharp Mask e Blur Gaussiano"
+
+#: src/lib/ffmpeg_content.cc:548 src/lib/ffmpeg_content.cc:572
+#: src/lib/ffmpeg_content.cc:590 src/lib/ffmpeg_content.cc:592
+#: src/lib/ffmpeg_content.cc:593 src/lib/ffmpeg_content.cc:619
+#: src/lib/ffmpeg_content.cc:621 src/lib/ffmpeg_content.cc:622
+#: src/lib/ffmpeg_content.cc:646 src/lib/ffmpeg_content.cc:647
+msgid "Unspecified"
+msgstr "Não especificado"
+
+#: src/lib/colour_conversion.cc:247
+msgid "Untitled"
+msgstr "Sem_Título"
+
+#: src/lib/util.cc:588 src/lib/util.cc:589
+msgid "Unused"
+msgstr "Sem uso"
+
+#: src/lib/upmixer_a.cc:138 src/lib/upmixer_b.cc:148
+msgid "Upmix L"
+msgstr "Upmix L"
+
+#: src/lib/upmixer_a.cc:139 src/lib/upmixer_b.cc:149
+msgid "Upmix R"
+msgstr "Upmix R"
+
+#: src/lib/audio_processor.cc:143 src/lib/util.cc:612
+msgid "VI"
+msgstr "VI"
+
+#: src/lib/verify_dcp_job.cc:80
+msgid "Verify DCP"
+msgstr ""
+
+#: src/lib/copy_to_drive_job.cc:126
+msgid "Verifying copied files"
+msgstr ""
+
+#: src/lib/filter.cc:92
+msgid "Vertical flip"
+msgstr ""
+
+#: src/lib/fcpxml.cc:69
+#, c++-format
+msgid "Video refers to missing asset {}"
+msgstr ""
+
+#: src/lib/util.cc:581
+msgid "Visually impaired"
+msgstr "Trilha descritiva"
+
+#: src/lib/upload_job.cc:50
+msgid "Waiting"
+msgstr "Aguardando"
+
+#: src/lib/filter.cc:100
+#, fuzzy
+msgid "Weave filter"
+msgstr "Filtro de Telecine"
+
+#: src/lib/job.cc:608
+msgid "Wednesday"
+msgstr ""
+
+#: src/lib/ffmpeg_content.cc:652
+msgid "YCOCG"
+msgstr "YCOCG"
+
+#: src/lib/ffmpeg_content.cc:661
+msgid "YCgCo-R, even addition"
+msgstr ""
+
+#: src/lib/ffmpeg_content.cc:662
+msgid "YCgCo-R, odd addition"
+msgstr ""
+
+#: src/lib/filter.cc:98
+msgid "Yet Another Deinterlacing Filter"
+msgstr "Yet Another Deinterlacing Filter (YADIF)"
+
+#: src/lib/hints.cc:211
+#, fuzzy, c++-format
+msgid ""
+"You are set up for a DCP at a frame rate of {} fps.  This frame rate is not "
+"supported by all projectors.  It is advisable to change the DCP frame rate "
+"to {} fps."
+msgstr ""
+"Você configurou um DCP Interop em uma taxa de quadros que não é oficialmente "
+"suportada. Recomendamos a alteração da taxa de quadros do seu DCP para um "
+"valor padrão, ou que faça um DCP SMPTE."
+
+#: src/lib/hints.cc:195
+#, fuzzy, c++-format
+msgid ""
+"You are set up for a DCP at a frame rate of {} fps.  This frame rate is not "
+"supported by all projectors.  You may want to consider changing your frame "
+"rate to {} fps."
+msgstr ""
+"Você configurou um DCP Interop em uma taxa de quadros que não é oficialmente "
+"suportada. Recomendamos a alteração da taxa de quadros do seu DCP para um "
+"valor padrão, ou que faça um DCP SMPTE."
+
+#: src/lib/hints.cc:205
+#, fuzzy
+msgid ""
+"You are set up for a DCP frame rate of 30fps, which is not supported by all "
+"projectors.  Be aware that you may have compatibility problems."
+msgstr ""
+"Você configurou um DCP Interop em uma taxa de quadros que não é oficialmente "
+"suportada. Recomendamos a alteração da taxa de quadros do seu DCP para um "
+"valor padrão, ou que faça um DCP SMPTE."
+
+#: src/lib/hints.cc:325
+msgid ""
+"You are using 3D content but your DCP is set to 2D.  Set the DCP to 3D if "
+"you want to play it back on a 3D system (e.g. Real-D, MasterImage etc.)"
+msgstr ""
+"Você está usando conteúdo 3D mas seu DCP está configurado para 2D. Configure "
+"o DCP para 3D se quiser reprodução correta em um sistema 3D (por exemplo "
+"Real-D, MasterImage, etc.)"
+
+#: src/lib/hints.cc:128
+#, c++-format
+msgid ""
+"You are using {}'s stereo-to-5.1 upmixer.  This is experimental and may "
+"result in poor-quality audio.  If you continue, you should listen to the "
+"resulting DCP in a cinema to make sure that it sounds good."
+msgstr ""
+
+#: src/lib/film.cc:1795
+msgid ""
+"You have more than one piece of Atmos content, and they do not have the same "
+"frame rate.  You must remove some Atmos content."
+msgstr ""
+
+#: src/lib/hints.cc:637
+msgid ""
+"You have overlapping closed captions, which are not allowed in Interop "
+"DCPs.  Change your DCP standard to SMPTE."
+msgstr ""
+
+#: src/lib/hints.cc:293
+msgid ""
+"You have specified a font file which is larger than 640kB.  This is very "
+"likely to cause problems on playback."
+msgstr ""
+"Você especificou um arquivo de fonte que tem mais de 640kB. Isso muito "
+"provavelmente causará problemas na reprodução."
+
+#: src/lib/hints.cc:309
+#, c++-format
+msgid ""
+"You have {} files that look like they are VOB files from DVD. You should "
+"join them to ensure smooth joins between the files."
+msgstr ""
+"Você tem {} arquivos que parecem ser arquivos VOB de um DVD. É recomendado "
+"que você os concatene previamente para garantir uma reprodução sem cortes."
+
+#: src/lib/make_dcp.cc:52
+#, fuzzy
+msgid "You must add some content to the DCP before creating it"
+msgstr "você precisa adicionar conteúdo ao DCP antes de criá-lo"
+
+#: src/lib/hints.cc:113
+#, c++-format
+msgid ""
+"Your DCP has fewer than 6 audio channels.  This may cause problems on some "
+"projectors.  You may want to set the DCP to have 6 channels.  It does not "
+"matter if your content has fewer channels, as {} will fill the extras with "
+"silence."
+msgstr ""
+
+#: src/lib/hints.cc:795
+#, c++-format
+msgid ""
+"Your DCP has {} audio channels, rather than 8 or 16.  This may cause some "
+"distributors to raise QC errors when they check your DCP.  To avoid this, "
+"set the DCP audio channels to 8 or 16."
+msgstr ""
+
+#: src/lib/hints.cc:170
+#, fuzzy
+msgid ""
+"Your DCP uses an unusual container ratio.  This may cause problems on some "
+"projectors.  If possible, use Flat or Scope for the DCP container ratio."
+msgstr ""
+"Seu DCP tem um container fora do padrão. Isso pode causar problemas em "
+"alguns projetores. Se possível, use apenas Flat ou Scope nos formatos de "
+"container."
+
+#: src/lib/hints.cc:359
+#, c++-format
+msgid ""
+"Your audio level is very high (on {}).  You should reduce the gain of your "
+"audio content."
+msgstr ""
+"Seu nível de áudio é muito alto (no {}). Reduza o ganho no conteúdo de áudio."
+
+#: src/lib/playlist.cc:233
+msgid ""
+"Your project contains video content that was not aligned to a frame boundary."
+msgstr ""
+"Seu projeto contém conteúdo de vídeo que não foi alinhado a uma borda de "
+"quadro."
+
+#: src/lib/playlist.cc:253
+msgid ""
+"Your project contains video content whose trim was not aligned to a frame "
+"boundary."
+msgstr ""
+"Seu projeto contém conteúdo de vídeo cujo corte não foi alinhado a uma borda "
+"de quadro."
+
+#: src/lib/image_content.cc:78
+msgid "[moving images]"
+msgstr "[sequência de imagens]"
+
+#: src/lib/image_content.cc:76
+msgid "[still]"
+msgstr "[imagem estática]"
+
+#: src/lib/dcp_subtitle_content.cc:136 src/lib/fcpxml_content.cc:86
+#: src/lib/string_text_file_content.cc:111
+msgid "[subtitles]"
+msgstr "[legendas]"
+
+#. TRANSLATORS: _reel{} here is to be added to an export filename to indicate
+#. which reel it is.  Preserve the {}; it will be replaced with the reel number.
+#: src/lib/ffmpeg_film_encoder.cc:151
+#, c++-format
+msgid "_reel{}"
+msgstr ""
+
+#: src/lib/audio_content.cc:310
+msgid "bits"
+msgstr ""
+
+#: src/lib/dcpomatic_socket.cc:86 src/lib/dcpomatic_socket.cc:116
+msgid "connect timed out"
+msgstr "connect timed out"
+
+#: src/lib/uploader.cc:38
+msgid "connecting"
+msgstr "conectando"
+
+#: src/lib/make_dcp.cc:60
+msgid "content type"
+msgstr "tipo de conteúdo"
+
+#: src/lib/uploader.cc:79
+#, c++-format
+msgid "copying {}"
+msgstr "copiando {}"
+
+#: src/lib/ffmpeg.cc:118
+msgid "could not find stream information"
+msgstr "não foi possível encontrar informação do stream"
+
+#: src/lib/reel_writer.cc:402
+#, fuzzy, c++-format
+msgid "could not move atmos asset into the DCP ({})"
+msgstr "não foi possível mover os arquivos de áudio para o DCP ({})"
+
+#: src/lib/reel_writer.cc:385
+#, c++-format
+msgid "could not move audio asset into the DCP ({})"
+msgstr "não foi possível mover os arquivos de áudio para o DCP ({})"
+
+#: src/lib/exceptions.cc:38
+#, fuzzy, c++-format
+msgid "could not open file {} for read ({})"
+msgstr "não foi possível abrir o arquivo {} para leitura ({})"
+
+#: src/lib/exceptions.cc:37
+#, fuzzy, c++-format
+msgid "could not open file {} for read/write ({})"
+msgstr "não foi possível abrir o arquivo {} para leitura ({})"
+
+#: src/lib/exceptions.cc:38
+#, fuzzy, c++-format
+msgid "could not open file {} for write ({})"
+msgstr "não foi possível abrir o arquivo {} para gravação ({})"
+
+#: src/lib/exceptions.cc:57
+#, c++-format
+msgid "could not read from file {} ({})"
+msgstr "não foi possível ler do arquivo {} ({})"
+
+#: src/lib/exceptions.cc:64
+#, c++-format
+msgid "could not write to file {} ({})"
+msgstr "não foi possível modificar o arquivo {} ({})"
+
+#: src/lib/dcpomatic_socket.cc:112
+#, c++-format
+msgid "error during async_connect ({})"
+msgstr "erro durante async_connect ({})"
+
+#: src/lib/dcpomatic_socket.cc:82
+#, fuzzy, c++-format
+msgid "error during async_connect: ({})"
+msgstr "erro durante async_connect ({})"
+
+#: src/lib/dcpomatic_socket.cc:204
+#, c++-format
+msgid "error during async_read ({})"
+msgstr "erro durante async_read ({})"
+
+#: src/lib/dcpomatic_socket.cc:163
+#, c++-format
+msgid "error during async_write ({})"
+msgstr "erro durante async_write ({})"
+
+#: src/lib/content.cc:467 src/lib/content.cc:476
+msgid "frames per second"
+msgstr "quadros por segundo"
+
+#. TRANSLATORS: h here is an abbreviation for hours
+#: src/lib/util.cc:203
+msgid "h"
+msgstr "h"
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:724
+#, fuzzy
+msgid "it has a different frame rate to the film."
+msgstr "O filme tem uma taxa de quadros diferente deste DCP."
+
+#: src/lib/dcp_content.cc:804
+#, c++-format
+msgid ""
+"it has a different number of audio channels than the project; set the "
+"project to have {} channels."
+msgstr ""
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:840
+msgid ""
+"it has a start trim so its subtitles or closed captions must be re-written."
+msgstr ""
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:775
+#, fuzzy
+msgid "it is 2K and the film is 4K."
+msgstr "O filme está configurado como Interop e este DCP é SMPTE."
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:772
+#, fuzzy
+msgid "it is 4K and the film is 2K."
+msgstr "O filme está configurado como Interop e este DCP é SMPTE."
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:712
+#, fuzzy
+msgid "it is Interop and the film is set to SMPTE."
+msgstr "O filme está configurado como Interop e este DCP é SMPTE."
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:716
+#, fuzzy
+msgid "it is SMPTE and the film is set to Interop."
+msgstr "O filme está configurado como SMPTE e este DCP é Interop."
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:815
+#, fuzzy
+msgid "it overlaps other audio content."
+msgstr "Há outros conteúdos de áudio sobrepostos neste DCP. Remova-os."
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:850
+#, fuzzy
+msgid "it overlaps other text content."
+msgstr "Há outros conteúdos de áudio sobrepostos neste DCP. Remova-os."
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:790
+#, fuzzy
+msgid "it overlaps other video content."
+msgstr "Há outros conteúdos de vídeo sobrepostos neste DCP. Remova-os."
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:745
+#, fuzzy
+msgid ""
+"its reel start points are not included in the film's list; set the reel mode "
+"to 'split by video content'."
+msgstr ""
+"A duração dos rolos no filme difere da duração no DCP; coloque o modo "
+"'Rolos' em 'Dividir por arquivo de conteúdo'."
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:780
+#, fuzzy
+msgid "its video frame size differs from the film's."
+msgstr "O tamanho de quadro do vídeo difere daquele do DCP."
+
+#. TRANSLATORS: m here is an abbreviation for minutes
+#: src/lib/util.cc:212
+msgid "m"
+msgstr "m"
+
+#: src/lib/image_content.cc:94
+msgid "moving"
+msgstr "movendo"
+
+#: src/lib/make_dcp.cc:48
+msgid "name"
+msgstr "nome"
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:834
+msgid ""
+"one of its closed caption reels has a non-zero entry point so it must be re-"
+"written."
+msgstr ""
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:828
+msgid ""
+"one of its subtitle reels has a non-zero entry point so it must be re-"
+"written."
+msgstr ""
+
+#. TRANSLATORS: s here is an abbreviation for seconds
+#: src/lib/util.cc:222
+msgid "s"
+msgstr "s"
+
+#: src/lib/colour_conversion.cc:288
+msgid "sRGB"
+msgstr "sRGB"
+
+#: src/lib/image_content.cc:92
+msgid "still"
+msgstr "imagem estática"
+
+#: src/lib/ffmpeg_examiner.cc:391 src/lib/video_content.cc:364
+msgid "unknown"
+msgstr "desconhecido"
+
+#: src/lib/video_content.cc:528
+msgid "video frames"
+msgstr "quadros de vídeo"
+
+#: src/lib/cross_common.cc:106
+#, c++-format
+msgid "{} ({} GB) [{}]"
+msgstr ""
+
+#: src/lib/atmos_mxf_content.cc:95
+#, c++-format
+msgid "{} [Atmos]"
+msgstr "{} [Dolby Atmos]"
+
+#: src/lib/dcp_content.cc:385
+#, c++-format
+msgid "{} [DCP]"
+msgstr "{} [DCP]"
+
+#: src/lib/ffmpeg_content.cc:345
+#, c++-format
+msgid "{} [audio]"
+msgstr "{} [audio]"
+
+#: src/lib/ffmpeg_content.cc:341
+#, c++-format
+msgid "{} [movie]"
+msgstr "{} [movie]"
+
+#: src/lib/ffmpeg_content.cc:343 src/lib/video_mxf_content.cc:105
+#, c++-format
+msgid "{} [video]"
+msgstr "{} [video]"
+
+#: src/lib/job.cc:180 src/lib/job.cc:195
+#, fuzzy, c++-format
+msgid ""
+"{} could not open the file {} ({}).  Perhaps it does not exist or is in an "
+"unexpected format."
+msgstr ""
+"O DCP-o-matic não pôde abrir o arquivo {} ({}). Talvez o arquivo não exista "
+"ou tenha um formato não suportado."
+
+#: src/lib/film.cc:1832
+#, c++-format
+msgid ""
+"{} had to change your settings for referring to DCPs as OV.  Please review "
+"those settings to make sure they are what you want."
+msgstr ""
+
+#: src/lib/film.cc:1798
+#, c++-format
+msgid ""
+"{} had to change your settings so that the film's frame rate is the same as "
+"that of your Atmos content."
+msgstr ""
+
+#: src/lib/film.cc:1845
+#, c++-format
+msgid ""
+"{} had to remove one of your custom reel boundaries as it no longer lies "
+"within the film."
+msgstr ""
+
+#: src/lib/film.cc:1843
+#, c++-format
+msgid ""
+"{} had to remove some of your custom reel boundaries as they no longer lie "
+"within the film."
+msgstr ""
+
+#: src/lib/ffmpeg_content.cc:114
+#, fuzzy, c++-format
+msgid "{} no longer supports the `{}' filter, so it has been turned off."
+msgstr ""
+"O DCP-o-matic não aceita mais o filtro `{}', portanto ele foi desativado."
+
+#: src/lib/config.cc:424 src/lib/config.cc:1237
+#, c++-format
+msgid "{} notification"
+msgstr ""
+
+#: src/lib/transcode_job.cc:181
+#, c++-format
+msgid "{}; {}/{} frames"
+msgstr ""
+
+#~ msgid "Computing digest"
+#~ msgstr "Computando processamento"
+
+#~ msgid "P3"
+#~ msgstr "P3"
+
+#~ msgid "container"
+#~ msgstr "container"
+
+#, fuzzy
+#~ msgid "Copying video file into DCP"
+#~ msgstr "Tamanhos de conteúdo inconsistentes no DCP"
+
+#, fuzzy
+#~ msgid "they overlap other text content; remove the other content."
+#~ msgstr "Há outros conteúdos de vídeo sobrepostos neste DCP. Remova-os."
+
+#, fuzzy
+#~ msgid "it does not have closed captions in all its reels."
+#~ msgstr "O DCP não tem som em todos os rolos."
+
+#, fuzzy
+#~ msgid "it does not have open subtitles in all its reels."
+#~ msgstr "O DCP não tem legendas em todos os rolos."
+
+#, fuzzy
+#~ msgid "it does not have sound in all its reels."
+#~ msgstr "O DCP não tem som em todos os rolos."
+
+#~ msgid ""
+#~ "Your default container is not valid and has been changed to Flat (1.85:1)"
+#~ msgstr "Seu container padrão não é válido e foi alterado para Flat (1.85:1)"
+
+#~ msgid "Lc"
+#~ msgstr "Lc"
+
+#~ msgid "Rc"
+#~ msgstr "Rc"
+
+#, fuzzy
+#~ msgid "Content to be joined must have the same audio language."
+#~ msgstr "O conteúdo a ser concatenado deve ter o mesmo ganho de áudio."
+
+#~ msgid "Could not start SCP session ({})"
+#~ msgstr "Impossível iniciar sessão SCP ({})"
+
+#~ msgid "could not start SCP session ({})"
+#~ msgstr "não foi possível iniciar sessão SCP ({})"
+
+#~ msgid "could not start SSH session"
+#~ msgstr "não foi possível iniciar sessão SSH"
+
+#~ msgid "No scale"
+#~ msgstr "Não redimensionar"
+
+#~ msgid "No stretch"
+#~ msgstr "Não alargar"
+
+#~ msgid ""
+#~ "Your DCP has fewer than 6 audio channels.  This may cause problems on "
+#~ "some projectors."
+#~ msgstr ""
+#~ "Seu DCP tem menos de 6 canais de áudio. Isso pode causar problemas em "
+#~ "alguns projetores."
+
+#~ msgid ""
+#~ "However, setting your DCP frame rate to 24 or 48 will cause a significant "
+#~ "slowdown of your content, and SMPTE DCPs are not supported by all "
+#~ "projectors."
+#~ msgstr ""
+#~ "Entretanto, definir a taxa de quadros do seu DCP para 24 ou 48 causará "
+#~ "uma desaceleração significativa do conteúdo, e DCPs SMPTE não são "
+#~ "suportados por todos os projetores."
+
+#~ msgid ""
+#~ "However, setting your DCP frame rate to 24 or 48 will cause a significant "
+#~ "speed-up of your content, and SMPTE DCPs are not supported by all "
+#~ "projectors."
+#~ msgstr ""
+#~ "Entretanto, definir a taxa de quadros do seu DCP para 24 ou 48 causará "
+#~ "uma aceleração significativa do conteúdo, e DCPs SMPTE não são suportados "
+#~ "por todos os projetores."
+
+#~ msgid ""
+#~ "You are set up for an Interop DCP at a frame rate which is not officially "
+#~ "supported.  You are advised either to change the frame rate of your DCP "
+#~ "or to make a SMPTE DCP instead (although SMPTE DCPs are not supported by "
+#~ "all projectors)."
+#~ msgstr ""
+#~ "Você configurou um DCP Interop em uma taxa de quadros que não é "
+#~ "oficialmente suportada. Recomendamos a alteração da taxa de quadros do "
+#~ "seu DCP para um valor padrão, ou que faça um DCP SMPTE (lembrando que "
+#~ "DCPs SMPTE podem não funcionar em todos os projetores)."
+
+#~ msgid ""
+#~ "You are set up for an Interop DCP at a frame rate which is not officially "
+#~ "supported.  You are advised either to change the frame rate of your DCP "
+#~ "or to make a SMPTE DCP instead."
+#~ msgstr ""
+#~ "Você configurou um DCP Interop em uma taxa de quadros que não é "
+#~ "oficialmente suportada. Recomendamos a alteração da taxa de quadros do "
+#~ "seu DCP para um valor padrão, ou que faça um DCP SMPTE."
+
+#, fuzzy
+#~ msgid "Could not write whole file"
+#~ msgstr "Impossível modificar arquivo remoto ({})"
+
+#, fuzzy
+#~ msgid "Could not decode image file {} ({})"
+#~ msgstr "Impossível decodificar arquivo de imagem ({})"
+
+#, fuzzy
+#~ msgid "it overlaps other subtitle content; remove the other content."
+#~ msgstr "Há outros conteúdos de legenda sobrepostos neste DCP. Remova-os."
+
+#~ msgid ""
+#~ "The DCP {} was being referred to by this film.  This not now possible "
+#~ "because the reel sizes in the film no longer agree with those in the "
+#~ "imported DCP.\n"
+#~ "\n"
+#~ "Setting the 'Reel type' to 'split by video content' will probably help.\n"
+#~ "\n"
+#~ "After doing that you would need to re-tick the appropriate 'refer to "
+#~ "existing DCP' checkboxes."
+#~ msgstr ""
+#~ "O DCP OV {} estava sendo referenciado por este filme.  Isso não é mais "
+#~ "possível porque os tamanhos de rolo entre este filme e o DCP OV não "
+#~ "batem.\n"
+#~ "\n"
+#~ "Definir 'Rolos' para 'Dividir por arquivo de conteúdo' pode ajudar.\n"
+#~ "\n"
+#~ "Depois de fazer isso, você terá de reativar as opções \"Abrir de um DCP "
+#~ "existente'."
+
+#~ msgid "Could not find pixel format for video."
+#~ msgstr "Impossível encontrar formato de pixel para o vídeo"
+
+#~ msgid "2.35"
+#~ msgstr "2.35"
+
+#~ msgid "16:9"
+#~ msgstr "16:9"
+
+#~ msgid "4:3"
+#~ msgstr "4:3"
+
+#~ msgid "Finding length and subtitles"
+#~ msgstr "Buscando duração e legendas"
+
+#~ msgid "Encoding picture and sound"
+#~ msgstr "Convertendo imagem e som"
+
+#~ msgid "remaining"
+#~ msgstr "para terminar"
+
+#~ msgid ""
+#~ "The KDM does not decrypt the DCP.  Perhaps it is targeted at the wrong "
+#~ "CPL."
+#~ msgstr "O KDM não decripta o DCP. Talvez esteja direcionado ao CPL errado."
+
+#~ msgid "could not create file {}"
+#~ msgstr "não foi possível criar arquivo {}"
+
+#~ msgid "Computing audio digest"
+#~ msgstr "Computando processamento de áudio"
+
+#~ msgid "fps"
+#~ msgstr "fps"
+
+#~ msgid "frames"
+#~ msgstr "quadros"

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Encoding=UTF-8
+Version=1.0
+Type=Application
+Terminal=false
+Exec=@INSTALL_PREFIX@/bin/dcpomatic2_server
+Name=DCP-o-matic 2 Encode Server
+Icon=dcpomatic2_server
+Comment=DCP generator
+Categories=AudioVideo;Video

@@ -1,0 +1,1395 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-28 16:11+0200\n"
+"PO-Revision-Date: 2026-04-25 20:27+0900\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ja_JP\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.8\n"
+
+#: src/tools/dcpomatic_kdm.cc:491
+#, c-format
+msgid "%d KDM written to %s"
+msgstr "%dつのKDMを %s に書込みしました"
+
+#: src/tools/dcpomatic_kdm.cc:491
+#, c-format
+msgid "%d KDMs written to %s"
+msgstr "%dつのKDMを %s に書込みしました"
+
+#: src/tools/dcpomatic_combiner.cc:177
+#, fuzzy, c-format
+msgid "%s already exists as a file, so you cannot use it for a DCP."
+msgstr ""
+"%s は既にファイルとして存在するため、DCP として使用することはできません。"
+
+#: src/tools/dcpomatic_disk.cc:518 src/tools/dcpomatic_kdm.cc:944
+#: src/tools/dcpomatic_player.cc:1435
+#, c-format
+msgid "%s could not start"
+msgstr "%s を起動できませんでした"
+
+#: src/tools/dcpomatic_playlist.cc:717
+#, c-format
+msgid "%s could not start %s"
+msgstr "%s は %s を起動できませんでした"
+
+#: src/tools/dcpomatic_combiner.cc:272
+#, c-format
+msgid "%s could not start (%s)"
+msgstr "%s を起動できませんでした (%s)"
+
+#: src/tools/dcpomatic.cc:1817 src/tools/dcpomatic_editor.cc:573
+#, c-format
+msgid "%s could not start."
+msgstr "%s を開始できませんでした。"
+
+#: src/tools/dcpomatic_batch.cc:88
+msgid "&Add Film...\tCtrl-A"
+msgstr "プロジェクトを追加\tCtrl-A"
+
+#: src/tools/dcpomatic_player.cc:686
+msgid "&Add OV..."
+msgstr "&OVを追加"
+
+#: src/tools/dcpomatic_player.cc:694
+msgid "&Close"
+msgstr "&閉じる"
+
+#: src/tools/dcpomatic.cc:1405
+msgid "&Close\tCtrl-W"
+msgstr "&閉じる\tCtrl-W"
+
+#: src/tools/dcpomatic_batch.cc:110 src/tools/dcpomatic.cc:1491
+#: src/tools/dcpomatic_kdm.cc:347 src/tools/dcpomatic_player.cc:754
+#: src/tools/dcpomatic_playlist.cc:625
+msgid "&Edit"
+msgstr "&編集"
+
+#: src/tools/dcpomatic_batch.cc:90 src/tools/dcpomatic.cc:1412
+#: src/tools/dcpomatic_editor.cc:433 src/tools/dcpomatic_player.cc:698
+#: src/tools/dcpomatic_playlist.cc:609 src/tools/dcpomatic_verifier.cc:248
+msgid "&Exit"
+msgstr "&終了"
+
+#: src/tools/dcpomatic_batch.cc:108 src/tools/dcpomatic.cc:1490
+#: src/tools/dcpomatic_editor.cc:445 src/tools/dcpomatic_kdm.cc:346
+#: src/tools/dcpomatic_player.cc:751 src/tools/dcpomatic_playlist.cc:623
+#: src/tools/dcpomatic_verifier.cc:253
+msgid "&File"
+msgstr "&ファイル"
+
+#: src/tools/dcpomatic_batch.cc:113 src/tools/dcpomatic.cc:1495
+#: src/tools/dcpomatic_editor.cc:446 src/tools/dcpomatic_kdm.cc:349
+#: src/tools/dcpomatic_player.cc:758 src/tools/dcpomatic_playlist.cc:612
+#: src/tools/dcpomatic_playlist.cc:626 src/tools/dcpomatic_verifier.cc:257
+msgid "&Help"
+msgstr "&ヘルプ"
+
+#: src/tools/dcpomatic.cc:1492
+msgid "&Jobs"
+msgstr "&処理"
+
+#: src/tools/dcpomatic.cc:1436
+msgid "&Make DCP\tCtrl-M"
+msgstr "&DCPを作成\tCtrl-M"
+
+#: src/tools/dcpomatic.cc:1392 src/tools/dcpomatic_editor.cc:428
+#: src/tools/dcpomatic_player.cc:685
+msgid "&Open...\tCtrl-O"
+msgstr "&開く\tCtrl-O"
+
+#: src/tools/dcpomatic_batch.cc:96 src/tools/dcpomatic.cc:1427
+#: src/tools/dcpomatic_kdm.cc:336 src/tools/dcpomatic_player.cc:704
+#: src/tools/dcpomatic_playlist.cc:607
+msgid "&Preferences...\tCtrl-,"
+msgstr "&設定\tCtrl-,"
+
+#: src/tools/dcpomatic_batch.cc:99 src/tools/dcpomatic.cc:1431
+#: src/tools/dcpomatic_kdm.cc:328 src/tools/dcpomatic_player.cc:707
+#: src/tools/dcpomatic_playlist.cc:618
+msgid "&Preferences...\tCtrl-P"
+msgstr "&環境設定\tCtrl-P"
+
+#: src/tools/dcpomatic_batch.cc:92 src/tools/dcpomatic.cc:1414
+#: src/tools/dcpomatic_editor.cc:435 src/tools/dcpomatic_kdm.cc:326
+#: src/tools/dcpomatic_player.cc:700 src/tools/dcpomatic_playlist.cc:615
+#: src/tools/dcpomatic_verifier.cc:252
+msgid "&Quit"
+msgstr "&終了"
+
+#: src/tools/dcpomatic.cc:1395 src/tools/dcpomatic_editor.cc:430
+msgid "&Save\tCtrl-S"
+msgstr "&保存\tCtrl-S"
+
+#: src/tools/dcpomatic_player.cc:689
+msgid "&Save frame to file...\tCtrl-S"
+msgstr "フレームをファイルに保存 \tCtrl-S"
+
+#: src/tools/dcpomatic.cc:1450
+msgid "&Send DCP to TMS"
+msgstr "&DCP を TMS に送信する"
+
+#: src/tools/dcpomatic_batch.cc:112 src/tools/dcpomatic.cc:1494
+#: src/tools/dcpomatic_player.cc:757
+msgid "&Tools"
+msgstr "&ツール"
+
+#: src/tools/dcpomatic.cc:1493 src/tools/dcpomatic_player.cc:756
+msgid "&View"
+msgstr "&表示"
+
+#: src/tools/dcpomatic_verifier.cc:107
+msgid "(encrypted, have KDM)"
+msgstr "（暗号化、KDM あり）"
+
+#: src/tools/dcpomatic_verifier.cc:109
+msgid "(encrypted, no KDM)"
+msgstr "（暗号化、KDM なし）"
+
+#: src/tools/dcpomatic_playlist.cc:324
+msgid "<b>Playlist:</b>"
+msgstr "<b>プレイリスト:</b>"
+
+#: src/tools/dcpomatic_playlist.cc:132
+msgid "<b>Playlists</b>"
+msgstr "<b>プレイリスト</b>"
+
+#: src/tools/dcpomatic_batch.cc:106 src/tools/dcpomatic.cc:1483
+#: src/tools/dcpomatic_editor.cc:442 src/tools/dcpomatic_kdm.cc:339
+#: src/tools/dcpomatic_player.cc:745 src/tools/dcpomatic_playlist.cc:621
+#: src/tools/dcpomatic_verifier.cc:255
+msgid "About"
+msgstr "このソフトウェアについて"
+
+#: src/tools/dcpomatic.cc:1481 src/tools/dcpomatic_editor.cc:440
+#: src/tools/dcpomatic_kdm.cc:337 src/tools/dcpomatic_player.cc:743
+#: src/tools/dcpomatic_playlist.cc:610 src/tools/dcpomatic_verifier.cc:249
+#, c-format
+msgid "About %s"
+msgstr "%s について"
+
+#: src/tools/dcpomatic_playlist.cc:349
+msgid "Add"
+msgstr "追加"
+
+#: src/tools/dcpomatic_player.cc:687
+msgid "Add &KDM..."
+msgstr "KDMを追加"
+
+#: src/tools/dcpomatic_verifier.cc:175
+msgid "Add KDM..."
+msgstr "KDMを追加"
+
+#: src/tools/dcpomatic_playlist.cc:80
+msgid "Add content"
+msgstr "コンテンツを追加"
+
+#: src/tools/dcpomatic_batch.cc:177
+msgid "Add film"
+msgstr "プロジェクトを追加"
+
+#: src/tools/dcpomatic_batch.cc:177
+#, fuzzy
+msgid "Add film for conversion"
+msgstr "変換用のプロジェクトを追加"
+
+#: src/tools/dcpomatic_kdm.cc:216
+msgid "Add folder..."
+msgstr "フォルダを追加"
+
+#: src/tools/dcpomatic_kdm.cc:214
+msgid "Add..."
+msgstr "追加"
+
+#: src/tools/dcpomatic_combiner.cc:313 src/tools/dcpomatic_editor.cc:612
+#: src/tools/dcpomatic_player.cc:1508 src/tools/dcpomatic_playlist.cc:740
+#, c-format
+msgid ""
+"An exception occurred: %s\n"
+"\n"
+"%s"
+msgstr ""
+"例外が発生しました : %s\n"
+"\n"
+"%s"
+
+#: src/tools/dcpomatic.cc:1870 src/tools/dcpomatic_combiner.cc:303
+#: src/tools/dcpomatic_disk.cc:565 src/tools/dcpomatic_editor.cc:602
+#: src/tools/dcpomatic_kdm.cc:959 src/tools/dcpomatic_player.cc:1498
+#: src/tools/dcpomatic_playlist.cc:730 src/tools/dcpomatic_verifier.cc:482
+#, c-format
+msgid ""
+"An exception occurred: %s (%s)\n"
+"\n"
+"%s"
+msgstr ""
+"例外が発生しました : %s (%s)\n"
+"\n"
+"%s"
+
+#: src/tools/dcpomatic.cc:1880 src/tools/dcpomatic_verifier.cc:492
+#, c-format
+msgid ""
+"An exception occurred: %s (%s) (%s)\n"
+"\n"
+"%s"
+msgstr ""
+"例外が発生しました : %s (%s) (%s)\n"
+"\n"
+"%s"
+
+#: src/tools/dcpomatic.cc:1891 src/tools/dcpomatic_disk.cc:575
+#: src/tools/dcpomatic_kdm.cc:969 src/tools/dcpomatic_verifier.cc:503
+#, c-format
+msgid ""
+"An exception occurred: %s.\n"
+"\n"
+"%s"
+msgstr ""
+"例外が発生しました : %s.\n"
+"\n"
+"%s"
+
+#: src/tools/dcpomatic_server.cc:362
+#, c-format
+msgid "An unknown error has occurred with the %s."
+msgstr "%s で不明なエラーが発生しました。"
+
+#: src/tools/dcpomatic.cc:1033 src/tools/dcpomatic_kdm.cc:515
+msgid "An unknown exception occurred."
+msgstr "不明な例外が発生しました。"
+
+#: src/tools/dcpomatic.cc:1897 src/tools/dcpomatic_combiner.cc:319
+#: src/tools/dcpomatic_disk.cc:581 src/tools/dcpomatic_editor.cc:618
+#: src/tools/dcpomatic_kdm.cc:975 src/tools/dcpomatic_kdm.cc:984
+#: src/tools/dcpomatic_player.cc:1514 src/tools/dcpomatic_playlist.cc:746
+#: src/tools/dcpomatic_playlist.cc:755 src/tools/dcpomatic_verifier.cc:509
+#, c-format
+msgid "An unknown exception occurred. %s"
+msgstr "不明な例外が発生しました。%s"
+
+#: src/tools/dcpomatic_combiner.cc:122 src/tools/dcpomatic_editor.cc:85
+#: src/tools/dcpomatic_editor.cc:204 src/tools/dcpomatic_editor.cc:293
+msgid "Annotation text"
+msgstr "注釈テキスト"
+
+#: src/tools/dcpomatic.cc:784
+msgid ""
+"Are you sure you want to restore preferences to their defaults?  This cannot "
+"be undone."
+msgstr ""
+"環境設定をデフォルトに戻してもよろしいですか? 元に戻すことはできません。"
+
+#: src/tools/dcpomatic_player.cc:735
+msgid "Audio graph..."
+msgstr "音声グラフ"
+
+#: src/tools/dcpomatic.cc:885
+#, c-format
+msgid "Bad setting for %s."
+msgstr "%s の設定が間違っています。"
+
+#: src/tools/dcpomatic_editor.cc:392 src/tools/dcpomatic_player.cc:716
+#: src/tools/dcpomatic_playlist.cc:339
+msgid "CPL"
+msgstr "CPL"
+
+#: src/tools/dcpomatic.cc:1029 src/tools/dcpomatic_kdm.cc:511
+msgid "CPL's content is not encrypted."
+msgstr "CPL のコンテンツは暗号化されていません。"
+
+#: src/tools/dcpomatic_editor.cc:410
+#, c-format
+msgid "CPL: %s"
+msgstr "CPL: %s"
+
+#: src/tools/dcpomatic_verifier.cc:194
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: src/tools/dcpomatic.cc:1471 src/tools/dcpomatic_player.cc:737
+msgid "Check for updates"
+msgstr "アップデートを確認する"
+
+#: src/tools/dcpomatic_verifier.cc:363
+msgid "Checking KDM"
+msgstr "KDMの確認"
+
+#: src/tools/dcpomatic_combiner.cc:68 src/tools/dcpomatic_disk.cc:84
+msgid "Choose a DCP folder"
+msgstr "DCPフォルダを選択"
+
+#: src/tools/dcpomatic.cc:2001 src/tools/dcpomatic.cc:2020
+#, c-format
+msgid "Close %s"
+msgstr "閉じる %s"
+
+#: src/tools/dcpomatic.cc:168
+msgid "Close without saving film"
+msgstr "プロジェクトを保存せずに閉じる"
+
+#: src/tools/dcpomatic.cc:1463 src/tools/dcpomatic_player.cc:722
+msgid "Closed captions..."
+msgstr "クローズドキャプション..."
+
+#: src/tools/dcpomatic_combiner.cc:130
+#, fuzzy
+msgid "Combine"
+msgstr "結合"
+
+#: src/tools/dcpomatic_combiner.cc:184
+#, fuzzy
+msgid "Combining DCPs"
+msgstr "DCPを結合"
+
+#: src/tools/dcpomatic_editor.cc:219
+msgid "Content title text"
+msgstr "コンテンツタイトルのテキスト"
+
+#: src/tools/dcpomatic_disk.cc:166
+msgid "Copy DCPs"
+msgstr "DCPをコピー"
+
+#: src/tools/dcpomatic.cc:1419
+msgid "Copy settings\tCtrl-C"
+msgstr "設定をコピー \tCtrl-C"
+
+#: src/tools/dcpomatic.cc:588 src/tools/dcpomatic.cc:597
+msgid "Could not create folder to store film."
+msgstr "プロジェクトを保存するフォルダを作成できませんでした。"
+
+#: src/tools/dcpomatic_kdm.cc:652 src/tools/dcpomatic_verifier.cc:355
+msgid ""
+"Could not decrypt the DKDM.  Perhaps it was not created with the correct "
+"certificate."
+msgstr ""
+"DKDMを復号化できませんでした。正しい証明書を使用して作成されていない可能性が"
+"あります。"
+
+#: src/tools/dcpomatic.cc:665 src/tools/dcpomatic.cc:685
+msgid "Could not duplicate project."
+msgstr "プロジェクトを複製できませんでした。"
+
+#: src/tools/dcpomatic.cc:962
+msgid "Could not find batch converter."
+msgstr "バッチコンバーターが見つかりませんでした。"
+
+#: src/tools/dcpomatic.cc:977
+msgid "Could not find player."
+msgstr "プレーヤーが見つかりませんでした。"
+
+#: src/tools/dcpomatic_batch.cc:478
+#, fuzzy, c-format
+msgid ""
+"Could not listen for new batch jobs.  Perhaps another instance of the %s is "
+"running."
+msgstr ""
+"新しいバッチ処理を実行できませんでした。%s の別のインスタンスが実行中である可"
+"能性があります。."
+
+#: src/tools/dcpomatic_editor.cc:404
+msgid "Could not load DCP"
+msgstr "DCPを読み込めませんでした"
+
+#: src/tools/dcpomatic_player.cc:1412
+#, c-format
+msgid "Could not load DCP %s"
+msgstr "%s DCPを読み込めませんでした"
+
+#: src/tools/dcpomatic_player.cc:887
+#, c-format
+msgid "Could not load DCP %s."
+msgstr "%s DCPを読み込めませんでした。"
+
+#: src/tools/dcpomatic_player.cc:675
+#, c-format
+msgid ""
+"Could not load DCP.\n"
+"\n"
+"%s."
+msgstr ""
+"DCPを読み込めませんでした。\n"
+"\n"
+"%s"
+
+#: src/tools/dcpomatic_player.cc:644 src/tools/dcpomatic_verifier.cc:358
+msgid "Could not load KDM."
+msgstr "KDMを読み込めませんでした。"
+
+#: src/tools/dcpomatic_player.cc:458 src/tools/dcpomatic_player.cc:467
+#: src/tools/dcpomatic_player.cc:469
+#, c-format
+msgid "Could not load a DCP from %s"
+msgstr "%s から DCP を読み込めませんでした"
+
+#: src/tools/dcpomatic_batch.cc:495
+#, c++-format
+msgid "Could not load film {}"
+msgstr "プロジェクトを読み込めませんでした  {}"
+
+#: src/tools/dcpomatic.cc:1781
+#, fuzzy, c++-format
+msgid "Could not load film {} ({})"
+msgstr "プロジェクトを読み込めませんでした  {}({})"
+
+#: src/tools/dcpomatic_player.cc:1420
+#, fuzzy, c-format
+msgid "Could not load stress test file %s"
+msgstr "ストレステストファイル %s を読み込めませんでした"
+
+#: src/tools/dcpomatic.cc:887
+msgid "Could not make DCP."
+msgstr "DCP を作成できませんでした。"
+
+#: src/tools/dcpomatic_batch.cc:259 src/tools/dcpomatic.cc:510
+#: src/tools/dcpomatic.cc:515
+#, fuzzy, c-format
+msgid "Could not open film at %s"
+msgstr "このプロジェクトを開くことが出来ませんでした。 %s"
+
+#: src/tools/dcpomatic.cc:503
+#, fuzzy, c-format
+msgid "Could not open this folder as a %s project."
+msgstr "このフォルダをプロジェクトとして開けませんでした。 %s."
+
+#: src/tools/dcpomatic_kdm.cc:657
+#, fuzzy
+msgid ""
+"Could not read file as a KDM.  It is much too large.  Make sure you are "
+"loading a DKDM (XML) file."
+msgstr ""
+"ファイルをKDMとして読み込めませんでした。ファイルが大きすぎます。DKDM（XML）"
+"ファイルを読み込んでいることを確認してください。"
+
+#: src/tools/dcpomatic_kdm.cc:645 src/tools/dcpomatic_verifier.cc:348
+#, fuzzy
+msgid ""
+"Could not read file as a KDM.  Perhaps it is badly formatted, or not a KDM "
+"at all."
+msgstr ""
+"ファイルをKDMとして読み込めませんでした。フォーマットが間違っているかKDMでは"
+"ない可能性があります。"
+
+#: src/tools/dcpomatic.cc:806
+#, fuzzy
+msgid "Could not remove existing preferences file"
+msgstr "既存の設定ファイルを削除できませんでした"
+
+#: src/tools/dcpomatic.cc:631 src/tools/dcpomatic.cc:1358
+msgid "Could not save project."
+msgstr "プロジェクトを保存できませんでした。"
+
+#: src/tools/dcpomatic.cc:646
+msgid "Could not save template."
+msgstr "テンプレートを保存できませんでした。"
+
+#: src/tools/dcpomatic.cc:1119
+msgid "Could not show DCP."
+msgstr "DCP を表示できませんでした。"
+
+#: src/tools/dcpomatic.cc:960
+msgid ""
+"Could not start the batch converter.  You may need to download it from "
+"dcpomatic.com."
+msgstr ""
+"バッチコンバータを起動できませんでした。dcpomatic.com からダウンロードする必"
+"要がある可能性があります。"
+
+#: src/tools/dcpomatic.cc:975
+msgid ""
+"Could not start the player.  You may need to download it from dcpomatic.com."
+msgstr ""
+"プレーヤーを起動できませんでした。dcpomatic.com からダウンロードする必要があ"
+"る可能性があります。"
+
+#: src/tools/dcpomatic_batch.cc:365 src/tools/dcpomatic.cc:1507
+#: src/tools/dcpomatic_player.cc:1133 src/tools/dcpomatic_playlist.cc:639
+#, fuzzy, c-format
+msgid ""
+"Could not write to config file at %s.  Your changes have not been saved."
+msgstr "%s の設定ファイルに書き込めませんでした。変更は保存されていません。"
+
+#: src/tools/dcpomatic_player.cc:1141
+#, fuzzy
+msgid "Could not write to config file.  Your changes have not been saved."
+msgstr "設定ファイルに書き込めませんでした。変更は保存されていません。"
+
+#: src/tools/dcpomatic_kdm.cc:239
+msgid "Create KDMs"
+msgstr "KDMを作成"
+
+#: src/tools/dcpomatic_editor.cc:214 src/tools/dcpomatic_editor.cc:303
+msgid "Creator"
+msgstr "作成者"
+
+#: src/tools/dcpomatic_playlist.cc:342
+msgid "Crop"
+msgstr "切り抜き"
+
+#: src/tools/dcpomatic_disk.cc:139 src/tools/dcpomatic_verifier.cc:167
+msgid "DCP"
+msgstr "DCP"
+
+#: src/tools/dcpomatic_server.cc:256
+msgid "DCP-o-matic Encode Server"
+msgstr "DCP-o-matic Encode Server"
+
+#: src/tools/dcpomatic_disk.cc:135 src/tools/dcpomatic_verifier.cc:149
+msgid "DCPs"
+msgstr "DCP一覧"
+
+#: src/tools/dcpomatic_combiner.cc:194
+#, fuzzy
+msgid "DCPs combined successfully."
+msgstr "DCP が正常に結合されました。"
+
+#: src/tools/dcpomatic_kdm.cc:175
+msgid "DKDM"
+msgstr "DKDM"
+
+#: src/tools/dcpomatic_kdm.cc:632
+#, fuzzy, c-format
+msgid "DKDM %s is already in the DKDM list and will not be added again."
+msgstr ""
+"DKDM %s はすでに DKDM リストに存在するため、再度追加されることはありません。"
+
+#: src/tools/dcpomatic_player.cc:729
+msgid "Decode at full resolution"
+msgstr "フル解像度でデコード"
+
+#: src/tools/dcpomatic_player.cc:730
+msgid "Decode at half resolution"
+msgstr "1/2の解像度でデコードする"
+
+#: src/tools/dcpomatic_player.cc:731
+msgid "Decode at quarter resolution"
+msgstr "1/4解像度でデコード"
+
+#: src/tools/dcpomatic_playlist.cc:145
+msgid "Delete"
+msgstr "削除"
+
+#: src/tools/dcpomatic_disk.cc:344
+#, fuzzy, c-format
+msgid ""
+"Did you install the %s Disk Writer.pkg from the .dmg?  Please check and try "
+"again."
+msgstr ""
+"%s Disk Writer.pkg を .dmg からインストールしましたか? 確認してもう一度お試し"
+"ください。"
+
+#: src/tools/dcpomatic_disk.cc:190
+#, fuzzy
+msgid "Disk Writer"
+msgstr "ディスクへ書込み"
+
+#: src/tools/dcpomatic.cc:1968 src/tools/dcpomatic.cc:1985
+#: src/tools/dcpomatic.cc:2039
+msgid "Do nothing"
+msgstr "何もしない"
+
+#: src/tools/dcpomatic_disk.cc:336
+msgid ""
+"Do you see a 'User Account Control' dialogue asking about "
+"dcpomatic2_disk_writer.exe?  If so, click 'Yes', then try again."
+msgstr ""
+"dcpomatic2_disk_writer.exe に関する「ユーザー アカウント制御」ダイアログが表"
+"示されましたか? その場合は「はい」をクリックしてもう一度お試しください。"
+
+#: src/tools/dcpomatic.cc:870
+#, c-format
+msgid "Do you want to overwrite the existing DCP %s?"
+msgstr "既存のDCPを上書きしますか？ %s"
+
+#: src/tools/dcpomatic.cc:168
+msgid "Don't close"
+msgstr "閉じずに戻る"
+
+#: src/tools/dcpomatic.cc:196
+#, fuzzy
+msgid "Don't duplicate"
+msgstr "重複しない"
+
+#: src/tools/dcpomatic_playlist.cc:348
+msgid "Down"
+msgstr "下へ"
+
+#: src/tools/dcpomatic_disk.cc:153
+msgid "Drive"
+msgstr "ドライブ"
+
+#: src/tools/dcpomatic_player.cc:719
+msgid "Dual screen\tShift+F11"
+msgstr "2画面表示\tShift+F11"
+
+#: src/tools/dcpomatic.cc:653 src/tools/dcpomatic.cc:672
+msgid "Duplicate Film"
+msgstr "プロジェクトを複製"
+
+#: src/tools/dcpomatic.cc:1399
+msgid "Duplicate and open..."
+msgstr "プロジェクトを複製して開く"
+
+#: src/tools/dcpomatic.cc:196
+msgid "Duplicate without saving film"
+msgstr "プロジェクトを保存せずに複製する"
+
+#: src/tools/dcpomatic.cc:1398
+msgid "Duplicate..."
+msgstr "プロジェクトを複製"
+
+#: src/tools/dcpomatic.cc:657 src/tools/dcpomatic.cc:676
+#, fuzzy
+msgid "Duplicating film"
+msgstr "プロジェクトを複製"
+
+#: src/tools/dcpomatic_editor.cc:95
+#, fuzzy
+msgid "Duration"
+msgstr "プロジェクトを複製"
+
+#: src/tools/dcpomatic_editor.cc:155
+msgid "Edit reel"
+msgstr "リールの編集"
+
+#: src/tools/dcpomatic_playlist.cc:351
+msgid "Edit..."
+msgstr "編集"
+
+#: src/tools/dcpomatic_batch.cc:103 src/tools/dcpomatic.cc:1469
+msgid "Encoding servers..."
+msgstr "エンコード サーバー"
+
+#: src/tools/dcpomatic_playlist.cc:341
+msgid "Encrypted"
+msgstr "暗号化"
+
+#: src/tools/dcpomatic_editor.cc:90
+msgid "Entry point"
+msgstr "エントリーポイント"
+
+#: src/tools/dcpomatic_verifier.cc:373
+#, fuzzy
+msgid "Examining DCPs"
+msgstr "DCP一覧の検討"
+
+#: src/tools/dcpomatic.cc:1476
+msgid "Export preferences..."
+msgstr "環境設定をエクスポート"
+
+#: src/tools/dcpomatic.cc:1448
+msgid "Export subtitles...\tShift-Ctrl-E"
+msgstr "字幕をエクスポート \tShift-Ctrl-E"
+
+#: src/tools/dcpomatic.cc:1447
+msgid "Export video file...\tCtrl-E"
+msgstr "動画ファイルをエクスポート\tCtrl-E"
+
+#: src/tools/dcpomatic_kdm.cc:220
+msgid "Export..."
+msgstr "エクスポート"
+
+#: src/tools/dcpomatic_player.cc:726
+msgid "Eye"
+msgstr "3D視点"
+
+#: src/tools/dcpomatic.cc:1048 src/tools/dcpomatic_kdm.cc:362
+#, c-format
+msgid "File %s already exists.  Do you want to overwrite it?"
+msgstr "ファイル %s は既に存在します。上書きしますか?"
+
+#. TRANSLATORS: this is the heading for a dialog box, which tells the user that the current
+#. project (Film) has been changed since it was last saved.
+#: src/tools/dcpomatic.cc:163 src/tools/dcpomatic.cc:191
+msgid "Film changed"
+msgstr "プロジェクトを変更しました"
+
+#: src/tools/dcpomatic_disk.cc:190
+msgid "Finding disks"
+msgstr "ディスクを探しています"
+
+#: src/tools/dcpomatic_kdm.cc:357
+#, c-format
+msgid "Folder %s already exists.  Do you want to overwrite it?"
+msgstr "フォルダ %s は既に存在します。上書きしますか?"
+
+#: src/tools/dcpomatic_server.cc:169
+msgid "Frames per second"
+msgstr "1秒あたりのフレーム数"
+
+#: src/tools/dcpomatic_player.cc:718
+msgid "Full screen\tF11"
+msgstr "フルスクリーン\tF11"
+
+#: src/tools/dcpomatic.cc:1468
+msgid "Hints..."
+msgstr "ヒント"
+
+#: src/tools/dcpomatic.cc:1477
+msgid "Import preferences..."
+msgstr "環境設定をインポート"
+
+#: src/tools/dcpomatic_combiner.cc:105
+msgid "Input DCP"
+msgstr "DCPを入力"
+
+#: src/tools/dcpomatic_editor.cc:100
+#, fuzzy
+msgid "Intrinsic duration"
+msgstr "本質的持続時間"
+
+#: src/tools/dcpomatic_editor.cc:209 src/tools/dcpomatic_editor.cc:298
+msgid "Issuer"
+msgstr "発行者"
+
+#: src/tools/dcpomatic.cc:505
+#, fuzzy, c-format
+msgid ""
+"It looks like you are trying to open a DCP.  File -> Open is for loading %s "
+"projects, not DCPs.  To import a DCP, create a new project with File -> New "
+"and then click the \"Add DCP...\" button."
+msgstr ""
+"DCPを開こうとしているようです。「ファイル」→「開く」は%sプロジェクトの読み込"
+"み用であり、DCPの読み込み用ではありません。DCPをインポートするには、「ファイ"
+"ル」→「新規」で新規プロジェクトを作成し、「DCPを追加...」ボタンをクリックして"
+"ください。"
+
+#. TRANSLATORS: translate the word "Timing" here; do not include the "KDM|" prefix
+#: src/tools/dcpomatic_kdm.cc:169
+msgid "KDM|Timing"
+msgstr "KDM|タイミング"
+
+#: src/tools/dcpomatic_player.cc:724
+msgid "Left"
+msgstr "左"
+
+#: src/tools/dcpomatic_playlist.cc:140
+msgid "Length"
+msgstr "長さ"
+
+#: src/tools/dcpomatic_player.cc:451 src/tools/dcpomatic_player.cc:829
+#, fuzzy
+msgid "Loading content"
+msgstr "コンテンツを読み込み"
+
+#: src/tools/dcpomatic.cc:1443
+msgid "Make &DKDMs...\tCtrl-D"
+msgstr "DKDMを作成\tCtrl-D"
+
+#: src/tools/dcpomatic.cc:1441
+msgid "Make &KDMs...\tCtrl-K"
+msgstr "KDMを作成\tCtrl-K"
+
+#: src/tools/dcpomatic.cc:1438
+msgid "Make DCP in &batch converter\tCtrl-B"
+msgstr "バッチコンバータで DCP を作成する\tCtrl-B"
+
+#: src/tools/dcpomatic.cc:1444
+#, c-format
+msgid "Make DKDM for %s..."
+msgstr "%s の DKDM を作成..."
+
+#: src/tools/dcpomatic.cc:1470
+msgid "Manage templates..."
+msgstr "テンプレートを管理"
+
+#: src/tools/dcpomatic_editor.cc:227 src/tools/dcpomatic_playlist.cc:139
+#: src/tools/dcpomatic_playlist.cc:338
+msgid "Name"
+msgstr "名前"
+
+#: src/tools/dcpomatic_playlist.cc:143
+msgid "New"
+msgstr "新規"
+
+#: src/tools/dcpomatic.cc:569
+msgid "New Film"
+msgstr "プロジェクトを新規作成"
+
+#: src/tools/dcpomatic_playlist.cc:257
+msgid "New Playlist"
+msgstr "新しいプレイリスト"
+
+#: src/tools/dcpomatic.cc:1390
+msgid "New...\tCtrl-N"
+msgstr "新規作成\tCtrl-N"
+
+#: src/tools/dcpomatic_disk.cc:93
+msgid ""
+"No ASSETMAP or ASSETMAP.xml found in this folder.  Please choose a DCP "
+"folder."
+msgstr ""
+"このフォルダにASSETMAPまたはASSETMAP.xmlが見つかりません。DCPフォルダを選択し"
+"てください。"
+
+#: src/tools/dcpomatic_playlist.cc:253
+msgid ""
+"No playlist folder is specified in preferences.  Please set one and then try "
+"again."
+msgstr ""
+"設定でプレイリストフォルダが指定されていません。設定してからもう一度お試しく"
+"ださい。"
+
+#: src/tools/dcpomatic.cc:1460
+msgid "Open DCP in &player"
+msgstr "DCPをプレーヤーで開く"
+
+#: src/tools/dcpomatic_editor.cc:347
+msgid "Open a DCP using File -> Open"
+msgstr "DCPを開く（ファイル->開く）"
+
+#: src/tools/dcpomatic_kdm.cc:227
+msgid "Output"
+msgstr "出力"
+
+#: src/tools/dcpomatic_combiner.cc:126
+msgid "Output DCP folder"
+msgstr "出力先DCPフォルダー"
+
+#: src/tools/dcpomatic_editor.cc:413
+#, c-format
+msgid "PKL: %s"
+msgstr "PKL: %s"
+
+#: src/tools/dcpomatic.cc:1421
+msgid "Paste settings...\tCtrl-V"
+msgstr "設定を貼り付け \tCtrl-V"
+
+#: src/tools/dcpomatic_batch.cc:178
+#, fuzzy
+msgid "Pause or resume conversion"
+msgstr "変換を一時停止 / 再開"
+
+#: src/tools/dcpomatic_batch.cc:178
+msgid "Pause/resume"
+msgstr "一時停止/再開"
+
+#: src/tools/dcpomatic_editor.cc:173
+msgid "Picture"
+msgstr "画像"
+
+#: src/tools/dcpomatic.cc:593
+#, fuzzy, c-format
+msgid ""
+"Please check that you do not have Windows controlled folder access enabled "
+"for %s."
+msgstr ""
+"%s に対して Windows の制御フォルダー アクセスが有効になっていることを確認して"
+"ください。"
+
+#: src/tools/dcpomatic_playlist.cc:429
+msgid "Question|N"
+msgstr "質問|N"
+
+#: src/tools/dcpomatic_playlist.cc:429
+msgid "Question|Y"
+msgstr "質問|Y"
+
+#: src/tools/dcpomatic_server.cc:238
+msgid "Quit"
+msgstr "終了"
+
+#: src/tools/dcpomatic.cc:2011
+msgid "Recreate KDM decryption chain"
+msgstr "KDM復号証明書チェーンを再作成する"
+
+#: src/tools/dcpomatic.cc:1962 src/tools/dcpomatic.cc:1979
+#: src/tools/dcpomatic.cc:1993 src/tools/dcpomatic.cc:2030
+msgid "Recreate signing certificates"
+msgstr "署名証明書を再作成する"
+
+#: src/tools/dcpomatic_editor.cc:224
+#, fuzzy
+msgid "Reels"
+msgstr "リール"
+
+#: src/tools/dcpomatic_disk.cc:157
+msgid "Refresh"
+msgstr "更新"
+
+#: src/tools/dcpomatic.cc:1804
+msgid "Release notes"
+msgstr "リリースノート"
+
+#: src/tools/dcpomatic_kdm.cc:218 src/tools/dcpomatic_playlist.cc:350
+msgid "Remove"
+msgstr "削除"
+
+#: src/tools/dcpomatic.cc:1487 src/tools/dcpomatic_kdm.cc:342
+#: src/tools/dcpomatic_player.cc:748
+msgid "Report a problem..."
+msgstr "問題を報告する"
+
+#: src/tools/dcpomatic.cc:785 src/tools/dcpomatic.cc:1474
+msgid "Restore default preferences"
+msgstr "環境設定をデフォルトに戻す"
+
+#: src/tools/dcpomatic_player.cc:725
+msgid "Right"
+msgstr "右"
+
+#: src/tools/dcpomatic.cc:1455
+msgid "S&how DCP in Explorer"
+msgstr "エクスプローラーで DCP を表示"
+
+#: src/tools/dcpomatic.cc:1457
+msgid "S&how DCP in Files"
+msgstr "ファイル内の DCP を表示"
+
+#: src/tools/dcpomatic.cc:1453
+#, fuzzy
+msgid "S&how DCP in Finder"
+msgstr "FinderでDCPを表示"
+
+#: src/tools/dcpomatic_playlist.cc:328
+msgid "Save"
+msgstr "保存"
+
+#: src/tools/dcpomatic.cc:1397
+msgid "Save as &template..."
+msgstr "テンプレートとして保存"
+
+#: src/tools/dcpomatic.cc:160
+#, c-format
+msgid "Save changes to film \"%s\" before closing?"
+msgstr "「%s」への変更を保存しますか？"
+
+#: src/tools/dcpomatic.cc:188
+#, c-format
+msgid "Save changes to film \"%s\" before duplicating?"
+msgstr "複製する前に「%s」への変更を保存しますか?"
+
+#: src/tools/dcpomatic.cc:168
+msgid "Save film and close"
+msgstr "プロジェクトを保存して閉じる"
+
+#: src/tools/dcpomatic.cc:196
+msgid "Save film and duplicate"
+msgstr "プロジェクトを保存して複製する"
+
+#: src/tools/dcpomatic_player.cc:845
+msgid "Save frame to file"
+msgstr "フレームをファイルに保存"
+
+#: src/tools/dcpomatic_kdm.cc:162
+msgid "Screens"
+msgstr "スクリーン"
+
+#: src/tools/dcpomatic_editor.cc:451 src/tools/dcpomatic_player.cc:769
+msgid "Select DCP to open"
+msgstr "DCPを選択して開く"
+
+#: src/tools/dcpomatic_player.cc:797
+msgid "Select DCP to open as OV"
+msgstr "DCP(OV)を選択して開く"
+
+#: src/tools/dcpomatic_verifier.cc:153 src/tools/dcpomatic_verifier.cc:155
+msgid "Select DCP(s)"
+msgstr "DCPを選択"
+
+#: src/tools/dcpomatic_kdm.cc:821
+msgid "Select DKDM File"
+msgstr "DKDMファイルを選択"
+
+#: src/tools/dcpomatic_kdm.cc:607
+msgid "Select DKDM file"
+msgstr "DKDMファイルを選択"
+
+#: src/tools/dcpomatic_player.cc:836 src/tools/dcpomatic_verifier.cc:336
+msgid "Select KDM"
+msgstr "KDMを選択"
+
+#: src/tools/dcpomatic.cc:1424
+msgid "Select all\tShift-Ctrl-A"
+msgstr "全て選択\tShift-Ctrl-A"
+
+#: src/tools/dcpomatic_batch.cc:334 src/tools/dcpomatic.cc:606
+msgid "Select film to open"
+msgstr "プロジェクトを選んで開く"
+
+#: src/tools/dcpomatic_kdm.cc:485
+msgid "Send KDM emails"
+msgstr "KDMをメール送信する"
+
+#: src/tools/dcpomatic_player.cc:728
+msgid "Set decode resolution to match display"
+msgstr "ディスプレイに合わせてデコード解像度を設定する"
+
+#: src/tools/dcpomatic_editor.cc:176
+msgid "Sound"
+msgstr "音声"
+
+#: src/tools/dcpomatic.cc:797 src/tools/dcpomatic.cc:817
+msgid "Specify ZIP file"
+msgstr "ZIPファイルを指定"
+
+#: src/tools/dcpomatic_server.cc:237
+msgid "Status..."
+msgstr "ステータス"
+
+#: src/tools/dcpomatic_editor.cc:179
+msgid "Subtitle"
+msgstr "字幕"
+
+#: src/tools/dcpomatic.cc:1472 src/tools/dcpomatic_player.cc:739
+msgid "System information..."
+msgstr "システムインフォネメーション"
+
+#: src/tools/dcpomatic.cc:1575 src/tools/dcpomatic_player.cc:1115
+#, c-format
+msgid "The %s download server could not be contacted."
+msgstr "%s のダウンロードサーバーに接続できませんでした。"
+
+#: src/tools/dcpomatic.cc:843
+#, c-format
+msgid ""
+"The DCP for this film will take up about %.1f GB, and the disk that you are "
+"using only has %.1f GB available.  Do you want to continue anyway?"
+msgstr ""
+"このプロジェクトのDCPは約%.1f GBを占有しますが現在使用しているディスクの空き"
+"容量は%.1f GBしかありません。続行しますか？"
+
+#: src/tools/dcpomatic_batch.cc:248
+#, c-format
+msgid ""
+"The DCPs for this film and the films already in the queue will take up about "
+"%.1f GB.  The disks that you are using only have %.1f GB available.  Do you "
+"want to add this film to the queue anyway?"
+msgstr ""
+"このプロジェクトと既にキューに入っているプロジェクトのDCPは約%.1f GBを消費し"
+"ます。現在使用しているディスクの空き容量は%.1f GBしかありません。それでもこの"
+"映画をキューに追加しますか？"
+
+#: src/tools/dcpomatic_player.cc:373
+msgid "The KDM does not allow playback of this content at this time."
+msgstr "このKDMでは現時点でコンテンツの再生が許可されません。"
+
+#: src/tools/dcpomatic_kdm.cc:504
+#, c-format
+msgid ""
+"The KDM end period is after (or close to) the end of the signing "
+"certificates' validity period.  Either use an earlier end time for this KDM "
+"or re-create your signing certificates in the %s preferences window."
+msgstr ""
+"KDMの終了期間が、署名証明書の有効期限の終了日以降（または終了日近く）になって"
+"います。このKDMの終了時間を早めるか、%sの環境設定ウィンドウで署名証明書を再作"
+"成してください。"
+
+#: src/tools/dcpomatic_kdm.cc:499
+msgid ""
+"The KDM start period is before (or close to) the start of the signing "
+"certificate's validity period.  Use a later start time for this KDM."
+msgstr ""
+"KDMの開始期間が署名証明書の有効期間の開始前（または開始日に近い）になっていま"
+"す。このKDMにはより遅い開始時刻を使用してください。"
+
+#: src/tools/dcpomatic.cc:1012
+msgid "The certificate chain for signing is invalid"
+msgstr "署名用の証明書チェーンが無効です"
+
+#: src/tools/dcpomatic.cc:2013
+#, c-format
+msgid ""
+"The certificate chain that %s uses for decrypting KDMs is inconsistent and\n"
+"cannot be used.  %s cannot start unless you re-create it.  Do you want to re-"
+"create\n"
+"the certificate chain for decrypting KDMs?  You may want to say \"No\" here "
+"and back up your\n"
+"configuration before continuing."
+msgstr ""
+"%s が KDM の復号化に使用する証明書チェーンに矛盾があるため使用できません。\n"
+"証明書チェーンを再作成しなければ %s を起動できません。\n"
+"KDM の復号化に使用する証明書チェーンを再作成しますか？\n"
+"続行する前にここで「いいえ」を選択し、設定をバックアップしてください。"
+
+#: src/tools/dcpomatic.cc:1964
+#, c-format
+msgid ""
+"The certificate chain that %s uses for signing DCPs and KDMs contains a "
+"small error\n"
+"which will prevent DCPs from being validated correctly on some systems.  Do "
+"you want to re-create\n"
+"the certificate chain for signing DCPs and KDMs?"
+msgstr ""
+"%s が DCP および KDM の署名に使用する証明書チェーンに小さなエラーが含まれてい"
+"ます。\n"
+"このエラーにより、一部のシステムでは DCP が正しく検証されません。DCP および "
+"KDM の署名に使用する証明書チェーンを再作成しますか？"
+
+#: src/tools/dcpomatic.cc:2032
+#, c-format
+msgid ""
+"The certificate chain that %s uses for signing DCPs and KDMs contains a "
+"small error\n"
+"which will prevent DCPs from being validated correctly on some systems.  "
+"This error was caused\n"
+"by a bug in %s which has now been fixed. Do you want to re-create the "
+"certificate chain\n"
+"for signing DCPs and KDMs?"
+msgstr ""
+"%s が DCP および KDM の署名に使用する証明書チェーンに小さなエラーが含まれてい"
+"ます。\n"
+"このエラーにより、一部のシステムでは DCP が正しく検証されません。このエラー"
+"は\n"
+"%s のバグによって発生しましたが、現在は修正されています。DCP および KDM の署"
+"名に使用する証明書チェーンを再作成しますか？"
+
+#: src/tools/dcpomatic.cc:1981
+#, c-format
+msgid ""
+"The certificate chain that %s uses for signing DCPs and KDMs has a validity "
+"period\n"
+"that is too long.  This will cause problems playing back DCPs on some "
+"systems.\n"
+"Do you want to re-create the certificate chain for signing DCPs and KDMs?"
+msgstr ""
+"%s が DCP および KDM の署名に使用する証明書チェーンの有効期間が長すぎます。\n"
+"このため、一部のシステムでは DCP の再生に問題が発生します。\n"
+"DCP および KDM の署名に使用する証明書チェーンを再作成しますか?"
+
+#: src/tools/dcpomatic.cc:1995
+#, c-format
+msgid ""
+"The certificate chain that %s uses for signing DCPs and KDMs is inconsistent "
+"and\n"
+"cannot be used.  %s cannot start unless you re-create it.  Do you want to re-"
+"create\n"
+"the certificate chain for signing DCPs and KDMs?"
+msgstr ""
+"%s が DCP および KDM の署名に使用する証明書チェーンに矛盾があるため、使用でき"
+"ません。\n"
+"再作成しない限り、%s は起動できません。\n"
+"DCP および KDM の署名に使用する証明書チェーンを再作成しますか？"
+
+#: src/tools/dcpomatic_combiner.cc:167
+#, fuzzy, c++-format
+msgid ""
+"The directory {} already exists and is not empty.  Are you sure you want to "
+"use it?"
+msgstr ""
+"ディレクトリ {} は既に使用済みで空ではありません。使用してもよろしいですか?"
+
+#: src/tools/dcpomatic_disk.cc:299
+msgid "The disk you selected is no longer available.  Please choose another."
+msgstr "選択したディスクは現在利用できません。別のディスクを選択してください。"
+
+#: src/tools/dcpomatic_disk.cc:378
+#, c-format
+msgid ""
+"The drive %s could not be unmounted.\n"
+"Close any application that is using it, then try again. (%s)"
+msgstr ""
+"ドライブ %s をアンマウントできませんでした。\n"
+"ドライブを使用しているアプリケーションをすべて閉じてからもう一度お試しくださ"
+"い。(%s)"
+
+#: src/tools/dcpomatic_disk.cc:543 src/tools/dcpomatic_player.cc:1541
+msgid ""
+"The existing configuration failed to load.  Default values will be used "
+"instead.  These may take a short time to create."
+msgstr ""
+"既存の設定を読み込めませんでした。代わりにデフォルト値が使用されます。作成に"
+"は少し時間がかかる場合があります。"
+
+#: src/tools/dcpomatic.cc:1577 src/tools/dcpomatic_player.cc:1117
+#, fuzzy, c-format
+msgid "There are no new versions of %s available."
+msgstr "%s  の利用可能な新しいバージョンはありません。"
+
+#: src/tools/dcpomatic_batch.cc:278 src/tools/dcpomatic.cc:1217
+#: src/tools/dcpomatic_disk.cc:274
+msgid "There are unfinished jobs; are you sure you want to quit?"
+msgstr "未完了の処理があります。本当に終了してもよろしいですか?"
+
+#: src/tools/dcpomatic.cc:486
+msgid ""
+"This film was created with an old version of DVD-o-matic and may not load "
+"correctly in this version.  Please check the film's settings carefully."
+msgstr ""
+"このプロジェクトは古いバージョンのDCD-o-maticで作成されたため、現在のバージョ"
+"ンでは正しく読み込まれない可能性があります。プロジェクトの設定をよくご確認く"
+"ださい。"
+
+#: src/tools/dcpomatic_player.cc:460
+#, fuzzy, c-format
+msgid ""
+"This looks like a %s project folder, which cannot be loaded into the "
+"player.  Choose the DCP folder inside the %s project folder if that's what "
+"you want to play."
+msgstr ""
+"これは%sプロジェクトフォルダのようですがプレーヤーに読み込めません。再生した"
+"い場合は、%sプロジェクトフォルダ内のDCPフォルダを選択してください。"
+
+#: src/tools/dcpomatic_verifier.cc:185
+msgid ""
+"Tick to check details of the picture asset, such as frame sizes and JPEG2000 "
+"bitstream validity.  These checks are quite time-consuming."
+msgstr ""
+"フレームサイズやJPEG2000ビットストリームの有効性など、画像データの詳細を確認"
+"するにはチェックを入れてください。これらのチェックにはかなり時間がかかりま"
+"す。"
+
+#: src/tools/dcpomatic_player.cc:738
+msgid "Timing..."
+msgstr "タイミング"
+
+#: src/tools/dcpomatic_disk.cc:119
+msgid "Tools"
+msgstr "ツール"
+
+#: src/tools/dcpomatic.cc:591
+#, c-format
+msgid "Try removing the %s characters from your folder name."
+msgstr "フォルダ名から %s の文字を削除してください。"
+
+#: src/tools/dcpomatic_playlist.cc:340
+msgid "Type"
+msgstr "種類"
+
+#: src/tools/dcpomatic_batch.cc:279 src/tools/dcpomatic.cc:1218
+#: src/tools/dcpomatic_disk.cc:275
+msgid "Unfinished jobs"
+msgstr "処理未完了"
+
+#: src/tools/dcpomatic_disk.cc:118
+msgid "Uninstall..."
+msgstr "アンインストール"
+
+#: src/tools/dcpomatic_player.cc:865
+#, c-format
+msgid "Unrecognised file extension %s (use .jpg, .jpeg or .png)"
+msgstr "ファイル拡張子を認識できません %s (use .jpg, .jpeg or .png)"
+
+#: src/tools/dcpomatic_playlist.cc:347
+msgid "Up"
+msgstr "上へ"
+
+#: src/tools/dcpomatic.cc:1485
+msgid "User manual..."
+msgstr "ユーザーマニュアル（English）"
+
+#: src/tools/dcpomatic_verifier.cc:196
+#, fuzzy
+msgid "Verify"
+msgstr "確認"
+
+#: src/tools/dcpomatic_player.cc:1046
+msgid "Verify DCP"
+msgstr "DCPを検証"
+
+#: src/tools/dcpomatic_player.cc:734
+msgid "Verify DCP..."
+msgstr "DCPを検証"
+
+#: src/tools/dcpomatic_verifier.cc:182
+msgid "Verify picture asset details"
+msgstr "画像データの詳細を確認する"
+
+#: src/tools/dcpomatic.cc:1467
+msgid "Version File (VF)..."
+msgstr "バージョンファイル (VF)"
+
+#: src/tools/dcpomatic.cc:1464
+msgid "Video waveform..."
+msgstr "動画波形"
+
+#: src/tools/dcpomatic_verifier.cc:189
+msgid "Write logs to DCP folders"
+msgstr "DCPフォルダへログを書込む"
+
+#: src/tools/dcpomatic_kdm.cc:795
+msgid ""
+"You are about to remove a DKDM.  This will make it impossible to decrypt the "
+"DCP that the DKDM was made for, and it cannot be undone.  Are you sure?"
+msgstr ""
+"DKDMを削除しようとしています。削除するとこれまでに作成されたDKDMでDCPの復号が"
+"不可能になり元に戻すこともできなくなります。よろしいですか？"
+
+#: src/tools/dcpomatic.cc:997
+#, c-format
+msgid ""
+"You are making a DKDM which is encrypted by a private key held in\n"
+"\n"
+"<tt>%s</tt>\n"
+"\n"
+"It is <span weight=\"bold\" size=\"larger\">VITALLY IMPORTANT</span> that "
+"you <span weight=\"bold\" size=\"larger\">BACK UP THIS FILE</span> since if "
+"it is lost your DKDMs (and the DCPs they protect) will become useless."
+msgstr ""
+"作成中しようとしているDKDMは次の場所に保管されている秘密鍵で暗号化されていま"
+"す。\n"
+"\n"
+"<tt>%s</tt> \n"
+"\n"
+"このファイルを紛失するとDKDM（およびそれによって保護されているDCP）が使用でき"
+"なくなります。\n"
+"<span weight=\"bold\" size=\"larger\">このファイルのバックアップ</span>は"
+"<span weight=\"bold\" size=\"larger\">極めて重要</span>です。"
+
+#: src/tools/dcpomatic.cc:860
+msgid ""
+"You are making an encrypted DCP.  It will not be possible to make KDMs for "
+"this DCP unless you have copies of the <tt>metadata.xml</tt> file within the "
+"film and the metadata files within the DCP.\n"
+"\n"
+"You should ensure that these files are <span weight=\"bold\" "
+"size=\"larger\">BACKED UP</span> if you want to make KDMs for this film."
+msgstr ""
+"暗号化されたDCPを作成しようとしています。プロジェクト内の<tt>metadata.xml</"
+"tt>ファイルとDCP内のメタデータファイルのコピーがなければ、のDCPのKDMを作成す"
+"ることはできません。\n"
+"\n"
+"このプロジェクトのKDMを作成する場合は、これらのファイルを<span "
+"weight=\"bold\" size=\"larger\">バックアップ</span>しておく必要があります。"
+
+#: src/tools/dcpomatic.cc:1763
+#, c-format
+msgid ""
+"You are running the 32-bit version of %s on a 64-bit version of Windows.  "
+"This will limit the memory available to %s and may cause errors.  You are "
+"strongly advised to install the 64-bit version of %s."
+msgstr ""
+"64ビット版のWindowsで32ビット版%sを実行しています。これにより %sで使用できる"
+"メモリが制限されエラーが発生する可能性があります。64ビット版の%sをインストー"
+"ルすることを強くお勧めします。"
+
+#: src/tools/dcpomatic_disk.cc:394
+#, fuzzy
+msgid ""
+"You did not correctly confirm that you read the warning that was just "
+"shown.  Please try again."
+msgstr ""
+"表示された警告を正しく読んだかどうか確認できませんでした。もう一度お試しくだ"
+"さい。"
+
+#: src/tools/dcpomatic_batch.cc:343 src/tools/dcpomatic.cc:615
+#: src/tools/dcpomatic_editor.cc:457 src/tools/dcpomatic_player.cc:775
+#: src/tools/dcpomatic_player.cc:806
+msgid ""
+"You did not select a folder.  Make sure that you select a folder before "
+"clicking Open."
+msgstr ""
+"フォルダが選択されていません。「開く」をクリックする前に必ずフォルダを選択し"
+"てください。"
+
+#: src/tools/dcpomatic.cc:1081
+msgid "Your project contains no open subtitles, so there is nothing to export."
+msgstr ""
+
+#: src/tools/dcpomatic.cc:1086
+msgid ""
+"Your project contains open subtitles, but none are being used.  Tick the "
+"\"Use as\" checkbox for the subtitles that you want to use."
+msgstr ""

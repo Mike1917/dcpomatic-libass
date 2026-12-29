@@ -10,11 +10,14 @@
 
 ## 开发源码
 
+主分支已包含程序源码和构建脚本。普通克隆即可获取代码。上游测试媒体由可选子模块 test/data 单独提供。
+
 ```sh
-git clone --branch v0.2.1 --recurse-submodules=dcpomatic-libass-prototype https://github.com/Mike1917/dcpomatic-libass.git
+git clone https://github.com/Mike1917/dcpomatic-libass.git
+cd dcpomatic-libass
 ```
 
-[源码仓库](https://github.com/Mike1917/dcpomatic-libass-source/tree/v0.2.1) · [构建说明](https://github.com/Mike1917/dcpomatic-libass-source/blob/v0.2.1/BUILD.md) · [Windows 命令行手册](docs/CLI_REFERENCE.md)
+[程序源码](src/) · [构建说明](BUILD.md) · [Windows 命令行手册](docs/CLI_REFERENCE.md)
 
 ## 字幕设置
 
@@ -35,5 +38,8 @@ dcpomatic2_create.exe -o FilmEmbedded --ass-track 0 video.mkv
 
 ## 源码与许可
 
-本版沿用上游 GPL v2 或更新版本许可。第三方组件保留各自许可。请下载上方 **Windows-source.zip** 链接所指的配套归档，其中包含两个历史源码快照、组件映射、构建脚本和许可证。GitHub 自动生成的 Source code 压缩包仅包含主仓库，缺少子模块和依赖源码。
+Mike1917 于 2026 年 9 月 16 日和 12 月 26 日在 [DCP-o-matic 2.18.39](https://github.com/cth103/dcpomatic/tree/752926355ddc5ee2f3661d3a1169aaf5ce63a3e3) 基础上集成 libass、预览、命令行选项与打包支持。导入的开发快照对应 2cd55da64d96ab2dd488a781d4a4c1e3bb8da650。历史文件中的 private 指原构建系列。
 
+如需核对 Windows v0.2.1 的构建输入，请下载上方的配套源码包。它包含两份历史源码、组件映射、构建脚本和许可证。v0.2.1 标签保留了合并前的子模块结构，GitHub 自动生成的标签压缩包不含子模块内容。
+
+本项目沿用上游 [GPL v2 或更新版本](COPYING)，另见 [OpenSSL 许可](LICENSE.openssl)。第三方组件保留各自许可。
