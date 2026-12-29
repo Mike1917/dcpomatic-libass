@@ -1,0 +1,2822 @@
+# Igor V <iva_co@ukr.net>, 2015. #zanata
+msgid ""
+msgstr ""
+"Project-Id-Version: DCP\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-22 00:21+0200\n"
+"PO-Revision-Date: 2026-06-18 02:36+0300\n"
+"Last-Translator: Mikhail Epshteyn <virus-2006@yandex.ru>\n"
+"Language-Team: Mikhail Epshteyn\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Poedit 3.9\n"
+"X-Poedit-Basepath: .\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: src/lib/video_content.cc:515
+#, c-format
+msgid ""
+"\n"
+"Content frame rate %.4f\n"
+msgstr ""
+"\n"
+"Частота кадров контента: %.4f\n"
+
+#: src/lib/video_content.cc:479
+#, c++-format
+msgid ""
+"\n"
+"Cropped to {}x{}"
+msgstr ""
+"\n"
+"Размер при кадрировании: {}x{}"
+
+#: src/lib/video_content.cc:469
+#, c-format
+msgid ""
+"\n"
+"Display aspect ratio %.2f:1"
+msgstr ""
+"\n"
+"Соотношение сторон экрана - %.2f:1"
+
+#: src/lib/video_content.cc:503
+#, c++-format
+msgid ""
+"\n"
+"Padded with black to fit container {} ({}x{})"
+msgstr ""
+"\n"
+"Заполнено черным для подгонки под контейнер {} ({}x{})"
+
+#: src/lib/video_content.cc:493
+#, c++-format
+msgid ""
+"\n"
+"Scaled to {}x{}"
+msgstr ""
+"\n"
+"Масштаб: {}x{}"
+
+#: src/lib/video_content.cc:497 src/lib/video_content.cc:508
+#, c-format
+msgid " (%.2f:1)"
+msgstr " (%.2f:1)"
+
+#. TRANSLATORS: the {} in this string will be filled in with a day of the week
+#. to say what day a job will finish.
+#: src/lib/job.cc:641
+#, c++-format
+msgid " on {}"
+msgstr " на {}"
+
+#: src/lib/config.cc:1262
+msgid ""
+"$CPL_NAME\n"
+"\n"
+"CPL Filename: $CPL_FILENAME\n"
+"Type: $TYPE\n"
+"Format: $CONTAINER\n"
+"Audio: $AUDIO\n"
+"Audio Language: $AUDIO_LANGUAGE\n"
+"Subtitle Language: $SUBTITLE_LANGUAGE\n"
+"Length: $LENGTH\n"
+"Size: $SIZE\n"
+msgstr ""
+"$CPL_NAME\n"
+"\n"
+"Имя файла CPL: $CPL_FILENAME\n"
+"Тип: $TYPE\n"
+"Формат: $CONTAINER\n"
+"Аудио: $AUDIO\n"
+"Язык аудио: $AUDIO_LANGUAGE\n"
+"Язык субтитров: $SUBTITLE_LANGUAGE\n"
+"Длительность: $LENGTH\n"
+"Размер: $SIZE\n"
+
+#: src/lib/config.cc:1240
+msgid "$JOB_NAME: $JOB_STATUS"
+msgstr "$JOB_NAME: $JOB_STATUS"
+
+#: src/lib/video_content.cc:464
+#, c-format
+msgid ", pixel aspect ratio %.2f:1"
+msgstr ", соотношение сторон пикселя %.2f:1"
+
+#: src/lib/ratio.cc:44
+msgid "1.19"
+msgstr "1.19"
+
+#: src/lib/ratio.cc:45
+msgid "1.25"
+msgstr "1.25"
+
+#: src/lib/ratio.cc:46
+msgid "1.33 (4:3)"
+msgstr "1.33 (4:3)"
+
+#: src/lib/ratio.cc:47
+msgid "1.38 (Academy)"
+msgstr "1.38 (Academy)"
+
+#: src/lib/ratio.cc:48
+msgid "1.43 (IMAX)"
+msgstr "1.43 (IMAX)"
+
+#: src/lib/ratio.cc:49
+msgid "1.50"
+msgstr "1.50"
+
+#: src/lib/ratio.cc:50
+msgid "1.66"
+msgstr "1.66"
+
+#: src/lib/ratio.cc:51
+msgid "1.78 (16:9 or HD)"
+msgstr "1.78 (16:9 или HD)"
+
+#: src/lib/ratio.cc:52
+msgid "1.85 (Flat)"
+msgstr "1.85 (Flat)"
+
+#: src/lib/ratio.cc:57
+msgid "1.90 (Full frame)"
+msgstr "1.90 (Full frame)"
+
+#: src/lib/util.cc:614
+msgid "10"
+msgstr "10"
+
+#: src/lib/util.cc:620
+msgid "16"
+msgstr "16"
+
+#: src/lib/ratio.cc:53
+msgid "2.00"
+msgstr "2.00"
+
+#: src/lib/ratio.cc:54
+msgid "2.21"
+msgstr "2.21"
+
+#: src/lib/ratio.cc:55
+msgid "2.35 (35mm Scope)"
+msgstr "2.35 (35-мм Scope)"
+
+#: src/lib/ratio.cc:56
+msgid "2.39 (Scope)"
+msgstr "2.39 (Scope)"
+
+#: src/lib/filter.cc:103
+msgid "3D denoiser"
+msgstr "Подавитель шума 3D"
+
+#: src/lib/hints.cc:222
+msgid ""
+"4K 3D is only supported by a very limited number of projectors.  Unless you "
+"know that you will play this DCP back on a capable projector, it is "
+"advisable to set the DCP to be 2K in the \"DCP→Video\" tab."
+msgstr ""
+"4K 3D поддерживается ограниченным количеством проекторов.  Если вы не "
+"уверены, что ваш DCP будет воспроизводиться на совместимом проекторе, "
+"рекомендуется задать DCP 2K на вкладке \"DCP→Видео\"."
+
+#: src/lib/util.cc:613
+msgid "9"
+msgstr "9"
+
+#. TRANSLATORS: fps here is an abbreviation for frames per second
+#: src/lib/transcode_job.cc:184
+#, c++-format
+msgid "; {} fps"
+msgstr "; {} кадр/сек"
+
+#: src/lib/job.cc:646
+#, c++-format
+msgid "; {} remaining; finishing at {}{}"
+msgstr "; осталось {}; время завершения {}{}"
+
+#: src/lib/analytics.cc:58
+#, c++-format
+msgid ""
+"<h2>You have made {} DCPs with {}!</h2><img width=\"150\" height=\"193\" "
+"src=\"memory:me.jpg\" align=\"center\"><font size=\"+1\"><p>Hello. I'm Carl "
+"and I'm the developer of {}. I work on it in my spare time (with the help of "
+"a volunteer team of testers and translators) and I release it as free "
+"software.<p>If you find {} useful, please consider a donation to the "
+"project. Financial support will help me to spend more time developing {} and "
+"making it better!<p><ul><li><a href=\"https://dcpomatic.com/donate_amount?"
+"amount=40\">Go to Paypal to donate €40</a><li><a href=\"https://"
+"dcpomatic.com/donate_amount?amount=20\">Go to Paypal to donate €20</a><li><a "
+"href=\"https://dcpomatic.com/donate_amount?amount=10\">Go to Paypal to "
+"donate €10</a></ul><p>Thank you!</font>"
+msgstr ""
+"<h2>Вы создали {} DCP с помощью {}!</h2><img width=\"150\" height=\"193\" "
+"src=\"memory:me.jpg\" align=\"center\"><font size=\"+1\"><p>Привет. Меня "
+"зовут Карл и я разработчик {}. Я работаю над программой в свободное время (с "
+"помощью команды тестировщиков и переводчиков) и я публикую это как "
+"бесплатное ПО.<p>Если программа {} оказалась полезной, пожалуйста, подумайте "
+"о пожертвовании для проекта. Финансовая поддержка помогает мне тратить "
+"больше времени на разработку и улучшение {}!<p><ul><li><a href=\"https://"
+"dcpomatic.com/donate_amount?amount=40\">Перейти в Paypal для пожертвования "
+"€40</a><li><a href=\"https://dcpomatic.com/donate_amount?amount=20\">Перейти "
+"в Paypal для пожертвования €20</a><li><a href=\"https://dcpomatic.com/"
+"donate_amount?amount=10\">Перейти в Paypal для пожертвования €10</a></"
+"ul><p>Благодарю вас!</font>"
+
+#: src/lib/job.cc:294
+msgid ""
+"A bitmap (PNG) subtitle or font could not be written as its asset became "
+"full.  Split the project up into more reels, or set the subtitles to be "
+"'burnt in', and try again."
+msgstr ""
+
+#: src/lib/hints.cc:179
+msgid ""
+"A few projectors have problems playing back very high bit-rate DCPs.  It is "
+"a good idea to drop the video bit rate down to about 200Mbit/s; this is "
+"unlikely to have any visible effect on the image."
+msgstr ""
+"Некоторые проекторы имеют проблемы с воспроизведением DCP с очень высоким "
+"битрейтом.  Рекомендуется битрейт до 200Мбит/с; это не должно привести к "
+"заметным изменениям изображения."
+
+#: src/lib/text_content.cc:230
+#, c++-format
+msgid ""
+"A subtitle or closed caption file in this project is marked with the "
+"language '{}', which {} does not recognise.  The file's language has been "
+"cleared."
+msgstr ""
+"Файл субтитров в этом проекте помечен языком '{}', который неизвестен для "
+"{}.  Языковой файл был очищен."
+
+#: src/lib/ffmpeg_content.cc:637
+msgid "ARIB STD-B67 ('Hybrid log-gamma')"
+msgstr "ARIB STD-B67 ('Hybrid log-gamma')"
+
+#: src/lib/dcp_content_type.cc:63
+msgid "Advertisement"
+msgstr "ADV (Рекламный)"
+
+#: src/lib/hints.cc:156
+msgid ""
+"All of your content is in Scope (2.39:1) but your DCP's container is Flat "
+"(1.85:1).  This will letter-box your content inside a Flat (1.85:1) frame.  "
+"You may prefer to set your DCP's container to Scope (2.39:1) in the \"DCP\" "
+"tab."
+msgstr ""
+"Весь ваш контент в SCOPE (2.39:1), но ваш DCP контейнер - FLAT (1.85:1).  "
+"Это значит, что в кадре сверху и снизу вашего контента будут чёрные области. "
+"Вы можете изменить формат контейнера DCP на SCOPE (2.39:1) на вкладке "
+"\"DCP\"."
+
+#: src/lib/hints.cc:160
+msgid ""
+"All of your content narrower than 1.90:1 but your DCP's container is Scope "
+"(2.39:1).  This will pillar-box your content.  You may prefer to set your "
+"DCP's container to have the same ratio as your content."
+msgstr ""
+"Весь ваш контент имеет соотношение 2.35:1 или более узкое, но ваш DCP "
+"контейнер - SCOPE (2.39:1).  Это значит, что в кадре по бокам вашего "
+"контента будут чёрные области.  Вы можете задать соотношение контейнера DCP "
+"таким же, как и ваш контент."
+
+#: src/lib/job.cc:115
+#, c++-format
+msgid "An error occurred whilst handling the file {}."
+msgstr "Произошла ошибка при обращении к файлу {}."
+
+#: src/lib/analyse_audio_job.cc:73
+msgid "Analysing audio"
+msgstr "Анализ аудио"
+
+#: src/lib/analyse_subtitles_job.cc:62
+msgid "Analysing subtitles"
+msgstr "Анализ субтитров"
+
+#: src/lib/hints.cc:379
+msgid ""
+"At least one marker comes after the end of the project and will be ignored."
+msgstr ""
+"Найдены маркеры, установленные после окончания проекта. Они будут "
+"проигнорированы."
+
+#: src/lib/hints.cc:530
+msgid "At least one of your closed caption files is larger than "
+msgstr "Найдены файлы с субтитрами CC, которые больше, чем  "
+
+#: src/lib/hints.cc:524
+msgid "At least one of your closed caption files' XML part is larger than "
+msgstr "Найдены файлы с субтитрами CC, XML-часть которых больше, чем  "
+
+#: src/lib/hints.cc:536
+msgid "At least one of your subtitle files is larger than "
+msgstr "Найдены файлы с субтитрами, которые больше, чем  "
+
+#: src/lib/hints.cc:494
+msgid ""
+"At least one of your subtitle lines has more than 52 characters.  It is "
+"recommended to make each line 52 characters at most in length."
+msgstr ""
+"Найдена строка субтитров, которая длиннее 52 символов.  Рекомендуется "
+"ограничить длину всех строк до 52 символов."
+
+#: src/lib/hints.cc:496
+msgid ""
+"At least one of your subtitle lines has more than 79 characters.  You should "
+"make each line 79 characters at most in length."
+msgstr ""
+"Найдена строка субтитров, которая длиннее 79 символов.  Вы должны ограничить "
+"длину всех строк до 79 символов."
+
+#: src/lib/hints.cc:689
+msgid ""
+"At least one of your subtitles has more than 3 lines.  It is advisable to "
+"use no more than 3 lines."
+msgstr ""
+"Найдены субтитры из более трёх строк.  Рекомендуется использовать не более "
+"трёх строк."
+
+#: src/lib/hints.cc:656
+msgid ""
+"At least one of your subtitles lasts less than 15 frames.  It is advisable "
+"to make each subtitle at least 15 frames long."
+msgstr ""
+"Найдены субтитры, продолжительность которых менее 15 кадров.  Рекомендуется "
+"задать продолжительность для всех субтитров как минимум 15 кадров."
+
+#: src/lib/hints.cc:661
+msgid ""
+"At least one of your subtitles starts less than 2 frames after the previous "
+"one.  It is advisable to make the gap between subtitles at least 2 frames."
+msgstr ""
+"Найдены субтитры, которые начинаются менее, чем через 2 кадра после "
+"предыдущего.  Рекомендуется задать промежуток между субтитрами как минимум 2 "
+"кадра."
+
+#: src/lib/hints.cc:732
+msgid ""
+"At least one piece of subtitle content has no specified language.  It is "
+"advisable to set the language for each piece of subtitle content in the "
+"\"Content→Timed text\" or \"Content→Open subtitles\" tab."
+msgstr ""
+"Найдены субтитры, для которых не указан язык.  Рекомендуется задать язык для "
+"всех частей субтитров на вкладках \"Контент→Субтитры\" или "
+"\"Контент→Открытые субтитры\"."
+
+#: src/lib/hints.cc:451
+msgid ""
+"At least one reel contains too may image (PNG) subtitles, and making a DCP "
+"will fail.  You need to split the DCP into more reels."
+msgstr ""
+
+#: src/lib/audio_content.cc:264
+#, c++-format
+msgid "Audio will be resampled from {}Hz to {}Hz"
+msgstr "Частота аудио будет изменена с {} Гц на {} Гц"
+
+#: src/lib/audio_content.cc:266
+#, c++-format
+msgid "Audio will be resampled to {}Hz"
+msgstr "Частота аудио будет изменена на {} Гц"
+
+#: src/lib/audio_content.cc:255
+msgid "Audio will not be resampled"
+msgstr "Частота аудио не будет изменена"
+
+#: src/lib/ffmpeg_content.cc:631
+msgid "BT1361 extended colour gamut"
+msgstr "BT1361 расширенная цветовая гамма (ECG)"
+
+#: src/lib/ffmpeg_content.cc:599
+msgid "BT2020"
+msgstr "BT2020"
+
+#: src/lib/ffmpeg_content.cc:654
+msgid "BT2020 constant luminance"
+msgstr "BT2020 постоянная яркость"
+
+#: src/lib/ffmpeg_content.cc:633
+msgid "BT2020 for a 10-bit system"
+msgstr "BT2020 для 10-битной системы"
+
+#: src/lib/ffmpeg_content.cc:634
+msgid "BT2020 for a 12-bit system"
+msgstr "BT2020 для 12-битной системы"
+
+#: src/lib/ffmpeg_content.cc:653
+msgid "BT2020 non-constant luminance"
+msgstr "BT2020 непостоянная яркость"
+
+#: src/lib/ffmpeg_content.cc:659 src/lib/ffmpeg_content.cc:664
+msgid "BT2100"
+msgstr "BT2100"
+
+#: src/lib/ffmpeg_content.cc:595
+msgid "BT470BG"
+msgstr "BT470BG"
+
+#: src/lib/ffmpeg_content.cc:649
+msgid "BT470BG (BT601-6)"
+msgstr "BT470BG (BT601-6)"
+
+#: src/lib/ffmpeg_content.cc:594
+msgid "BT470M"
+msgstr "BT470M"
+
+#: src/lib/ffmpeg_content.cc:591 src/lib/ffmpeg_content.cc:620
+#: src/lib/ffmpeg_content.cc:645
+msgid "BT709"
+msgstr "BT709"
+
+#: src/lib/ffmpeg_content.cc:677
+msgid "Bits per pixel"
+msgstr "Бит на пиксель"
+
+#: src/lib/filter.cc:99
+msgid "Bob Weaver Deinterlacing Filter"
+msgstr "Фильтр деинтерлейсинга bwdif"
+
+#: src/lib/util.cc:615
+msgid "BsL"
+msgstr "BsL"
+
+#: src/lib/util.cc:616
+msgid "BsR"
+msgstr "BsR"
+
+#: src/lib/util.cc:607
+msgid "C"
+msgstr "C"
+
+#: src/lib/exceptions.cc:196
+#, c++-format
+msgid "CPL {} not found"
+msgstr "CPL {} не найден"
+
+#: src/lib/job.cc:670
+msgid "Cancelled"
+msgstr "Отменено"
+
+#: src/lib/make_dcp.cc:48
+msgid "Cannot contain slashes"
+msgstr "Не может содержать слэши"
+
+#: src/lib/exceptions.cc:78
+#, c++-format
+msgid "Cannot handle pixel format {} during {}"
+msgstr "Невозможно обработать формат пикселя {} во время {}"
+
+#: src/lib/film.cc:1941
+msgid "Cannot make a KDM as this project is not encrypted."
+msgstr "Невозможно создать KDM, т.к. этот проект не зашифрован."
+
+#: src/lib/util.cc:576
+msgid "Centre"
+msgstr "C - Центральный"
+
+#: src/lib/audio_content.cc:306
+msgid "Channels"
+msgstr "Каналы"
+
+#: src/lib/job.cc:283
+msgid ""
+"Check the server settings in the TMS tab of preferences, or un-tick \"Upload "
+"DCP to TMS after creation\" if you do not want to upload your DCP."
+msgstr ""
+"Проверьте настройки сервера на вкладке TMS в настройках или снимите флажок "
+"\"Загружать DCP в TMS после создания\", если вы не хотите загружать свой DCP."
+
+#: src/lib/transcode_job.cc:106
+msgid "Check their new settings, then try again."
+msgstr "Проверьте их новые настройки и попробуйте снова."
+
+#: src/lib/check_content_job.cc:56
+msgid "Checking content"
+msgstr "Проверка контента"
+
+#: src/lib/reel_writer.cc:252
+msgid "Checking existing image data"
+msgstr "Проверка данных изображения"
+
+#: src/lib/ffmpeg_content.cc:657
+msgid "Chroma-derived constant luminance"
+msgstr "Хроматическая постоянная яркость"
+
+#: src/lib/ffmpeg_content.cc:656
+msgid "Chroma-derived non-constant luminance"
+msgstr "Хроматическая непостоянная яркость"
+
+#: src/lib/dcp_content_type.cc:64
+msgid "Clip"
+msgstr "CLP (Фрагмент, Клип)"
+
+#: src/lib/text_type.cc:85
+msgid "Closed captions"
+msgstr "Скрытые субтитры (CC)"
+
+#: src/lib/text_type.cc:83
+msgid "Closed subtitles"
+msgstr "Скрытые субтитры"
+
+#: src/lib/ffmpeg_content.cc:616
+msgid "Colour primaries"
+msgstr "Основные цвета"
+
+#. TRANSLATORS: this means that the range of pixel values used in this
+#. file is unknown (not specified in the file).
+#. TRANSLATORS: this means that the range of pixel values used in this
+#. file is full, so that all possible pixel values are valid.
+#. TRANSLATORS: this means that the range of pixel values used in this
+#. file is unknown (not specified in the file).
+#. TRANSLATORS: this means that the range of pixel values used in this
+#. file is limited, so that not all possible values are valid.
+#. TRANSLATORS: this means that the range of pixel values used in this
+#. file is full, so that all possible pixel values are valid.
+#: src/lib/ffmpeg_content.cc:548 src/lib/ffmpeg_content.cc:555
+#: src/lib/ffmpeg_content.cc:562 src/lib/ffmpeg_content.cc:572
+#: src/lib/ffmpeg_content.cc:577 src/lib/ffmpeg_content.cc:582
+msgid "Colour range"
+msgstr "Цветовая гамма"
+
+#: src/lib/ffmpeg_content.cc:641
+msgid "Colour transfer characteristic"
+msgstr "Характеристика цветопередачи"
+
+#: src/lib/ffmpeg_content.cc:674
+msgid "Colourspace"
+msgstr "Цветовое пространство"
+
+#: src/lib/combine_dcp_job.cc:48
+msgid "Combine DCPs"
+msgstr "Объединить DCP"
+
+#: src/lib/writer.cc:515
+msgid "Computing digests"
+msgstr "Проверка целостности"
+
+#: src/lib/analytics.cc:56
+msgid "Congratulations!"
+msgstr "Поздравления!"
+
+#: src/lib/frame_rate_change.cc:88
+msgid "Content and DCP have the same rate.\n"
+msgstr "У контента и DCP одинаковая частота.\n"
+
+#: src/lib/audio_content.cc:310
+msgid "Content bit depth"
+msgstr "Битовая глубина"
+
+#: src/lib/audio_content.cc:307
+msgid "Content sample rate"
+msgstr "Частота дискретизации аудио-контента"
+
+#: src/lib/ffmpeg_content.cc:149
+msgid "Content to be joined must all have or not have audio"
+msgstr "Весь добавляемый контент должен иметь либо не иметь аудио"
+
+#: src/lib/ffmpeg_content.cc:152
+msgid "Content to be joined must all have or not have subtitles or captions"
+msgstr "Весь добавляемый контент должен иметь либо не иметь субтитры"
+
+#: src/lib/ffmpeg_content.cc:146
+msgid "Content to be joined must all have or not have video"
+msgstr "Весь добавляемый контент должен иметь либо не иметь видео"
+
+#: src/lib/text_content.cc:302
+msgid ""
+"Content to be joined must both be main subtitle languages or both additional."
+msgstr ""
+"Весь добавляемый контент должен иметь основной либо дополнительный язык "
+"субтитров."
+
+#: src/lib/video_content.cc:203
+msgid "Content to be joined must have all its video used or not used."
+msgstr ""
+"Весь добавляемый видеоконтент должен быть помечен как используемый либо нет."
+
+#: src/lib/text_content.cc:257
+msgid "Content to be joined must have the same 'burn subtitles' setting."
+msgstr ""
+"Весь добавляемый контент должен иметь одинаковые настройки \"вшить "
+"субтитры\"."
+
+#: src/lib/text_content.cc:253
+msgid "Content to be joined must have the same 'use subtitles' setting."
+msgstr ""
+"Весь добавляемый контент должен иметь одинаковые настройки \"использовать "
+"субтитры\"."
+
+#: src/lib/audio_content.cc:105
+msgid "Content to be joined must have the same audio delay."
+msgstr "Весь добавляемый контент должен иметь одинаковую задержку аудио."
+
+#: src/lib/audio_content.cc:101
+msgid "Content to be joined must have the same audio gain."
+msgstr "Весь добавляемый контент должен иметь одинаковое усиление аудио."
+
+#: src/lib/video_content.cc:235
+msgid "Content to be joined must have the same burnt subtitle language."
+msgstr ""
+"Весь добавляемый контент должен иметь одинаковый язык вшитых субтитров."
+
+#: src/lib/video_content.cc:227
+msgid "Content to be joined must have the same colour conversion."
+msgstr "Весь добавляемый контент должен иметь одинаковое преобразование цвета."
+
+#: src/lib/video_content.cc:215
+msgid "Content to be joined must have the same crop."
+msgstr "Весь добавляемый контент должен иметь одинаковое кадрирование."
+
+#: src/lib/video_content.cc:219
+msgid "Content to be joined must have the same custom ratio setting."
+msgstr "Весь добавляемый контент должен иметь одинаковое соотношение сторон."
+
+#: src/lib/video_content.cc:223
+msgid "Content to be joined must have the same custom size setting."
+msgstr "Весь добавляемый контент должен иметь одинаковый размер кадра."
+
+#: src/lib/video_content.cc:231
+msgid "Content to be joined must have the same fades."
+msgstr "Весь добавляемый контент должен иметь одинаковое затухание."
+
+#: src/lib/text_content.cc:285
+msgid "Content to be joined must have the same outline width."
+msgstr "Весь добавляемый контент должен иметь одинаковую ширину контура."
+
+#: src/lib/video_content.cc:207
+msgid "Content to be joined must have the same picture size."
+msgstr "Весь добавляемый контент должен иметь одинаковый размер изображения."
+
+#: src/lib/text_content.cc:261
+msgid "Content to be joined must have the same subtitle X offset."
+msgstr ""
+"Весь добавляемый контент должен иметь одинаковое горизонтальное смещение "
+"субтитров."
+
+#: src/lib/text_content.cc:269
+msgid "Content to be joined must have the same subtitle X scale."
+msgstr ""
+"Весь добавляемый контент должен иметь одинаковый размер субтитров по "
+"горизонтали."
+
+#: src/lib/text_content.cc:265
+msgid "Content to be joined must have the same subtitle Y offset."
+msgstr ""
+"Весь добавляемый контент должен иметь одинаковое вертикальное смещение "
+"субтитров."
+
+#: src/lib/text_content.cc:273
+msgid "Content to be joined must have the same subtitle Y scale."
+msgstr ""
+"Весь добавляемый контент должен иметь одинаковый размер субтитров по "
+"вертикали."
+
+#: src/lib/text_content.cc:281
+msgid "Content to be joined must have the same subtitle fades."
+msgstr "Весь добавляемый контент должен иметь одинаковое затухание субтитров."
+
+#: src/lib/text_content.cc:277
+msgid "Content to be joined must have the same subtitle line spacing."
+msgstr ""
+"Весь добавляемый контент должен иметь одинаковый межстрочный интервал "
+"субтитров."
+
+#: src/lib/content.cc:116 src/lib/content.cc:120
+msgid "Content to be joined must have the same video frame rate"
+msgstr "Весь добавляемый контент должен иметь одинаковую частота кадров видео"
+
+#: src/lib/video_content.cc:211
+msgid "Content to be joined must have the same video frame type."
+msgstr "Весь добавляемый контент должен иметь одинаковый тип кадров видео."
+
+#: src/lib/text_content.cc:294
+msgid "Content to be joined must use the same DCP track."
+msgstr "Весь добавляемый контент должен использовать ту же дорожку DCP."
+
+#: src/lib/text_content.cc:290 src/lib/text_content.cc:310
+msgid "Content to be joined must use the same fonts."
+msgstr "Весь добавляемый контент должен иметь одинаковые шрифты."
+
+#: src/lib/ffmpeg_content.cc:173
+msgid "Content to be joined must use the same subtitle stream."
+msgstr "Весь добавляемый контент должен иметь ту же дорожку субтитров."
+
+#: src/lib/text_content.cc:298
+msgid "Content to be joined must use the same text language."
+msgstr "Весь добавляемый контент должен иметь одинаковый язык текста."
+
+#: src/lib/video_content.cc:455
+#, c++-format
+msgid "Content video is {}x{}"
+msgstr "Разрешение контента: {}x{}"
+
+#: src/lib/upload_job.cc:65
+msgid "Copy DCP to TMS"
+msgstr "Копировать DCP на TMS (Theater Management System)"
+
+#: src/lib/copy_to_drive_job.cc:119
+msgid "Copying DCP"
+msgstr "Копирование DCP"
+
+#: src/lib/copy_to_drive_job.cc:61
+#, c++-format
+msgid "Copying DCPs to {}"
+msgstr "Копировать DCP на {}"
+
+#: src/lib/reel_writer.cc:188
+msgid "Copying existing asset"
+msgstr "Копирование существующего ресурса"
+
+#: src/lib/copy_to_drive_job.cc:58
+#, c++-format
+msgid ""
+"Copying {}\n"
+"to {}"
+msgstr ""
+"Копирование {}\n"
+"в {}"
+
+#: src/lib/scp_uploader.cc:56
+#, c++-format
+msgid "Could not connect to server {} ({})"
+msgstr "Не удалось подключиться к серверу {} ({})"
+
+#: src/lib/scp_uploader.cc:105
+#, c++-format
+msgid "Could not create remote directory {} ({})"
+msgstr "Не удалось создать удалённый каталог {} ({})"
+
+#: src/lib/image_examiner.cc:64
+#, c++-format
+msgid "Could not decode JPEG2000 file {} ({})"
+msgstr "Не удалось декодировать JPEG2000-файл(ы) {} ({})"
+
+#: src/lib/ffmpeg_image_proxy.cc:163
+#, c++-format
+msgid "Could not decode image ({})"
+msgstr "Не удалось декодировать изображение ({})"
+
+#: src/lib/unzipper.cc:77
+#, c++-format
+msgid "Could not find file {} in ZIP file"
+msgstr "Не найдет {} в ZIP-файле"
+
+#: src/lib/encode_server_finder.cc:197
+#, c++-format
+msgid ""
+"Could not listen for remote encode servers.  Perhaps another instance of {} "
+"is running."
+msgstr ""
+"Не удалось достучаться до удалённого сервера кодирования. Возможно запущена "
+"ещё одна копия {}."
+
+#: src/lib/internet.cc:166 src/lib/internet.cc:171
+msgid "Could not open downloaded ZIP file"
+msgstr "Не удалось открыть загруженный ZIP-файл"
+
+#: src/lib/internet.cc:178
+#, c++-format
+msgid "Could not open downloaded ZIP file ({}:{}: {})"
+msgstr "Не удалось открыть загруженный ZIP-файл ({}:{}: {})"
+
+#: src/lib/config.cc:1164
+msgid "Could not open file for writing"
+msgstr "Не удалось открыть файл для записи"
+
+#: src/lib/ffmpeg_file_encoder.cc:282
+#, c++-format
+msgid "Could not open output file {} ({})"
+msgstr "Не удалось открыть файл вывода {} ({})"
+
+#: src/lib/job.cc:179 src/lib/job.cc:194
+#, c++-format
+msgid "Could not open {}"
+msgstr "Не удалось открыть {}"
+
+#: src/lib/curl_uploader.cc:101 src/lib/scp_uploader.cc:121
+#, c++-format
+msgid "Could not open {} to send"
+msgstr "Не удалось открыть {} для отправки"
+
+#: src/lib/dcp_subtitle.cc:59
+#, c++-format
+msgid "Could not read subtitles ({} / {})"
+msgstr "Не удалось прочитать субтитры ({} / {})"
+
+#: src/lib/curl_uploader.cc:58
+msgid "Could not start transfer"
+msgstr "Не удалось начать передачу"
+
+#: src/lib/curl_uploader.cc:109 src/lib/scp_uploader.cc:137
+#, c++-format
+msgid "Could not write to remote file ({})"
+msgstr "Не удалось записать в удалённый файл ({})"
+
+#: src/lib/util.cc:586
+msgid "D-BOX primary"
+msgstr "D-BOX основной (DBP)"
+
+#: src/lib/util.cc:587
+msgid "D-BOX secondary"
+msgstr "D-BOX второстепенный (DBS)"
+
+#: src/lib/audio_processor.cc:144 src/lib/util.cc:617
+msgid "DBP"
+msgstr "DBP"
+
+#: src/lib/audio_processor.cc:145 src/lib/util.cc:618
+msgid "DBS"
+msgstr "DBS"
+
+#: src/lib/ratio.cc:52
+msgid "DCI Flat"
+msgstr "DCI Flat"
+
+#: src/lib/ratio.cc:56
+msgid "DCI Scope"
+msgstr "DCI Scope"
+
+#: src/lib/film.cc:2049
+msgid "DCP"
+msgstr "DCP"
+
+#: src/lib/film.cc:2046
+#, c++-format
+msgid "DCP (via {})"
+msgstr "DCP (через {})"
+
+#: src/lib/dcp_subtitle_content.cc:142
+msgid "DCP XML subtitles"
+msgstr "DCP XML субтитры"
+
+#: src/lib/audio_content.cc:336
+msgid "DCP sample rate"
+msgstr "Частота кадров DCP"
+
+#: src/lib/frame_rate_change.cc:93
+#, c++-format
+msgid "DCP will contain 1 out of every {} frames of the content.\n"
+msgstr "DCP будет содержать 1 из каждых {} кадров контента.\n"
+
+#: src/lib/frame_rate_change.cc:103
+#, c-format
+msgid "DCP will run at %.1f%% of the content speed.\n"
+msgstr "DCP будет воспроизводиться на %.1f%% от скорости контента.\n"
+
+#: src/lib/frame_rate_change.cc:91
+msgid "DCP will use every other frame of the content.\n"
+msgstr "DCP будет использовать каждый второй кадр контента.\n"
+
+#: src/lib/film.cc:1858
+msgid ""
+"DCP-o-matic had to set your container to 1920x1080 as it's the only one that "
+"can be used with MPEG2 encoding."
+msgstr ""
+"DCP-o-matic пришлось настроить ваш контейнер на разрешение 1920x1080, "
+"поскольку это единственный контейнер, который можно использовать в кодировке "
+"MPEG 2."
+
+#: src/lib/film.cc:1862
+msgid ""
+"DCP-o-matic had to set your film to 2D as 3D is not yet supported with MPEG2 "
+"encoding."
+msgstr ""
+"DCP-o-matic пришлось настроить формат вашего фильма на 2D, поскольку 3D еще "
+"не поддерживается в кодировке MPEG2."
+
+#: src/lib/film.cc:1866
+msgid ""
+"DCP-o-matic set your container to DCI Flat as it was previously 1920x1080 "
+"and that is not a standard ratio with JPEG2000 encoding."
+msgstr ""
+"DCP-o-matic настроил для вашего контейнера формат DCI Flat, поскольку ранее "
+"он составлял 1920x1080, а это не стандартное соотношение для кодировки "
+"JPEG2000."
+
+#: src/lib/datasat_ap2x.cc:28
+msgid "Datasat AP20 or AP25"
+msgstr "Datasat AP20 или AP25"
+
+#: src/lib/filter.cc:96 src/lib/filter.cc:97 src/lib/filter.cc:98
+#: src/lib/filter.cc:99 src/lib/filter.cc:100
+msgid "De-interlacing"
+msgstr "Деинтерлейсинг"
+
+#: src/lib/config.cc:1225
+#, c++-format
+msgid ""
+"Dear Projectionist\n"
+"\n"
+"Please find attached KDMs for $CPL_NAME.\n"
+"\n"
+"Cinema: $CINEMA_NAME\n"
+"Screen(s): $SCREENS\n"
+"\n"
+"The KDMs are valid from $START_TIME until $END_TIME.\n"
+"\n"
+"Best regards,\n"
+"{}"
+msgstr ""
+"Уважаемый киномеханик\n"
+"\n"
+"Во вложении ключ(и) к $CPL_NAME.\n"
+"\n"
+"Кинотеатр: $CINEMA_NAME\n"
+"Экран(ы): $SCREENS\n"
+"\n"
+"Ключи действительны с $START_TIME по $END_TIME.\n"
+"\n"
+"С наилучшими пожеланиями,\n"
+"{}"
+
+#: src/lib/exceptions.cc:178
+#, c++-format
+msgid "Disk full when writing {}"
+msgstr "Диск заполнен при записи {}"
+
+#: src/lib/job.cc:268
+#, c++-format
+msgid "Disk full while writing {}"
+msgstr "Диск заполнен во время записи {}"
+
+#: src/lib/dolby_cp750.cc:31
+msgid "Dolby CP650 or CP750"
+msgstr "Dolby CP650 или CP750"
+
+#: src/lib/internet.cc:124
+#, c++-format
+msgid "Download failed ({} error {})"
+msgstr "Ошибка загрузки ({} ошибка {})"
+
+#. TRANSLATORS: this is an abbreviation for "end credits", shown next to the pair of markers
+#. "FFEC" and "LFEC" ({First, Last} Frame of End Credits)
+#: src/lib/layout_markers.cc:145
+msgid "EC"
+msgstr "EC"
+
+#: src/lib/frame_rate_change.cc:95
+msgid "Each content frame will be doubled in the DCP.\n"
+msgstr "Каждый кадр контента будет дублирован в DCP-пакете.\n"
+
+#: src/lib/frame_rate_change.cc:97
+#, c++-format
+msgid "Each content frame will be repeated {} more times in the DCP.\n"
+msgstr ""
+"Каждый кадр контента будет повторён дополнительно {} раз(а) в DCP-пакете.\n"
+
+#: src/lib/send_kdm_email_job.cc:93
+msgid "Email KDMs"
+msgstr "Отправка ключей KDM"
+
+#: src/lib/send_kdm_email_job.cc:96
+#, c++-format
+msgid "Email KDMs for {}"
+msgstr "Отправка ключей KDM для {}"
+
+#: src/lib/send_notification_email_job.cc:52
+msgid "Email notification"
+msgstr "Почтовое уведомление"
+
+#: src/lib/send_problem_report_job.cc:68
+msgid "Email problem report"
+msgstr "Сообщить о проблеме"
+
+#: src/lib/send_problem_report_job.cc:71
+#, c++-format
+msgid "Email problem report for {}"
+msgstr "Сообщить о проблеме для {}"
+
+#: src/lib/dcp_film_encoder.cc:114 src/lib/ffmpeg_film_encoder.cc:134
+msgid "Encoding"
+msgstr "Завершено"
+
+#: src/lib/dcp_content_type.cc:67
+msgid "Episode"
+msgstr "EPS (Эпизод)"
+
+#: src/lib/exceptions.cc:85
+#, c++-format
+msgid "Error in subtitle file: saw {} while expecting {}"
+msgstr "Ошибка в файле субтитров: найдено {}, хотя ожидалось {}"
+
+#: src/lib/job.cc:668
+#, c++-format
+msgid "Error: {}"
+msgstr "Ошибка: ({})"
+
+#: src/lib/dcp_content_type.cc:69
+msgid "Event"
+msgstr "EVT (Событие)"
+
+#: src/lib/hints.cc:410
+msgid "Examining audio"
+msgstr "Проверка звука"
+
+#: src/lib/hints.cc:412
+msgid "Examining audio, subtitles and closed captions"
+msgstr "Проверка аудио, открытых и скрытых субтитров"
+
+#: src/lib/examine_content_job.cc:56
+msgid "Examining content"
+msgstr "Проверка контента"
+
+#: src/lib/examine_ffmpeg_subtitles_job.cc:54
+msgid "Examining subtitles"
+msgstr "Проверка субтитров"
+
+#: src/lib/hints.cc:408
+msgid "Examining subtitles and closed captions"
+msgstr "Проверка субтитров"
+
+#: src/lib/subtitle_film_encoder.cc:104
+msgid "Extracting"
+msgstr "Извлечение"
+
+#: src/lib/ffmpeg_content.cc:648
+msgid "FCC"
+msgstr "FCC"
+
+#: src/lib/fcpxml_content.cc:93
+msgid "FCP XML subtitles"
+msgstr "FCP XML субтитры"
+
+#: src/lib/scp_uploader.cc:68
+#, c++-format
+msgid "Failed to authenticate with server ({})"
+msgstr "Ошибка аутентификации на сервере ({})"
+
+#: src/lib/job.cc:139 src/lib/job.cc:153
+msgid "Failed to encode the DCP."
+msgstr "Ошибка кодирования DCP."
+
+#: src/lib/email.cc:245 src/lib/email.cc:247
+msgid "Failed to send email"
+msgstr "Ошибка отправки письма"
+
+#: src/lib/dcp_content_type.cc:54
+msgid "Feature"
+msgstr "FTR (Полнометражный фильм)"
+
+#: src/lib/content.cc:455
+msgid "Filename"
+msgstr "Имя файла"
+
+#: src/lib/content.cc:455
+msgid "Filenames"
+msgstr "Имена файлов"
+
+#: src/lib/transcode_job.cc:106 src/lib/transcode_job.cc:112
+msgid "Files have changed since they were added to the project."
+msgstr "Файлы были изменены после добавления в проект."
+
+#: src/lib/ffmpeg_content.cc:598
+msgid "Film"
+msgstr "Проект"
+
+#: src/lib/ffmpeg_examiner.cc:99
+msgid "Finding length"
+msgstr "Расчёт длительности"
+
+#: src/lib/copy_to_drive_job.cc:112
+msgid "Formatting drive"
+msgstr "Форматирование диска"
+
+#: src/lib/content.cc:465
+msgid "Frame rate"
+msgstr "Частота кадров"
+
+#: src/lib/job.cc:612
+msgid "Friday"
+msgstr "Пятница"
+
+#: src/lib/ffmpeg_content.cc:582
+msgid "Full"
+msgstr "Полный"
+
+#: src/lib/ffmpeg_content.cc:562
+#, c++-format
+msgid "Full (0-{})"
+msgstr "Полный (0-{})"
+
+#: src/lib/ratio.cc:57
+msgid "Full frame"
+msgstr "Полный кадр"
+
+#: src/lib/audio_content.cc:324
+msgid "Full length in audio samples at DCP rate"
+msgstr "Полная длина аудиосемплов для частоты кадров DCP"
+
+#: src/lib/audio_content.cc:315
+msgid "Full length in audio samples at content rate"
+msgstr "Полная длина аудиосемплов для частоты кадров контента"
+
+#: src/lib/audio_content.cc:337
+msgid "Full length in video frames at DCP rate"
+msgstr "Полная длина видеокадров для частоты кадров DCP"
+
+#: src/lib/audio_content.cc:333
+msgid "Full length in video frames at content rate"
+msgstr "Полная длина видеокадров для частоты кадров контента"
+
+#: src/lib/j2k_encoder.cc:282
+msgid ""
+"GPU acceleration is enabled but the grok decoder is not working.  Please "
+"check your configuration and license, and ensure that you are connected to "
+"the internet."
+msgstr ""
+"Графическое ускорение включено, но декодер grok не работает.  Пожалуйста, "
+"проверьте свою конфигурацию и лицензию и убедитесь, что вы подключены к "
+"Интернету."
+
+#: src/lib/ffmpeg_content.cc:623
+msgid "Gamma 22 (BT470M)"
+msgstr "Гамма 22 (BT470M)"
+
+#: src/lib/ffmpeg_content.cc:624
+msgid "Gamma 28 (BT470BG)"
+msgstr "Гамма 28 (BT470BG)"
+
+#: src/lib/filter.cc:101
+msgid "Gradient debander"
+msgstr "Разбиение градиента"
+
+#: src/lib/audio_processor.cc:142 src/lib/util.cc:611
+msgid "HI"
+msgstr "HI"
+
+#: src/lib/util.cc:580
+msgid "Hearing impaired"
+msgstr "Для слабослышащих"
+
+#: src/lib/filter.cc:104
+msgid "High quality 3D denoiser"
+msgstr "Высококачественный подавитель шума 3D"
+
+#: src/lib/dcp_content_type.cc:68
+msgid "Highlights"
+msgstr "HLT (Основные моменты)"
+
+#: src/lib/filter.cc:93
+msgid "Horizontal flip"
+msgstr "Отразить по горизонтали"
+
+#: src/lib/audio_content.cc:307 src/lib/audio_content.cc:336
+msgid "Hz"
+msgstr "Гц"
+
+#: src/lib/ffmpeg_content.cc:632
+msgid "IEC61966-2-1 (sRGB or sYCC)"
+msgstr "IEC61966-2-1 (sRGB или sYCC)"
+
+#: src/lib/ffmpeg_content.cc:630
+msgid "IEC61966-2-4"
+msgstr "IEC61966-2-4"
+
+#. TRANSLATORS: this is an abbreviation for "intermission", shown next to the pair of markers
+#. "FFOI" and "LFOI" ({First, Last} Frame of Intermission)
+#: src/lib/layout_markers.cc:142
+msgid "IN"
+msgstr "IN"
+
+#: src/lib/hints.cc:198
+msgid "If you do use 25fps you should change your DCP standard to SMPTE."
+msgstr ""
+"Если вы используете 25 кадр/сек, вам следует изменить стандарт вашего DCP на "
+"SMPTE."
+
+#: src/lib/hints.cc:261
+msgid ""
+"In general it is now advisable to make SMPTE DCPs unless you have a "
+"particular reason to use Interop.  It is advisable to set your DCP to use "
+"the SMPTE standard in the \"DCP\" tab."
+msgstr ""
+"В большинстве случаев рекомендуется использовать SMPTE DCP, если нет особой "
+"причины для использования Interop.  Рекомендуется изменить стандарт DCP на "
+"SMPTE на вкладке \"DCP\"."
+
+#: src/lib/hints.cc:649
+msgid ""
+"It is advisable to put your first subtitle at least 4 seconds after the "
+"start of the DCP to make sure it is seen."
+msgstr ""
+"Рекомендуется расположить первый субтитр после 4 секунд от начала, чтобы "
+"гарантировать его видимость."
+
+#: src/lib/job.cc:169 src/lib/job.cc:204 src/lib/job.cc:308 src/lib/job.cc:318
+#, c++-format
+msgid "It is not known what caused this error.  {}"
+msgstr "Неизвестно, что вызвало эту ошибку. {}"
+
+#: src/lib/ffmpeg_content.cc:612
+msgid "JEDEC P22"
+msgstr "JEDEC P22"
+
+#: src/lib/config.cc:414 src/lib/config.cc:1222
+msgid "KDM delivery: $CPL_NAME"
+msgstr "Доставка KDM: $CPL_NAME"
+
+#: src/lib/filter.cc:97
+msgid "Kernel deinterlacer"
+msgstr "Деинтерлейсинг ядром"
+
+#. TRANSLATORS: L here is an abbreviation for "left", to indicate the left-eye part of a 3D export
+#: src/lib/ffmpeg_film_encoder.cc:265 src/lib/util.cc:605
+msgid "L"
+msgstr "L"
+
+#: src/lib/mid_side_decoder.cc:106 src/lib/util.cc:574
+msgid "Left"
+msgstr "L - Левый"
+
+#: src/lib/util.cc:582
+msgid "Left centre"
+msgstr "LC - Левый центральный"
+
+#: src/lib/util.cc:584
+msgid "Left rear surround"
+msgstr "LRS - Левый задний объёмный"
+
+#: src/lib/util.cc:578
+msgid "Left surround"
+msgstr "LS - Левый объёмный"
+
+#: src/lib/video_content.cc:528
+msgid "Length"
+msgstr "Длительность"
+
+#: src/lib/util.cc:608
+msgid "Lfe"
+msgstr "LFE"
+
+#: src/lib/util.cc:577
+msgid "Lfe (sub)"
+msgstr "LFE - НЧ (сабвуфер)"
+
+#: src/lib/ffmpeg_content.cc:577
+msgid "Limited"
+msgstr "Ограничен"
+
+#: src/lib/ffmpeg_content.cc:555
+#, c++-format
+msgid "Limited / video ({}-{})"
+msgstr "Ограничен / видео ({}-{})"
+
+#: src/lib/ffmpeg_content.cc:627
+msgid "Linear"
+msgstr "Линейный"
+
+#: src/lib/ffmpeg_content.cc:628
+msgid "Logarithmic (100:1 range)"
+msgstr "Логарифмический (диапазон 100:1)"
+
+#: src/lib/ffmpeg_content.cc:629
+msgid "Logarithmic (316:1 range)"
+msgstr "Логарифмический (диапазон 316:1)"
+
+#: src/lib/exceptions.cc:162
+msgid "Lost communication between main and writer processes"
+msgstr "Потеряна связь между основным и записывающим процессами"
+
+#: src/lib/util.cc:609
+msgid "Ls"
+msgstr "Ls"
+
+#. TRANSLATORS: this is an abbreviation for "moving credits", shown next to the pair of markers
+#. "FFMC" and "LFMC" ({First, Last} Frame of Moving Credits)
+#: src/lib/layout_markers.cc:148
+msgid "MC"
+msgstr "MC"
+
+#: src/lib/mid_side_decoder.cc:39
+msgid "Mid-side decoder"
+msgstr "Декодер mid-side"
+
+#: src/lib/filter.cc:101 src/lib/filter.cc:102 src/lib/filter.cc:105
+#: src/lib/filter.cc:107
+msgid "Misc"
+msgstr "Разное"
+
+#: src/lib/dcp_examiner.cc:196
+msgid "Mismatched audio channel counts in DCP"
+msgstr "Несоответствие количества аудиоканалов в DCP"
+
+#: src/lib/dcp_examiner.cc:204
+msgid "Mismatched audio sample rates in DCP"
+msgstr "Несоответствие частоты дискретизации аудио в DCP"
+
+#: src/lib/dcp_examiner.cc:165
+msgid "Mismatched frame rates in DCP"
+msgstr "Несоответствие частоты кадров в DCP"
+
+#: src/lib/dcp_examiner.cc:172
+msgid "Mismatched video sizes in DCP"
+msgstr "Несоответствие размера видео в DCP"
+
+#: src/lib/exceptions.cc:71
+#, c++-format
+msgid "Missing required setting {}"
+msgstr "Отсутствует обязательный параметр {}"
+
+#: src/lib/job.cc:604
+msgid "Monday"
+msgstr "Понедельник"
+
+#: src/lib/cover_sheet.cc:91
+msgid "Mono"
+msgstr "Моно"
+
+#: src/lib/filter.cc:96
+msgid "Motion compensating deinterlacer"
+msgstr "Диентерлейсер компенсации движения"
+
+#: src/lib/dcp_content.cc:213
+msgid "No ASSETMAP or ASSETMAP.xml file found: is this a DCP?"
+msgstr "Нет ASSETMAP или файла ASSETMAP.xml. Это DCP?"
+
+#: src/lib/dcp_examiner.cc:113
+msgid "No CPLs found in DCP"
+msgstr "В DCP не обнаружены CPL-файлы"
+
+#: src/lib/dcp_decoder.cc:114
+msgid "No CPLs found in DCP."
+msgstr "В DCP не обнаружены CPL-файлы."
+
+#: src/lib/kdm_with_metadata.cc:217
+msgid "No from address configured in the KDM Email tab of preferences"
+msgstr "В настройках не задан почтовый адрес на вкладке Письма KDM"
+
+#: src/lib/kdm_with_metadata.cc:213 src/lib/send_notification_email_job.cc:69
+msgid "No outgoing mail server configured in the Email tab of preferences"
+msgstr "В настройках не задан почтовый сервер на вкладке Email"
+
+#: src/lib/image_content.cc:131
+msgid "No valid image files were found in the folder."
+msgstr "В папке не найдено подходящих изображений."
+
+#: src/lib/filter.cc:103 src/lib/filter.cc:104 src/lib/filter.cc:106
+msgid "Noise reduction"
+msgstr "Подавление шума"
+
+#: src/lib/cover_sheet.cc:59 src/lib/cover_sheet.cc:66
+#: src/lib/cover_sheet.cc:89
+msgid "None"
+msgstr "Не задан"
+
+#: src/lib/job.cc:660
+msgid "OK"
+msgstr "ОК"
+
+#: src/lib/job.cc:665
+#, c++-format
+msgid "OK (ran for {} from {} to {})"
+msgstr "Готово! (выполнено за {} с {} до {})"
+
+#: src/lib/job.cc:663
+#, c++-format
+msgid "OK (ran for {})"
+msgstr "Готово! (выполнено за {})"
+
+#: src/lib/content.cc:105
+msgid "Only the first piece of content to be joined can have a start trim."
+msgstr ""
+"Только первый элемент добавляемого контента может иметь обрезку с начала."
+
+#: src/lib/content.cc:109
+msgid "Only the last piece of content to be joined can have an end trim."
+msgstr ""
+"Только последний элемент добавляемого контента может иметь обрезку с конца."
+
+#: src/lib/text_type.cc:81
+msgid "Open captions"
+msgstr "Открытые субтитры"
+
+#: src/lib/text_type.cc:79
+msgid "Open subtitles"
+msgstr "Открытые субтитры (вшитые)"
+
+#: src/lib/transcode_job.cc:113
+#, c++-format
+msgid ""
+"Open the project in {}, check the settings, then save it before trying again."
+msgstr ""
+"Откройте проект в {}, проверьте настройки, сохраните их и попробуйте ещё раз."
+
+#: src/lib/filter.cc:92 src/lib/filter.cc:93 src/lib/filter.cc:94
+#: src/lib/filter.cc:95
+msgid "Orientation"
+msgstr "Ориентация"
+
+#: src/lib/job.cc:226
+msgid "Out of memory"
+msgstr "Недостаточно памяти"
+
+#: src/lib/filter.cc:106
+msgid "Overcomplete wavelet denoiser"
+msgstr "Подавитель шума owdenoise"
+
+#: src/lib/colour_conversion.cc:293
+msgid "P3 D60 (~6000K)"
+msgstr "P3 D60 (~6000K)"
+
+#: src/lib/colour_conversion.cc:292
+msgid "P3 D65 (~6500K)"
+msgstr "P3 D65 (~6500K)"
+
+#: src/lib/colour_conversion.cc:291
+msgid "P3 DCI (~6300K)"
+msgstr "P3 DCI (~6300K)"
+
+#: src/lib/util.cc:1103
+#, c++-format
+msgid ""
+"Please report this problem by using Help -> Report a problem or via email to "
+"{}"
+msgstr ""
+"Пожалуйста, сообщите о данной проблеме, используя Помощь -> Сообщить о "
+"проблеме. Или отправьте письмо на {}"
+
+#: src/lib/dcp_content_type.cc:61
+msgid "Policy"
+msgstr "POL (Стратегический трейлер)"
+
+#: src/lib/filter.cc:107
+msgid "Premultiply alpha channel"
+msgstr "Предварительный alpha канал"
+
+#: src/lib/content.cc:474
+msgid "Prepared for video frame rate"
+msgstr "Подготовлено для частоты кадров видео"
+
+#: src/lib/exceptions.cc:106
+#, c++-format
+msgid "Programming error at {}:{} {}"
+msgstr "Программная ошибка в {}:{} {}"
+
+#: src/lib/dcp_content_type.cc:65
+msgid "Promo"
+msgstr "PRO (Промо-ролик)"
+
+#: src/lib/dcp_content_type.cc:62
+msgid "Public Service Announcement"
+msgstr "PSA (Социальная реклама)"
+
+#. TRANSLATORS: R here is an abbreviation for "right", to indicate the right-eye part of a 3D export
+#: src/lib/ffmpeg_film_encoder.cc:270 src/lib/util.cc:606
+msgid "R"
+msgstr "R"
+
+#. TRANSLATORS: this is an abbreviation for "ratings band", shown next to the pair of markers
+#. "FFOB" and "LFOB" ({First, Last} Frame of Band)
+#: src/lib/layout_markers.cc:136
+msgid "RB"
+msgstr "RB"
+
+#: src/lib/ffmpeg_content.cc:644
+msgid "RGB / sRGB (IEC61966-2-1)"
+msgstr "RGB / sRGB (IEC61966-2-1)"
+
+#: src/lib/dcp_content_type.cc:59
+msgid "Rating"
+msgstr "RTG (Рейтинговый)"
+
+#: src/lib/colour_conversion.cc:294
+msgid "Rec. 1886"
+msgstr "Rec. 1886"
+
+#: src/lib/colour_conversion.cc:295
+msgid "Rec. 2020"
+msgstr "Rec. 2020"
+
+#: src/lib/colour_conversion.cc:289
+msgid "Rec. 601"
+msgstr "Rec. 601"
+
+#: src/lib/colour_conversion.cc:290
+msgid "Rec. 709"
+msgstr "Rec. 709"
+
+#: src/lib/mid_side_decoder.cc:107 src/lib/util.cc:575
+msgid "Right"
+msgstr "R - Правый"
+
+#: src/lib/util.cc:583
+msgid "Right centre"
+msgstr "RC - Правый центральный"
+
+#: src/lib/util.cc:585
+msgid "Right rear surround"
+msgstr "RRS - Правый задний объёмный"
+
+#: src/lib/util.cc:579
+msgid "Right surround"
+msgstr "RS - Правый объёмный"
+
+#: src/lib/filter.cc:95
+msgid "Rotate 90 degrees anti-clockwise"
+msgstr "Повернуть на 90º против часовой стрелки"
+
+#: src/lib/filter.cc:94
+msgid "Rotate 90 degrees clockwise"
+msgstr "Повернуть на 90º по часовой стрелке"
+
+#: src/lib/util.cc:610
+msgid "Rs"
+msgstr "Rs"
+
+#: src/lib/colour_conversion.cc:296
+msgid "S-Gamut3/S-Log3"
+msgstr "S-Gamut3/S-Log3"
+
+#: src/lib/ffmpeg_content.cc:596 src/lib/ffmpeg_content.cc:625
+msgid "SMPTE 170M (BT601)"
+msgstr "SMPTE 170M (BT601)"
+
+#: src/lib/ffmpeg_content.cc:650
+msgid "SMPTE 170M (BT601-6)"
+msgstr "SMPTE 170M (BT601-6)"
+
+#: src/lib/ffmpeg_content.cc:655
+msgid "SMPTE 2085, Y'D'zD'x"
+msgstr "SMPTE 2085, Y'D'zD'x"
+
+#: src/lib/ffmpeg_content.cc:597 src/lib/ffmpeg_content.cc:626
+#: src/lib/ffmpeg_content.cc:651
+msgid "SMPTE 240M"
+msgstr "SMPTE 240M"
+
+#: src/lib/hints.cc:714
+msgid ""
+"SMPTE DCPs with the type FTR (feature) should have markers for the first "
+"frame of end credits (FFEC) and the first frame of moving credits (FFMC).  "
+"You should add these markers using the 'Markers' button in the \"DCP\" tab."
+msgstr ""
+"SMPTE DCP с типом FTR (полнометражный фильм) должен иметь маркеры FFEC "
+"(первый кадр конечных титров) и FFMC (первый кадр конечных двигающихся "
+"титров).  Вы должны добавить эти маркеры, используя кнопку \"Маркеры\" на "
+"вкладке \"DCP\"."
+
+#: src/lib/ffmpeg_content.cc:635
+msgid "SMPTE ST 2084 for 10, 12, 14 and 16 bit systems"
+msgstr "SMPTE ST 2084 для 10, 12, 14 и 16-битных систем"
+
+#: src/lib/ffmpeg_content.cc:660
+msgid "SMPTE ST 2128, IPT-C2"
+msgstr "SMPTE ST 2128, IPT-C2"
+
+#: src/lib/ffmpeg_content.cc:636
+msgid "SMPTE ST 428-1"
+msgstr "SMPTE ST 428-1"
+
+#: src/lib/ffmpeg_content.cc:600
+msgid "SMPTE ST 428-1 (CIE 1931 XYZ)"
+msgstr "SMPTE ST 428-1 (CIE 1931 XYZ)"
+
+#: src/lib/ffmpeg_content.cc:601
+msgid "SMPTE ST 431-2 (2011)"
+msgstr "SMPTE ST 431-2 (2011)"
+
+#: src/lib/ffmpeg_content.cc:602
+msgid "SMPTE ST 432-1 D65 (2010)"
+msgstr "SMPTE ST 432-1 D65 (2010)"
+
+#: src/lib/job.cc:297
+msgid ""
+"SMPTE text assets have a limit of 4096 'resources', which include PNG "
+"subtitles and fonts. The limit is less likely to be hit if you use more "
+"reels."
+msgstr ""
+
+#: src/lib/scp_uploader.cc:46
+#, c++-format
+msgid "SSH error [{}]"
+msgstr "Ошибка SSH [{}]"
+
+#: src/lib/scp_uploader.cc:62 src/lib/scp_uploader.cc:75
+#: src/lib/scp_uploader.cc:82
+#, c++-format
+msgid "SSH error [{}] ({})"
+msgstr "Ошибка SSH [{}] ({})"
+
+#: src/lib/job.cc:614
+msgid "Saturday"
+msgstr "Суббота"
+
+#: src/lib/image_content.cc:117
+msgid "Scanning image files"
+msgstr "Сканирование файлов изображений"
+
+#: src/lib/send_problem_report_job.cc:85
+msgid "Sending email"
+msgstr "Отправка почты"
+
+#: src/lib/dcp_content_type.cc:55
+msgid "Short"
+msgstr "SHR (Короткометражный фильм)"
+
+#: src/lib/audio_processor.cc:146 src/lib/util.cc:619
+msgid "Sign"
+msgstr "Жест"
+
+#: src/lib/video_content.cc:530
+msgid "Size"
+msgstr "Размер"
+
+#: src/lib/audio_content.cc:259
+#, c++-format
+msgid "Some audio will be resampled to {}Hz"
+msgstr "Частота некоторых аудио будет изменена на {} Гц"
+
+#: src/lib/transcode_job.cc:118
+msgid "Some files have been changed since they were added to the project."
+msgstr "Некоторые файлы изменились с момента их добавления в проект."
+
+#: src/lib/transcode_job.cc:105
+msgid ""
+"Some files have been changed since they were added to the project.\n"
+"\n"
+"These files will now be re-examined, so you may need to check their settings "
+"before trying again."
+msgstr ""
+"Некоторые файлы изменились с момента их добавления в проект.\n"
+"\n"
+"Эти файлы сейчас будут перепроверены. Возможно, вам придётся проверить их "
+"настройки, прежде чем повторить."
+
+#: src/lib/check_content_job.cc:86
+msgid ""
+"Some files have been changed since they were added to the project.\n"
+"\n"
+"These files will now be re-examined, so you may need to check their settings."
+msgstr ""
+"Некоторые файлы изменились с момента их добавления в проект.\n"
+"\n"
+"Эти файлы сейчас будут перепроверены. Возможно, вам придётся проверить их "
+"настройки."
+
+#: src/lib/check_content_job.cc:94
+msgid ""
+"Some files must be re-examined due to a bug fix in DCP-o-matic.  You may "
+"need to check their settings."
+msgstr ""
+"Некоторые файлы необходимо повторно проверить из-за исправления ошибки в DCP-"
+"o-matic.  Возможно, вам потребуется проверить их настройки."
+
+#: src/lib/hints.cc:630
+#, c++-format
+msgid ""
+"Some of your closed captions span more than {} lines, so they will be "
+"truncated."
+msgstr ""
+"Некоторые из ваших скрытых субтитров занимают более {} строк. Они будут "
+"обрезаны."
+
+#: src/lib/hints.cc:752
+msgid ""
+"Some of your content has audio but you have not set the audio language.  It "
+"is advisable to set the audio language in the \"DCP\" tab unless your audio "
+"has no spoken parts."
+msgstr ""
+"Часть вашего контента содержит аудио, у которого не задан язык.  Если ваше "
+"аудио содержит речь, то рекомендуется задать язык аудио на вкладке \"DCP\"."
+
+#: src/lib/hints.cc:823
+msgid ""
+"Some of your content is encrypted, and some not.  Though some distributors "
+"(e.g. Netflix) require subtitles not to be encrypted (even if picture and "
+"sound are), others will flag errors with the DCP made from this project.  If "
+"in doubt, set everything (picture, sound and text) to be either encrypted or "
+"not."
+msgstr ""
+"Часть вашего контента зашифрована, а часть - нет.  Хотя некоторые "
+"распространители (например, Netflix) требуют, чтобы субтитры не шифровались "
+"(даже если изображение и звук зашифрованы), другие будут отмечать ошибки в "
+"протоколе передачи данных, созданном в рамках этого проекта.  Если вы "
+"сомневаетесь, установите все (изображение, звук и текст) либо в "
+"зашифрованном виде, либо нет."
+
+#: src/lib/make_dcp.cc:69
+msgid "Some of your content is missing"
+msgstr "Часть вашего контента отсутствует"
+
+#: src/lib/make_dcp.cc:73
+msgid "Some of your content needs a KDM"
+msgstr "Часть вашего контента требует KDM"
+
+#: src/lib/make_dcp.cc:76
+msgid "Some of your content needs an OV"
+msgstr "Часть вашего контента требует OV"
+
+#: src/lib/hints.cc:806
+#, c++-format
+msgid ""
+"Some of your video content contains an alpha channel, and {} cannot be "
+"certain how to process it.  Check that your video looks correct in the "
+"preview, and if not try enabling or disabling the 'premultiply' video filter "
+"in the content Advanced Settings dialogue box."
+msgstr ""
+"Часть вашего видеоконтента содержит альфа-канал, и {} не может быть уверен, "
+"как его обработать. Проверьте, что ваше видео выглядит правильно в "
+"предварительном просмотре, и если нет, попробуйте включить или отключить "
+"видеофильтр 'premultiply' в диалоговом окне Дополнительных настроек контента."
+
+#: src/lib/cover_sheet.cc:93
+msgid "Stereo"
+msgstr "Стерео"
+
+#: src/lib/dcp_content_type.cc:66
+msgid "Stereo card"
+msgstr "STR (Наденьте 3D очки)"
+
+#: src/lib/upmixer_a.cc:51
+msgid "Stereo to 5.1 up-mixer A"
+msgstr "Преобразователь Стерео->5.1 типа A"
+
+#: src/lib/upmixer_b.cc:47
+msgid "Stereo to 5.1 up-mixer B"
+msgstr "Преобразователь Стерео->5.1 типа B"
+
+#: src/lib/job.cc:602
+msgid "Sunday"
+msgstr "Воскресенье"
+
+#. TRANSLATORS: this is an abbreviation for "title credits", shown next to the pair of markers
+#. "FFTC" and "LFTC" ({First, Last} Frame of Title Credits)
+#: src/lib/layout_markers.cc:139
+msgid "TC"
+msgstr "TC"
+
+#: src/lib/dcp_content_type.cc:60
+msgid "Teaser"
+msgstr "TSR (Тизер)"
+
+#: src/lib/filter.cc:105
+msgid "Telecine filter"
+msgstr "Фильтр Telecine"
+
+#: src/lib/dcp_content_type.cc:57
+msgid "Test"
+msgstr "TST (Тестовый ролик)"
+
+#: src/lib/string_text_file_content.cc:118
+msgid "Text subtitles"
+msgstr "Текстовые субтитры"
+
+#: src/lib/make_dcp.cc:56
+msgid "The DCP is empty, perhaps because all the content has zero length."
+msgstr "DCP-пакет пустой. Возможно, весь контент нулевой длительности."
+
+#: src/lib/exceptions.cc:92
+msgid "The certificate chain for signing is invalid"
+msgstr "Цепочка сертификатов для подписи неверна"
+
+#: src/lib/exceptions.cc:99
+#, c++-format
+msgid "The certificate chain for signing is invalid ({})"
+msgstr "Цепочка сертификатов для подписи неверна ({})"
+
+#: src/lib/hints.cc:769
+#, c++-format
+msgid ""
+"The certificate chain that {} uses for signing DCPs and KDMs contains a "
+"small error which will prevent DCPs from being validated correctly on some "
+"systems.  It is advisable to re-create the signing certificate chain by "
+"clicking the \"Re-make certificates and key...\" button in the Keys page of "
+"Preferences."
+msgstr ""
+"Цепочка сертификатов, которую {} использует для подписи DCP и KDMs, содержит "
+"небольшую ошибку, которая не позволяет корректно проверять DCP в некоторых "
+"системах.  Рекомендуется заново создать цепочку подписывающих сертификатов, "
+"нажав кнопку \"Переделать сертификаты и ключи...\" на странице настроек "
+"\"Ключи\"."
+
+#: src/lib/hints.cc:777
+#, c++-format
+msgid ""
+"The certificate chain that {} uses for signing DCPs and KDMs has a validity "
+"period that is too long.  This will cause problems playing back DCPs on some "
+"systems. It is advisable to re-create the signing certificate chain by "
+"clicking the \"Re-make certificates and key...\" button in the Keys page of "
+"Preferences."
+msgstr ""
+"Цепочка сертификатов, которую {} использует для подписи DCP и KDMs, имеет "
+"слишком большой срок действия.  Это приведет к проблемам с воспроизведением "
+"DCP в некоторых системах. Рекомендуется заново создать цепочку подписывающих "
+"сертификатов, нажав кнопку \"Переделать сертификаты и ключи...\" на странице "
+"настроек \"Ключи\"."
+
+#: src/lib/video_decoder.cc:69
+#, c++-format
+msgid ""
+"The content file {} is set as 3D but does not appear to contain 3D images.  "
+"Please set it to 2D.  You can still make a 3D DCP from this content by "
+"ticking the 3D option in the DCP video tab."
+msgstr ""
+"Файл {} помечен как 3D, но не содержит 3D изображений.  Пожалуйста, укажите "
+"тип 2D.  Тем не менее, вы можете сделать 3D DCP, отметив опцию 3D на вкладке "
+"\"DCP->Видео\"."
+
+#: src/lib/job.cc:121
+msgid ""
+"The drive that the film is stored on is low in disc space.  Free some more "
+"space and try again."
+msgstr ""
+"На устройство, на котором хранится проект, заканчивается место. Освободите "
+"место и попробуйте снова."
+
+#: src/lib/playlist.cc:242
+#, c++-format
+msgid "The file {} has been moved {} milliseconds earlier."
+msgstr "Файл {} был перемещен на {} миллисекунд ранее."
+
+#: src/lib/playlist.cc:237
+#, c++-format
+msgid "The file {} has been moved {} milliseconds later."
+msgstr "Файл {} был перемещен на {} миллисекунд позднее."
+
+#: src/lib/playlist.cc:262
+#, c++-format
+msgid "The file {} has been trimmed by {} milliseconds less."
+msgstr "Файл {} был обрезан на {} миллисекунд меньше."
+
+#: src/lib/playlist.cc:257
+#, c++-format
+msgid "The file {} has been trimmed by {} milliseconds more."
+msgstr "Файл {} был обрезан на {} миллисекунд больше."
+
+#: src/lib/hints.cc:270
+msgid ""
+"The vast majority of cinemas in Europe, Australasia and North America expect "
+"DCPs encoded with JPEG2000 rather than MPEG2.  Make sure that your cinema "
+"really wants an old-style MPEG2 DCP."
+msgstr ""
+"В подавляющем большинстве кинотеатров Европы, Австралазии и Северной Америки "
+"используется формат DCP в формате JPEG2000, а не MPEG2.  Убедитесь, что в "
+"вашем кинотеатре действительно используется формат DCP в формате MPEG2 "
+"старого образца."
+
+#: src/lib/release_notes.cc:87
+msgid ""
+"The vertical offset control for some subtitles now works in the opposite "
+"direction to how it was before.   You should check any subtitles in your "
+"project to make sure that they are placed where you want them."
+msgstr ""
+"Управление смещением по вертикали для некоторых субтитров теперь работает в "
+"обратном направлении, чем раньше. Вам следует проверить все субтитры в вашем "
+"проекте, чтобы убедиться, что они размещены там, где вы хотите."
+
+#: src/lib/hints.cc:251
+msgid ""
+"There is a large difference between the frame rate of your DCP and that of "
+"some of your content.  This will cause your audio to play back at a much "
+"lower or higher pitch than it should.  It is advisable to set your DCP frame "
+"rate to one closer to your content, provided that your target projection "
+"systems support your chosen DCP rate."
+msgstr ""
+"Есть большая разница в частоте кадров между вашим DCP и вашим контентом. Это "
+"приведёт к воспроизведению вашего аудио на заметно низшей или высшей высоте "
+"тона, чем должно быть. Рекомендуется задать частоту кадров DCP ближе к "
+"вашему контенту, при условии, что ваша проекционная система поддерживает "
+"выбранную вами частоту кадров DCP."
+
+#: src/lib/dcp_content.cc:765
+msgid "There is no video in this DCP"
+msgstr "В данном DCP нет видео"
+
+#: src/lib/job.cc:226
+msgid ""
+"There was not enough memory to do this.  If you are running a 32-bit "
+"operating system try reducing the number of encoding threads in the General "
+"tab of Preferences."
+msgstr ""
+"Недостаточно памяти для выполнения операции.  Если у вас 32-битная система, "
+"попробуйте уменьшить число потоков кодирования в Настройках на вкладке "
+"\"Основные\"."
+
+#: src/lib/util.cc:953
+#, c++-format
+msgid "This KDM was made for {} but not for its leaf certificate."
+msgstr "Этот KDM был сделан для {}, но не для его конечного сертификата."
+
+#: src/lib/util.cc:951
+#, c++-format
+msgid "This KDM was not made for {}'s decryption certificate."
+msgstr "Этот KDM не был сделан для сертификата расшифровки {}."
+
+#: src/lib/job.cc:141
+#, c++-format
+msgid ""
+"This error has probably occurred because you are running the 32-bit version "
+"of {} and trying to use too many encoding threads.  Please reduce the "
+"'number of threads {} should use' in the General tab of Preferences and try "
+"again."
+msgstr ""
+"Вероятно, эта ошибка произошла в 32-битной версии {} при попытке "
+"использовать слишком много потоков кодирования. Пожалуйста, уменьшите число "
+"потоков кодирования в {} в Настройках на вкладке \"Основные\" и попробуйте "
+"снова."
+
+#: src/lib/job.cc:155
+#, c++-format
+msgid ""
+"This error has probably occurred because you are running the 32-bit version "
+"of {}.  Please re-install {} with the 64-bit installer and try again."
+msgstr ""
+"Вероятно, эта ошибка произошла в 32-битной версии {}. Пожалуйста, установите "
+"64-битную версию {} и попробуйте снова."
+
+#: src/lib/exceptions.cc:113
+msgid ""
+"This file is a KDM.  KDMs should be added to DCP content by right-clicking "
+"the content and choosing \"Add KDM\"."
+msgstr ""
+"Этот файл - ключ KDM.  Ключи нужно добавлять нажатием правой кнопки мыши на "
+"контент и выбором \"Добавить KDM\"."
+
+#: src/lib/film.cc:557
+#, c++-format
+msgid ""
+"This film was created with a newer version of {}, and it cannot be loaded "
+"into this version.  Sorry!"
+msgstr ""
+"Проект был создан более новой версией {} и не может быть загружен этой "
+"версией. Извините!"
+
+#: src/lib/film.cc:538
+#, c++-format
+msgid ""
+"This film was created with an older version of {}, and unfortunately it "
+"cannot be loaded into this version.  You will need to create a new Film, re-"
+"add your content and set it up again.  Sorry!"
+msgstr ""
+"Проект был создан более старой версией {} и, к сожалению, не может быть "
+"загружен этой версией. Вам необходимо создать новый проект, заново добавить "
+"контент и повторно настроить его. Извините!"
+
+#: src/lib/job.cc:610
+msgid "Thursday"
+msgstr "Четверг"
+
+#: src/lib/text_type.cc:77
+msgid "Timed text"
+msgstr "Субтитры"
+
+#: src/lib/job.cc:274
+msgid "Too many open files"
+msgstr "Слишком много открытых файлов"
+
+#: src/lib/dcp_content_type.cc:56
+msgid "Trailer"
+msgstr "TRL (Трейлер)"
+
+#: src/lib/transcode_job.cc:74
+#, c++-format
+msgid "Transcoding {}"
+msgstr "Транскодирование {}"
+
+#: src/lib/dcp_content_type.cc:58
+msgid "Transitional"
+msgstr "XSN (Транзитный)"
+
+#: src/lib/job.cc:606
+msgid "Tuesday"
+msgstr "Вторник"
+
+#: src/lib/usl.cc:28
+msgid "USL"
+msgstr "USL"
+
+#: src/lib/internet.cc:187
+msgid "Unexpected ZIP file contents"
+msgstr "Неожиданное содержимое ZIP-файла"
+
+#: src/lib/image_proxy.cc:53
+msgid "Unexpected image type received by server"
+msgstr "Сервером получен неожиданный тип изображения"
+
+#: src/lib/cover_sheet.cc:137 src/lib/cross_common.cc:103
+#: src/lib/dcp_text_track.cc:53
+msgid "Unknown"
+msgstr "Неизвестно"
+
+#: src/lib/job.cc:317
+msgid "Unknown error"
+msgstr "Неизвестная ошибка"
+
+#: src/lib/ffmpeg_decoder.cc:438
+#, c++-format
+msgid "Unrecognised audio sample format ({})"
+msgstr "Нераспознанный формат аудио ({})"
+
+#: src/lib/filter.cc:102
+msgid "Unsharp mask and Gaussian blur"
+msgstr "Нерезкое маскирование и Размытие по Гауссу"
+
+#: src/lib/ffmpeg_content.cc:548 src/lib/ffmpeg_content.cc:572
+#: src/lib/ffmpeg_content.cc:590 src/lib/ffmpeg_content.cc:592
+#: src/lib/ffmpeg_content.cc:593 src/lib/ffmpeg_content.cc:619
+#: src/lib/ffmpeg_content.cc:621 src/lib/ffmpeg_content.cc:622
+#: src/lib/ffmpeg_content.cc:646 src/lib/ffmpeg_content.cc:647
+msgid "Unspecified"
+msgstr "Не указано"
+
+#: src/lib/colour_conversion.cc:247
+msgid "Untitled"
+msgstr "Безымянный"
+
+#: src/lib/util.cc:588 src/lib/util.cc:589
+msgid "Unused"
+msgstr "Не используется"
+
+#: src/lib/upmixer_a.cc:138 src/lib/upmixer_b.cc:148
+msgid "Upmix L"
+msgstr "Преобразовать Л"
+
+#: src/lib/upmixer_a.cc:139 src/lib/upmixer_b.cc:149
+msgid "Upmix R"
+msgstr "Преобразовать П"
+
+#: src/lib/audio_processor.cc:143 src/lib/util.cc:612
+msgid "VI"
+msgstr "VI"
+
+#: src/lib/verify_dcp_job.cc:80
+msgid "Verify DCP"
+msgstr "Проверить DCP"
+
+#: src/lib/copy_to_drive_job.cc:126
+msgid "Verifying copied files"
+msgstr "Проверка скопированных файлов"
+
+#: src/lib/filter.cc:92
+msgid "Vertical flip"
+msgstr "Отразить по горизонтали"
+
+#: src/lib/fcpxml.cc:69
+#, c++-format
+msgid "Video refers to missing asset {}"
+msgstr "Видео относится к отсутствующему ресурсу {}"
+
+#: src/lib/util.cc:581
+msgid "Visually impaired"
+msgstr "Для слабовидящих"
+
+#: src/lib/upload_job.cc:50
+msgid "Waiting"
+msgstr "Ожидание"
+
+#: src/lib/filter.cc:100
+msgid "Weave filter"
+msgstr "Фильтр Weave"
+
+#: src/lib/job.cc:608
+msgid "Wednesday"
+msgstr "Среда"
+
+#: src/lib/ffmpeg_content.cc:652
+msgid "YCOCG"
+msgstr "YCOCG"
+
+#: src/lib/ffmpeg_content.cc:661
+msgid "YCgCo-R, even addition"
+msgstr "YCgCo-R, четное сложение"
+
+#: src/lib/ffmpeg_content.cc:662
+msgid "YCgCo-R, odd addition"
+msgstr "YCgCo-R, нечетное сложение"
+
+#: src/lib/filter.cc:98
+msgid "Yet Another Deinterlacing Filter"
+msgstr "Фильтр деинтерлейсинга YADIF"
+
+#: src/lib/hints.cc:211
+#, c++-format
+msgid ""
+"You are set up for a DCP at a frame rate of {} fps.  This frame rate is not "
+"supported by all projectors.  It is advisable to change the DCP frame rate "
+"to {} fps."
+msgstr ""
+"Вы выбрали частоту {} кадр/сек для DCP. Данная частота кадров поддерживается "
+"не всеми проекторами. Рекомендуется изменить частоту кадров вашего DCP на {} "
+"кадр/сек."
+
+#: src/lib/hints.cc:195
+#, c++-format
+msgid ""
+"You are set up for a DCP at a frame rate of {} fps.  This frame rate is not "
+"supported by all projectors.  You may want to consider changing your frame "
+"rate to {} fps."
+msgstr ""
+"Вы выбрали частоту {} кадр/сек для DCP.  Данная частота кадров "
+"поддерживается не всеми проекторами.  Возможно, вы захотите изменить частоту "
+"на {} кадр/сек."
+
+#: src/lib/hints.cc:205
+msgid ""
+"You are set up for a DCP frame rate of 30fps, which is not supported by all "
+"projectors.  Be aware that you may have compatibility problems."
+msgstr ""
+"Вы выбрали частоту 30 кадр/сек для DCP.  Данная частота кадров "
+"поддерживается не всеми проекторами.  Учтите, что у вас могут быть проблемы "
+"совместимости."
+
+#: src/lib/hints.cc:325
+msgid ""
+"You are using 3D content but your DCP is set to 2D.  Set the DCP to 3D if "
+"you want to play it back on a 3D system (e.g. Real-D, MasterImage etc.)"
+msgstr ""
+"Вы используете 3D контент, но ваш DCP имеет тип 2D.  Измените тип DCP на 3D, "
+"если хотите воспроизвести его на 3D-системе (напр. Real-D, MasterImage и "
+"т.п.)"
+
+#: src/lib/hints.cc:128
+#, c++-format
+msgid ""
+"You are using {}'s stereo-to-5.1 upmixer.  This is experimental and may "
+"result in poor-quality audio.  If you continue, you should listen to the "
+"resulting DCP in a cinema to make sure that it sounds good."
+msgstr ""
+"Вы используете {} преобразователь Стерео->5.1. Это экспериментальная функция "
+"и она может привести к низкому качеству аудио. Если вы продолжите, вы должны "
+"прослушать полученный DCP в кинотеатре, чтобы убедиться, что он звучит "
+"хорошо."
+
+#: src/lib/film.cc:1795
+msgid ""
+"You have more than one piece of Atmos content, and they do not have the same "
+"frame rate.  You must remove some Atmos content."
+msgstr ""
+"Обнаружено несколько частей контента Atmos с разной частотой кадров.  Вам "
+"нужно удалить часть контента Atmos."
+
+#: src/lib/hints.cc:637
+msgid ""
+"You have overlapping closed captions, which are not allowed in Interop "
+"DCPs.  Change your DCP standard to SMPTE."
+msgstr ""
+"Ваши скрытые субтитры содержат пересечения (overlap), которые не допускаются "
+"для Interop DCP.  Измените ваш стандарт DCP на SMPTE."
+
+#: src/lib/hints.cc:293
+msgid ""
+"You have specified a font file which is larger than 640kB.  This is very "
+"likely to cause problems on playback."
+msgstr ""
+"Вы выбрали файл шрифта, размер которого больше 640 кБ.  Весьма вероятно, что "
+"это вызовет проблемы при воспроизведении."
+
+#: src/lib/hints.cc:309
+#, c++-format
+msgid ""
+"You have {} files that look like they are VOB files from DVD. You should "
+"join them to ensure smooth joins between the files."
+msgstr ""
+"У вас {} файлов, которые похожи на VOB-файлы из DVD. Вам необходимо "
+"объединить их, чтобы гарантировать плавный переход между файлами."
+
+#: src/lib/make_dcp.cc:52
+msgid "You must add some content to the DCP before creating it"
+msgstr "Вам необходимо добавить контент в DCP перед его созданием"
+
+#: src/lib/hints.cc:113
+#, c++-format
+msgid ""
+"Your DCP has fewer than 6 audio channels.  This may cause problems on some "
+"projectors.  You may want to set the DCP to have 6 channels.  It does not "
+"matter if your content has fewer channels, as {} will fill the extras with "
+"silence."
+msgstr ""
+"Ваш DCP содержит менее 6 аудиоканалов.  Это может вызвать проблемы на "
+"некоторых проекторах.  Возможно, вы захотите указать 6 каналов для DCP.  "
+"Даже если у вас меньше каналов, {} автоматически заполнит недостающие "
+"тишиной."
+
+#: src/lib/hints.cc:795
+#, c++-format
+msgid ""
+"Your DCP has {} audio channels, rather than 8 or 16.  This may cause some "
+"distributors to raise QC errors when they check your DCP.  To avoid this, "
+"set the DCP audio channels to 8 or 16."
+msgstr ""
+"В вашем DCP используется {} аудиоканалов, а не 8 или 16.  Это может привести "
+"к тому, что некоторые дистрибьюторы будут выдавать ошибки контроля качества "
+"при проверке вашего DCP.  Чтобы избежать этого, установите для аудиоканалов "
+"DCP значение 8 или 16."
+
+#: src/lib/hints.cc:170
+msgid ""
+"Your DCP uses an unusual container ratio.  This may cause problems on some "
+"projectors.  If possible, use Flat or Scope for the DCP container ratio."
+msgstr ""
+"В вашем DCP используется необычное соотношение сторон контейнера.  Это может "
+"привести к проблемам на некоторых проекторах.  Если возможно, используйте "
+"соотношение сторон Flat или Scope для контейнера DCP."
+
+#: src/lib/hints.cc:359
+#, c++-format
+msgid ""
+"Your audio level is very high (on {}).  You should reduce the gain of your "
+"audio content."
+msgstr ""
+"Уровень вашего аудио слишком высок (на {}).  Вам стоит понизить уровень "
+"усиления (gain) вашего аудиоконтента."
+
+#: src/lib/playlist.cc:233
+msgid ""
+"Your project contains video content that was not aligned to a frame boundary."
+msgstr ""
+"В вашем проекте содержится видеоконтент, который не был привязан к границе "
+"кадра."
+
+#: src/lib/playlist.cc:253
+msgid ""
+"Your project contains video content whose trim was not aligned to a frame "
+"boundary."
+msgstr ""
+"В вашем проекте содержится видеоконтент, обрезка которого не была выровнена "
+"по границе кадра."
+
+#: src/lib/image_content.cc:78
+msgid "[moving images]"
+msgstr "[движущийся]"
+
+#: src/lib/image_content.cc:76
+msgid "[still]"
+msgstr "[статичный]"
+
+#: src/lib/dcp_subtitle_content.cc:136 src/lib/fcpxml_content.cc:86
+#: src/lib/string_text_file_content.cc:111
+msgid "[subtitles]"
+msgstr "[субтитры]"
+
+#. TRANSLATORS: _reel{} here is to be added to an export filename to indicate
+#. which reel it is.  Preserve the {}; it will be replaced with the reel number.
+#: src/lib/ffmpeg_film_encoder.cc:151
+#, c++-format
+msgid "_reel{}"
+msgstr "_reel{}"
+
+#: src/lib/audio_content.cc:310
+msgid "bits"
+msgstr "бит"
+
+#: src/lib/dcpomatic_socket.cc:86 src/lib/dcpomatic_socket.cc:116
+msgid "connect timed out"
+msgstr "таймаут соединения"
+
+#: src/lib/uploader.cc:38
+msgid "connecting"
+msgstr "соединение"
+
+#: src/lib/make_dcp.cc:60
+msgid "content type"
+msgstr "тип контента"
+
+#: src/lib/uploader.cc:79
+#, c++-format
+msgid "copying {}"
+msgstr "копирование {}"
+
+#: src/lib/ffmpeg.cc:118
+msgid "could not find stream information"
+msgstr "не удалось найти информацию о потоке"
+
+#: src/lib/reel_writer.cc:402
+#, c++-format
+msgid "could not move atmos asset into the DCP ({})"
+msgstr "не удалось переместить atmos в DCP-пакет ({})"
+
+#: src/lib/reel_writer.cc:385
+#, c++-format
+msgid "could not move audio asset into the DCP ({})"
+msgstr "не удалось переместить аудио в DCP-пакет ({})"
+
+#: src/lib/exceptions.cc:38
+#, c++-format
+msgid "could not open file {} for read ({})"
+msgstr "не удалось открыть файл {} для чтения ({})"
+
+#: src/lib/exceptions.cc:37
+#, c++-format
+msgid "could not open file {} for read/write ({})"
+msgstr "не удалось открыть файл {} для чтения/записи ({})"
+
+#: src/lib/exceptions.cc:38
+#, c++-format
+msgid "could not open file {} for write ({})"
+msgstr "не удалось открыть файл {} для записи ({})"
+
+#: src/lib/exceptions.cc:57
+#, c++-format
+msgid "could not read from file {} ({})"
+msgstr "не удалось прочитать из файла {} ({})"
+
+#: src/lib/exceptions.cc:64
+#, c++-format
+msgid "could not write to file {} ({})"
+msgstr "не удалось записать в файл {} ({})"
+
+#: src/lib/dcpomatic_socket.cc:112
+#, c++-format
+msgid "error during async_connect ({})"
+msgstr "ошибка во время async_connect ({})"
+
+#: src/lib/dcpomatic_socket.cc:82
+#, c++-format
+msgid "error during async_connect: ({})"
+msgstr "ошибка во время async_connect: ({})"
+
+#: src/lib/dcpomatic_socket.cc:204
+#, c++-format
+msgid "error during async_read ({})"
+msgstr "ошибка во время async_read ({})"
+
+#: src/lib/dcpomatic_socket.cc:163
+#, c++-format
+msgid "error during async_write ({})"
+msgstr "ошибка во время async_write ({})"
+
+#: src/lib/content.cc:467 src/lib/content.cc:476
+msgid "frames per second"
+msgstr "кадра(ов) в секунду"
+
+#. TRANSLATORS: h here is an abbreviation for hours
+#: src/lib/util.cc:203
+msgid "h"
+msgstr "ч"
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:724
+msgid "it has a different frame rate to the film."
+msgstr "частота кадров проекта отличается от частоты кадров DCP."
+
+#: src/lib/dcp_content.cc:804
+#, c++-format
+msgid ""
+"it has a different number of audio channels than the project; set the "
+"project to have {} channels."
+msgstr ""
+"в нем количество аудиоканалов отличается от количества аудиоканалов в "
+"проекте; установите для проекта значение {} каналов."
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:840
+msgid ""
+"it has a start trim so its subtitles or closed captions must be re-written."
+msgstr "имеется обрезка с начала, поэтому субтитры должны быть перезаписаны."
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:775
+msgid "it is 2K and the film is 4K."
+msgstr "является 2K, а проект - 4K."
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:772
+msgid "it is 4K and the film is 2K."
+msgstr "является 4K, а проект - 2K."
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:712
+msgid "it is Interop and the film is set to SMPTE."
+msgstr "является Interop, а проект настроен как SMPTE."
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:716
+msgid "it is SMPTE and the film is set to Interop."
+msgstr "является SMPTE, а проект настроен как Interop."
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:815
+msgid "it overlaps other audio content."
+msgstr "перекрывает другой аудиоконтент."
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:850
+msgid "it overlaps other text content."
+msgstr "перекрывает другой аудиоконтент."
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:790
+msgid "it overlaps other video content."
+msgstr "перекрывает другой видеоконтент."
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:745
+#, fuzzy
+msgid ""
+"its reel start points are not included in the film's list; set the reel mode "
+"to 'split by video content'."
+msgstr ""
+"длительность частей фильма в проекте отличаются от таковых в DCP; установите "
+"режим частей фильма \"Разделять по видеоконтенту\"."
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:780
+msgid "its video frame size differs from the film's."
+msgstr "размер кадра видео в проекте отличается от размера видео DCP."
+
+#. TRANSLATORS: m here is an abbreviation for minutes
+#: src/lib/util.cc:212
+msgid "m"
+msgstr "м"
+
+#: src/lib/image_content.cc:94
+msgid "moving"
+msgstr "движущийся"
+
+#: src/lib/make_dcp.cc:48
+msgid "name"
+msgstr "название"
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:834
+msgid ""
+"one of its closed caption reels has a non-zero entry point so it must be re-"
+"written."
+msgstr ""
+"одна из частей файла скрытых субтитров (CC) имеет ненулевой индекс, поэтому "
+"он должен быть перезаписан."
+
+#. TRANSLATORS: this string will follow "Cannot reference this DCP: "
+#: src/lib/dcp_content.cc:828
+msgid ""
+"one of its subtitle reels has a non-zero entry point so it must be re-"
+"written."
+msgstr ""
+"одна из частей файла субтитров имеет ненулевой индекс, поэтому он должен "
+"быть перезаписан."
+
+#. TRANSLATORS: s here is an abbreviation for seconds
+#: src/lib/util.cc:222
+msgid "s"
+msgstr "с"
+
+#: src/lib/colour_conversion.cc:288
+msgid "sRGB"
+msgstr "sRGB"
+
+#: src/lib/image_content.cc:92
+msgid "still"
+msgstr "статичный"
+
+#: src/lib/ffmpeg_examiner.cc:391 src/lib/video_content.cc:364
+msgid "unknown"
+msgstr "неизвестно"
+
+#: src/lib/video_content.cc:528
+msgid "video frames"
+msgstr "видеокадры"
+
+#: src/lib/cross_common.cc:106
+#, c++-format
+msgid "{} ({} GB) [{}]"
+msgstr "{} ({} ГБ) [{}]"
+
+#: src/lib/atmos_mxf_content.cc:95
+#, c++-format
+msgid "{} [Atmos]"
+msgstr "{} [Atmos]"
+
+#: src/lib/dcp_content.cc:385
+#, c++-format
+msgid "{} [DCP]"
+msgstr "{} [DCP]"
+
+#: src/lib/ffmpeg_content.cc:345
+#, c++-format
+msgid "{} [audio]"
+msgstr "{} [аудио]"
+
+#: src/lib/ffmpeg_content.cc:341
+#, c++-format
+msgid "{} [movie]"
+msgstr "{} [фильм]"
+
+#: src/lib/ffmpeg_content.cc:343 src/lib/video_mxf_content.cc:105
+#, c++-format
+msgid "{} [video]"
+msgstr "{} [видео]"
+
+#: src/lib/job.cc:180 src/lib/job.cc:195
+#, c++-format
+msgid ""
+"{} could not open the file {} ({}).  Perhaps it does not exist or is in an "
+"unexpected format."
+msgstr ""
+"{} не удалось открыть файл {} ({}). Возможно, он не существует или имеет "
+"неожиданный формат."
+
+#: src/lib/film.cc:1832
+#, c++-format
+msgid ""
+"{} had to change your settings for referring to DCPs as OV.  Please review "
+"those settings to make sure they are what you want."
+msgstr ""
+"{} пришлось изменить ваши настройки DCP как OV.  Пожалуйста, проверьте эти "
+"настройки, чтобы убедиться, что это то, чего вы хотите."
+
+#: src/lib/film.cc:1798
+#, c++-format
+msgid ""
+"{} had to change your settings so that the film's frame rate is the same as "
+"that of your Atmos content."
+msgstr ""
+"{} пришлось изменить ваши настройки. Теперь частота кадров фильма "
+"соответствует вашему контенту Atmos."
+
+#: src/lib/film.cc:1845
+#, c++-format
+msgid ""
+"{} had to remove one of your custom reel boundaries as it no longer lies "
+"within the film."
+msgstr ""
+"{} пришлось удалить одну из ваших пользовательских границ, так как она "
+"больше не находится внутри фильма."
+
+#: src/lib/film.cc:1843
+#, c++-format
+msgid ""
+"{} had to remove some of your custom reel boundaries as they no longer lie "
+"within the film."
+msgstr ""
+"{} пришлось удалить некоторые из ваших пользовательских границ, так как они "
+"больше не находятся в пределах фильма."
+
+#: src/lib/ffmpeg_content.cc:114
+#, c++-format
+msgid "{} no longer supports the `{}' filter, so it has been turned off."
+msgstr "{} больше не поддерживает фильтр `{}', поэтому он был выключен."
+
+#: src/lib/config.cc:424 src/lib/config.cc:1237
+#, c++-format
+msgid "{} notification"
+msgstr "{} уведомление"
+
+#: src/lib/transcode_job.cc:181
+#, c++-format
+msgid "{}; {}/{} frames"
+msgstr "{}; {}/{} кадров"
+
+#~ msgid "Computing digest"
+#~ msgstr "Проверка целостности"
+
+#~ msgid "P3"
+#~ msgstr "P3"
+
+#~ msgid "container"
+#~ msgstr "контейнер"
+
+#~ msgid ""
+#~ "In this version there are changes to the way that subtitles are "
+#~ "positioned. Positioning should now be more correct, with respect to the "
+#~ "standards, but you should check any subtitles in your project to make "
+#~ "sure that they are placed where you want them."
+#~ msgstr ""
+#~ "В этой версии внесены изменения в расположение субтитров. Теперь "
+#~ "расположение должно быть более правильным в соответствии со стандартами, "
+#~ "но вам следует проверить все субтитры в вашем проекте, чтобы убедиться, "
+#~ "что они размещены там, где вы хотите."
+
+#~ msgid "Copying old video file"
+#~ msgstr "Копирую старый видеофайл"
+
+#~ msgid "Copying video file into DCP"
+#~ msgstr "Копирую видеофайл в DCP"
+
+#~ msgid "DCP-o-matic notification"
+#~ msgstr "Уведомление DCP-o-matic"
+
+#, fuzzy
+#~ msgid "they overlap other text content; remove the other content."
+#~ msgstr "перекрывает другой текстовый контент; удалите другой контент."
+
+#~ msgid "it does not have closed captions in all its reels."
+#~ msgstr "во всех частях фильма нет скрытых субтитров (CC)."
+
+#~ msgid "it does not have open subtitles in all its reels."
+#~ msgstr "во всех частях фильма нет открытых (вшитых) субтитров."
+
+#~ msgid "it does not have sound in all its reels."
+#~ msgstr "во всех частях фильма нет звука."
+
+#~ msgid ""
+#~ "Your default container is not valid and has been changed to Flat (1.85:1)"
+#~ msgstr ""
+#~ "Ваш стандартный контейнер некорректен, поэтому был изменён на Flat "
+#~ "(1.85:1)"
+
+#~ msgid "Lc"
+#~ msgstr "Lc"
+
+#~ msgid "Rc"
+#~ msgstr "Rc"
+
+#~ msgid "Choose 'Make DCP' again when you have done this."
+#~ msgstr "Выберите снова ‘Сделать DCP’ когда закончите с этим."
+
+#, fuzzy
+#~ msgid "Content to be joined must have the same audio language."
+#~ msgstr "Для присоединения контента должно быть одинаковое усиление аудио."
+
+#~ msgid "Could not start SCP session ({})"
+#~ msgstr "Не удалось запустить SCP-сессию ({})"
+
+#~ msgid "could not start SCP session ({})"
+#~ msgstr "не удалось запустить SCP-сессию ({})"
+
+#~ msgid "could not start SSH session"
+#~ msgstr "не удалось запустить SSH-сессию"
+
+#~ msgid ""
+#~ "Some of your closed captions have lines longer than {} characters, so "
+#~ "they will probably be word-wrapped."
+#~ msgstr ""
+#~ "У некоторые из ваших скрытых титров длина строки длиннее {} символов, "
+#~ "поэтому возможно произойдёт перенос на новую строку."
+
+#~ msgid "No scale"
+#~ msgstr "Без масштабирования"
+
+#~ msgid "No stretch"
+#~ msgstr "Без растягивания"
+
+#~ msgid ""
+#~ "Your DCP has fewer than 6 audio channels.  This may cause problems on "
+#~ "some projectors."
+#~ msgstr ""
+#~ "У вашего DCP меньше 6 аудио каналов. Это может вызвать проблемы на "
+#~ "некоторых проекторах."
+
+#~ msgid ""
+#~ "However, setting your DCP frame rate to 24 or 48 will cause a significant "
+#~ "slowdown of your content, and SMPTE DCPs are not supported by all "
+#~ "projectors."
+#~ msgstr ""
+#~ "Установка частоты кадров DCP в 24 или 48 приведет к значительному "
+#~ "замедлению вашего контента, а DCP SMPTE не поддерживаются всеми "
+#~ "проекторами."
+
+#~ msgid ""
+#~ "However, setting your DCP frame rate to 24 or 48 will cause a significant "
+#~ "speed-up of your content, and SMPTE DCPs are not supported by all "
+#~ "projectors."
+#~ msgstr ""
+#~ "Установка частоты кадров DCP до 24 или 48 приведет к значительному "
+#~ "ускорению вашего контента, а DCP SMPTE не поддерживаются всеми "
+#~ "проекторами."
+
+#~ msgid ""
+#~ "You are set up for an Interop DCP at a frame rate which is not officially "
+#~ "supported.  You are advised either to change the frame rate of your DCP "
+#~ "or to make a SMPTE DCP instead (although SMPTE DCPs are not supported by "
+#~ "all projectors)."
+#~ msgstr ""
+#~ "Вы выбрали для Interop DCP частоту кадров, которая официально не "
+#~ "поддерживается. Советуем изменить частоту кадров вашего DCP или вместо "
+#~ "этого сделать SMPTE DCP (несмотря на то, что DCP SMPTE-стандарта не "
+#~ "поддерживаются всеми проекторами)."
+
+#~ msgid ""
+#~ "You are set up for an Interop DCP at a frame rate which is not officially "
+#~ "supported.  You are advised either to change the frame rate of your DCP "
+#~ "or to make a SMPTE DCP instead."
+#~ msgstr ""
+#~ "Вы выбрали для Interop DCP частоту кадров, которая официально не "
+#~ "поддерживается. Советуем изменить частоту кадров ващего DCP или вместо "
+#~ "этого сделать SMPTE DCP."
+
+#, fuzzy
+#~ msgid "Could not write whole file"
+#~ msgstr "Не удалось записать в удаленный файл ({})"
+
+#, fuzzy
+#~ msgid "Could not decode image file {} ({})"
+#~ msgstr "Не удалось декодировать изображение ({})"
+
+#~ msgid "it overlaps other subtitle content; remove the other content."
+#~ msgstr "перекрывает другие субтитры; уберите другие субтитры."
+
+#~ msgid ""
+#~ "The DCP {} was being referred to by this film.  This not now possible "
+#~ "because the reel sizes in the film no longer agree with those in the "
+#~ "imported DCP.\n"
+#~ "\n"
+#~ "Setting the 'Reel type' to 'split by video content' will probably help.\n"
+#~ "\n"
+#~ "After doing that you would need to re-tick the appropriate 'refer to "
+#~ "existing DCP' checkboxes."
+#~ msgstr ""
+#~ "Проект ссылался на DCP {}. Теперь это невозможно, потому что размеры "
+#~ "бобин в проекте более не соответствует размерам бобин импортированного "
+#~ "DCP.\n"
+#~ "\n"
+#~ "Установка режима бобины \"разделять по видео-контенту\" возможно поможет "
+#~ "вам.\n"
+#~ "\n"
+#~ "Сделав это, вам потребуется повторно отметить необходимые чекбоксы "
+#~ "\"ссылаться на\"."
+
+#~ msgid "Could not find pixel format for video."
+#~ msgstr "Не удалось найти формат пикселя видео."
+
+#~ msgid "2.35"
+#~ msgstr "2.35"
+
+#~ msgid "16:9"
+#~ msgstr "16:9"
+
+#~ msgid "4:3"
+#~ msgstr "4:3"
+
+#~ msgid "IMAX"
+#~ msgstr "IMAX"
+
+#~ msgid ""
+#~ "Your DCP frame rate ({} fps) may cause problems in a few (mostly older) "
+#~ "projectors.  Use 24 or 48 frames per second to be on the safe side."
+#~ msgstr ""
+#~ "Частота кадров вашего DCP ({} fps) может вызвать проблемы на некоторых (в "
+#~ "основном старых) проекторах. Используйте 24 или 48 кадров в секунду для "
+#~ "полной уверенности."
+
+#~ msgid "Finding length and subtitles"
+#~ msgstr "Определение длительности и субтитров"
+
+#~ msgid "Encoding picture and sound"
+#~ msgstr "Кодирование изображения и звука"
+
+#~ msgid "remaining"
+#~ msgstr "осталось"
+
+#~ msgid ""
+#~ "The KDM does not decrypt the DCP.  Perhaps it is targeted at the wrong "
+#~ "CPL."
+#~ msgstr ""
+#~ "KDM-ключ не расшифровывает данный DCP. Возможно он предназначен для "
+#~ "другого CPL"
+
+#~ msgid ""
+#~ "Your audio level is very close to clipping.  You should reduce the gain "
+#~ "of your audio content."
+#~ msgstr ""
+#~ "Уровень вашего аудио слишком близок до пиковых значений. Вам стоит "
+#~ "понизить уровень громкости вашего аудио-контента."
+
+#~ msgid "could not create file {}"
+#~ msgstr "не удалось создать файл {}"
+
+#~ msgid "Computing audio digest"
+#~ msgstr "Рендеринг аудио"
+
+#~ msgid "fps"
+#~ msgstr "кадр/сек"
+
+#~ msgid "frames"
+#~ msgstr "кадры"
+
+#~ msgid "Audio"
+#~ msgstr "Аудио"
+
+#~ msgid "Encoding image data"
+#~ msgstr "Кодирование данных изображения"
+
+#~ msgid "Video"
+#~ msgstr "Видео"
+
+#~ msgid "could not open audio file for reading"
+#~ msgstr "не удалось открыть аудиофайл для чтения"
+
+#~ msgid "SubRip subtitles"
+#~ msgstr "Субтитры SubRip"
+
+#~ msgid "Video length"
+#~ msgstr "Длительность видео"
+
+#~ msgid "could not read from file"
+#~ msgstr "не удалось прочитать из файла"
+
+#, fuzzy
+#~ msgid "NC"
+#~ msgstr "C"
+
+#~ msgid "KDM delivery"
+#~ msgstr "Назначение KDM"
+
+#~ msgid "multi-part subtitles not yet supported"
+#~ msgstr "субтитры из нескольких частей ещё не поддерживаются"
+
+#~ msgid "There was not enough memory to do this."
+#~ msgstr "Недостаточно памяти, чтобы сделать это."
+
+#~ msgid "could not run sample-rate converter"
+#~ msgstr "не удалось запустить конвертер частоты дискретизации"
+
+#~ msgid "could not run sample-rate converter for {} samples ({}) ({})"
+#~ msgstr ""
+#~ "не удалось запустить конвертер частоты дискретизации для {} сэмплов ({}) "
+#~ "({})"

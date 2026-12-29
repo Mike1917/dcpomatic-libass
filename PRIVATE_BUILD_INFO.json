@@ -1,0 +1,12 @@
+{
+  "privateVersion": "0.2.1",
+  "product": "DCP-o-matic libass private build",
+  "basedOn": {
+    "dcpomatic": "2.18.39",
+    "sourceCommit": "752926355d",
+    "libass": "0.17.5"
+  },
+  "nextDevelopmentLine": "0.3.x",
+  "scope": "ASS/libass direct-to-DCP private build with per-video subtitle bindings, embedded-font support, and stabilized preview state handling",
+  "note": "privateVersion is a separate project identifier; it does not replace DCP-o-matic's own application version"
+}
