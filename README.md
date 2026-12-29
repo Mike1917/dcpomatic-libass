@@ -2,7 +2,13 @@
 
 基于 [DCP-o-matic 2.18.39](https://github.com/cth103/dcpomatic) 的非官方修改版。通过 libass 将 ASS/SSA 字幕烧录到 DCP 画面中。字幕成为画面的一部分，放映时无法关闭。v0.2.1 是本项目的独立版本号。
 
-## 获取源码
+## Windows x64 便携版
+
+[下载 Windows x64 ZIP](https://github.com/Mike1917/dcpomatic-libass/releases/download/v0.2.1/DCP-o-matic-libass-v0.2.1-Windows-x64.zip) · [对应源码和构建材料](https://github.com/Mike1917/dcpomatic-libass/releases/download/v0.2.1/DCP-o-matic-libass-v0.2.1-Windows-source.zip) · [SHA-256 校验值](https://github.com/Mike1917/dcpomatic-libass/releases/download/v0.2.1/SHA256SUMS.txt)
+
+将 ZIP 完整解压到新目录，运行 `runtime/bin/dcpomatic2.exe`。如需播放成品，运行同目录的 `dcpomatic2_player.exe`。请保留原目录结构，避免混用旧版 DLL。
+
+## 开发源码
 
 ```sh
 git clone --branch v0.2.1 --recurse-submodules=dcpomatic-libass-prototype https://github.com/Mike1917/dcpomatic-libass.git
@@ -21,8 +27,13 @@ dcpomatic2_create.exe -o FilmEmbedded --ass-track 0 video.mkv
 
 以上命令创建工程。编码前请预览字幕位置、字体替换和时间同步。
 
-## v0.2.1 源码预发布
+## 构建与验证
 
-包含多视频字幕绑定、内嵌字体支持、预览状态修复和 Apple Silicon 打包脚本。Windows 历史安装包早于本次源码快照。Mac 版仅完成打包、签名和命令行启动检查，图形界面、字幕预览与完整 DCP 输出尚待实机验收。本次不分发安装包、测试媒体或字体。
+这是基于 DCP-o-matic 2.18.39 和 libass 0.17.5 的非官方 Windows 版本。程序沿用 2026 年 9 月的便携构建，原生版本号显示 b4892b1de。260 个运行时文件与历史包逐一核对一致。发布前使用带 ASS 字幕的 24 帧测试片生成 2K SMPTE DCP，校验通过，解码后确认字幕只在指定的 12 帧出现。
 
-本项目沿用上游 [GNU GPL v2 或更新版本](COPYING)。第三方组件保留各自许可。请在提交问题时提供系统版本、复现步骤和脱敏日志。
+没有重新执行 Batch Converter 的完整独立编码流程或播放器 GUI 回归。本次正式发布仅涵盖 Windows x64。macOS 仍待实机验收，未附安装包。
+
+## 源码与许可
+
+本版沿用上游 GPL v2 或更新版本许可。第三方组件保留各自许可。请下载上方 **Windows-source.zip** 链接所指的配套归档，其中包含两个历史源码快照、组件映射、构建脚本和许可证。GitHub 自动生成的 Source code 压缩包仅包含主仓库，缺少子模块和依赖源码。
+
