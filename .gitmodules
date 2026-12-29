@@ -1,0 +1,3 @@
+[submodule "source"]
+	path = dcpomatic-libass-prototype
+	url = https://github.com/Mike1917/dcpomatic-libass-source.git
